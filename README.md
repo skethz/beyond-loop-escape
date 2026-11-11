@@ -4,6 +4,9 @@ Code, edit definitions, analysis outputs and machine-checked proofs for the pape
 rebuild the edits that prevent reasoning loops in Qwen3.5 models, run them under the paper's decoding protocols with
 and without forced termination, and recompute the reported comparisons.
 
+By **Seungki Hong** and **Taekwang Jang**<br>
+ETH AI Center, ETH Zurich
+
 <p align="center">
   <img src="figures/overview.png" width="560" alt="The paper at a glance: background, challenge, question, approach and results">
 </p>
