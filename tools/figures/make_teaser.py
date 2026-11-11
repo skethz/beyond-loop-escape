@@ -474,6 +474,7 @@ for yk, lab, mfc in ((0.62, "plain", ORANGE), (0.1, "both forced", G08)):
     ra.plot([12.4], [yk], marker="o", ms=3.2, mfc=mfc, mec=ORANGE, mew=0.8 if mfc == G08 else 0.5, ls="none", zorder=4)
     ra.text(13.5, yk, lab, fontsize=TINY, va="center", ha="left", color=INK)
 
-fig.savefig(HERE / "fig1.pdf")
-fig.savefig(HERE / "fig1_preview.png", dpi=300)
-print("wrote", HERE / "fig1.pdf")
+(HERE / "out").mkdir(exist_ok=True)
+fig.savefig(HERE / "out" / "fig1.pdf")
+fig.savefig(HERE / "out" / "fig1.png", dpi=300)
+print("wrote", HERE / "out" / "fig1.pdf")

@@ -1,0 +1,181 @@
+{
+  "note": "Each entry states the exact change to the base checkpoint. No weights are distributed. Tensor names are those of the checkpoints' safetensors files.",
+  "tensors": {
+    "A_log": "model.language_model.layers.{L}.linear_attn.A_log",
+    "out_proj": "model.language_model.layers.{L}.linear_attn.out_proj.weight",
+    "down_proj": "model.language_model.layers.{L}.mlp.down_proj.weight"
+  },
+  "edits": {
+    "horizon": {
+      "paper_name": "Horizon",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "editor (found in one of our 50-pass runs)",
+      "operation": "horizon",
+      "heads": [
+        "L12H12",
+        "L13H4",
+        "L14H7",
+        "L14H9"
+      ],
+      "factor": 4096,
+      "change": "A_log += ln 4096 at four heads; four scalars change",
+      "reproducible_here": true
+    },
+    "horizon-2b": {
+      "paper_name": "Horizon-2B",
+      "model": "Qwen3.5-2B",
+      "made_by": "constructed",
+      "operation": "horizon",
+      "heads": [
+        "L12H12",
+        "L13H4",
+        "L14H7",
+        "L14H9"
+      ],
+      "factor": 4096,
+      "matched_control_heads": [
+        "L12H0",
+        "L13H0",
+        "L14H1",
+        "L14H8"
+      ],
+      "change": "the Horizon change at the same indices of the 2B model",
+      "reproducible_here": true
+    },
+    "baserule": {
+      "paper_name": "BaseRule",
+      "made_by": "constructed",
+      "operation": "horizon",
+      "factor": 4096,
+      "change": "A_log += ln 4096 at the four heads selected by tools/select_heads.py on the base model",
+      "by_size": {
+        "0.8B": {
+          "heads": [
+            "L12H12",
+            "L4H11",
+            "L13H13",
+            "L14H6"
+          ]
+        },
+        "2B": {
+          "heads": [
+            "L14H9",
+            "L17H13",
+            "L17H8",
+            "L12H12"
+          ]
+        },
+        "4B": {
+          "heads": [
+            "L17H6",
+            "L21H7",
+            "L4H9",
+            "L2H23"
+          ]
+        },
+        "9B": {
+          "heads": [
+            "L17H6",
+            "L21H7",
+            "L4H9",
+            "L2H23"
+          ],
+          "note": "the 4B indices, applied to the 9B model"
+        }
+      },
+      "control": "tools/apply_edit.py --edit matched-control with the same heads",
+      "reproducible_here": true
+    },
+    "horizon-dose": {
+      "paper_name": "Horizon at smaller divisors",
+      "made_by": "constructed",
+      "operation": "horizon",
+      "heads": [
+        "L12H12",
+        "L13H4",
+        "L14H7",
+        "L14H9"
+      ],
+      "factors": [
+        4,
+        32,
+        256,
+        4096
+      ],
+      "change": "pass --factor",
+      "reproducible_here": true
+    },
+    "n11-scale": {
+      "paper_name": "n11-scale",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "editor (our run)",
+      "operation": "scale-column",
+      "layer": 19,
+      "column": 11,
+      "scale": -12,
+      "change": "column 11 of the layer-19 MLP down-projection multiplied by -12 (1,024 entries)",
+      "note": "the editor's own tensor equals this scaling up to a small residual; the scaling is what this entry builds",
+      "reproducible_here": true
+    },
+    "n867-random": {
+      "paper_name": "n867-random",
+      "model": "Qwen3.5-2B",
+      "made_by": "constructed",
+      "operation": "random-column",
+      "layer": 19,
+      "column": 867,
+      "scale": -24,
+      "seed": 89003,
+      "change": "column 867 of the layer-19 MLP down-projection := w + (s - 1) |w| r, r a fixed random unit vector (torch.Generator seed 89003, randn float32, normalised), s = -24",
+      "reproducible_here": true
+    },
+    "n11-rewrite": {
+      "paper_name": "n11-rewrite",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "editor (our run)",
+      "change": "column 11 of the layer-19 MLP down-projection rewritten",
+      "reproducible_here": false,
+      "note": "the rewritten column is not included"
+    },
+    "n998-rewrite": {
+      "paper_name": "n998-rewrite",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "editor (our run)",
+      "change": "column 998 of the layer-16 MLP down-projection rewritten",
+      "reproducible_here": false,
+      "note": "the rewritten column is not included"
+    },
+    "glm": {
+      "paper_name": "GLM",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "another editor (our run)",
+      "change": "layer-23 attention weights, relative change 3e-4",
+      "reproducible_here": false,
+      "note": "the tensor is not included"
+    },
+    "pub-10": {
+      "paper_name": "Pub-10",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "editor (original release)",
+      "change": "a loop direction projected out of 30 matrices (layers 8-22)",
+      "reproducible_here": false,
+      "note": "edited checkpoints are part of the original authors' release"
+    },
+    "pub-25": {
+      "paper_name": "Pub-25",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "editor (original release)",
+      "change": "attention head L15H7 zeroed",
+      "reproducible_here": false,
+      "note": "see pub-10"
+    },
+    "pub-50": {
+      "paper_name": "Pub-50",
+      "model": "Qwen3.5-0.8B",
+      "made_by": "editor (original release)",
+      "change": "a loop direction removed from 64 columns of the layer-15 and layer-19 MLPs",
+      "reproducible_here": false,
+      "note": "see pub-10"
+    }
+  }
+}

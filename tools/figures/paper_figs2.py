@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The remaining visuals of Sections 3-7 for main.tex. All are one column wide, use the print sizes of paper_figs.py (7.6 to 8.6 pt, larger
-than Fig. 1) and are cropped tight. Data sources are those of the matching functions in results.py and methods.py.
+than Fig. 1) and are cropped tight.
 
   fig_measure   Sec. 3    schematic; 0.8B MATH-500 8.6 / 34.3 / 55.4% (check R8)
   fig_writes    Sec. 4    schematic
@@ -13,7 +13,6 @@ than Fig. 1) and are cropped tight. Data sources are those of the matching funct
   fig_probes    Sec. 6.2  schematic
   fig_period    Sec. 6.1  fp_analysis.json, r1_period.json
   fig_local     Sec. 6.2-6.4  fp2, fp3, fp4, fp7 analysis files
-  fig_protocol  Sec. 7    schematic
   fig_forcing   Sec. 7    e3 (E2b), e467 (E7), hcb, e91011 (E11); 4B and 9B greedy from Sec. 5.4
   fig_capped    Sec. 7    h1x_crosstab.json
 """
@@ -414,28 +413,8 @@ def fig_local():
     out(fig, "fig_local")
 
 
-# ---------------------------------------------------------------------------------------------------------------------
-def fig_protocol():
-    c = Canvas(COL, 136)
-    steps = [("existing runs", "base and R3 (2B)", False), ("H1 registered", "checkpoints, analysis, four predictions", True),
-             ("new plain arms", "sp4, rule at 2B, 4B, 9B; 4B, 9B controls", False),
-             ("HCB registered", "after the plain results, before any forced run", True),
-             ("forced runs", "every arm and its base", False), ("later registered", "2B controls (E6), 0.8B rule (E11)", True)]
-    x = 8
-    c.line([x, x], [8, 128], color=GRAY, lw=1.0)
-    for i, (name, what, reg) in enumerate(steps):
-        y = 10 + i * 23
-        c.circle(x, y, 3.6, fill=ORANGE if reg else INK)
-        c.text(x + 9, y - 0.5, name, S, fontweight="bold")
-        c.text(x + 9, y + 9.5, what, T, color=GRAY)
-    c.circle(150, 10, 3.0, fill=ORANGE)
-    c.text(156, 10, "registration", T)
-    c.circle(150, 21, 3.0, fill=INK)
-    c.text(156, 21, "generation", T)
-    out(c.fig, "fig_protocol")
 
 
-# ---------------------------------------------------------------------------------------------------------------------
 def fig_forcing():
     hcb = load("hcb_analysis.json")
     e2b = load("e3_analysis.json")["e2b"]
@@ -497,5 +476,5 @@ def fig_capped():
 
 if __name__ == "__main__":
     for f in (fig_measure, fig_writes, fig_detector, fig_generic, fig_tax, fig_transfer, fig_dose08, fig_heads, fig_probes,
-              fig_period, fig_local, fig_protocol, fig_forcing, fig_capped):
+              fig_period, fig_local, fig_forcing, fig_capped):
         f()

@@ -1,0 +1,69 @@
+# Reproduction notes
+
+## 1. From a base checkpoint to a table row
+
+1. Download the public checkpoint and keep it as a directory with `model.safetensors`, tokenizer and config files.
+2. Build the edited checkpoint: `tools/apply_edit.py` (CPU). Check `edit.json`: Horizon changes four entries of
+   three `A_log` tensors; n11-scale changes the 1,024 entries of one column.
+3. Generate under the frozen protocol or its greedy variant: `tools/generate.py` (GPU, vLLM), once for the base and
+   once for each arm.
+4. Apply forced termination to every run: `tools/force.py`. For the equal-cost comparison, force the base at earlier
+   limits (`--cap 4096`, `8192`, `16384`) and at the first detected loop (`--at-loop`); the matched limit is the one at
+   which the base's mean tokens equal the arm's.
+5. Compare: `tools/analyze.py` gives loop share, accuracy and tokens with paired problem-bootstrap intervals.
+6. For BaseRule on a new model: `tools/select_heads.py` on the base model's own plain generations, then step 2 with
+   the selected heads and with `--edit matched-control`.
+
+## 2. Tables and figures of the paper
+
+| Paper item | Result files | Script that wrote them | Figure script |
+|---|---|---|---|
+| Fig. 1 (overview) | values of the items below | — | `tools/figures/make_teaser.py` |
+| Fig. 2 (detector, forced termination) | schematic; three accuracies from the 0.8B MATH-500 runs | — | `paper_figs2.py` (`fig_measure`) |
+| Table 1 (names) | — | — | — |
+| Fig. 3 (copy tax) | values entered in the script, from the copying probe | not included | `paper_figs2.py` (`fig_tax`) |
+| Fig. 4 (parts of Pub-50) | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
+| Fig. 5, Table 4 (transfer of escape) | values entered in the script | not included | `paper_figs2.py` (`fig_transfer`) |
+| Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods); the accuracy differences come from a result file that is not included | `fp_analyze.py` | — |
+| Fig. 6 (BaseRule) | schematic | `f3_rule.py` | `paper_figs.py` (`fig_method_rule_col`) |
+| Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `e467_analysis.json`, `e91011_analysis.json` | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` | `paper_figs.py` (`fig_rule_null`) |
+| Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
+| Fig. 9, Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_probes`, `fig_local`) |
+| Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
+| Fig. 11, Table 6 (held-out OlympiadBench) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `t98_analyze.py` | `paper_figs.py` (`fig_heldout`) |
+| Fig. 12 (directions written into n11) | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
+| Detector activation by repeat | `t57_analysis.json` | not included | `paper_figs2.py` (`fig_detector`) |
+| Table 7 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
+| Table 3 (claims and proofs) | `proofs/` | — | — |
+
+Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its matched control, `sp4` Horizon-2B,
+`ctl4` its matched control, `sp_p50` Horizon, `sp_p25` n11-scale, `R3` n867-random, `cb` or `d_cb` forced termination,
+`k32`, `k256` the divisors 32 and 256.
+
+`record/experiments_record.md` lists every test with the predictions that held and the predictions that failed.
+
+## 3. What was checked for this repository
+
+- `tests/`: 15 CPU tests pass (detector, edit algebra on synthetic tensors, statistics, forcing rules).
+- `tools/apply_edit.py`: run end to end on a synthetic checkpoint for every operation.
+- `tools/figures/`: all three scripts run from `results/` and redraw every figure.
+- `proofs/`: all 11 Lean files check with the toolchain in `lean-toolchain`; all 11 Rocq files compile with Rocq 9.3.0.
+- `tools/generate.py`, `tools/force.py`, `tools/select_heads.py` and `loopedits/rule.py` are rewrites of the scripts in
+  `experiments/` with explicit paths. They were not run on a GPU in this form. The numbers of the paper come from the
+  scripts in `experiments/`.
+- `loopedits/stats.py` draws its bootstrap resamples in one array; the scripts in `experiments/` draw them in a loop
+  with their own seeds, so intervals agree in distribution, not digit for digit.
+
+## 4. Not included
+
+- Model weights, edited checkpoints and the tensors written by an editor (n11-rewrite, n998-rewrite, GLM). The edits
+  of the original release (Pub-10, Pub-25, Pub-50) are part of that release.
+- Raw generations (token ids and text) of the runs; they are several gigabytes per model.
+- The benchmark data (MATH-500, OlympiadBench, the practice problems) and the grader `mathqa.py` of the original
+  release. `tools/generate.py` and `tools/force.py` take their paths.
+- The development set: 256 MATH-train and 256 GSM8K-train problems chosen pseudo-randomly by a hash of the problem.
+  The id list and the selection script are not included, so the development-set numbers (Table 1, the divisor series
+  at 0.8B, the directions written into n11) cannot be regenerated from this repository alone.
+- The synthetic copying items, the long-context tests and the scripts of the probes on Gemma.
+- Hub revisions and file hashes of the checkpoints, and pinned package versions.
+- The cluster's GPU launcher that several scripts in `experiments/` require at start.

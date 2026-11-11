@@ -1,0 +1,11 @@
+{
+  "window": 64,
+  "step": 32,
+  "min_prior_occurrences": 2,
+  "scanned": "token ids before the first end-of-thinking token",
+  "period_bands": {
+    "short": "< 256",
+    "mid": "256 to 1023",
+    "long": ">= 1024"
+  }
+}

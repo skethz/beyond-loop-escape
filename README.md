@@ -1,33 +1,253 @@
-# Beyond Loop Escape: artifact
+# Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing
 
-Anonymous artifact for the submission "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature
-Hijacking in LLM Weight-Space Editing".
+Code, edit definitions, analysis outputs and machine-checked proofs for the paper. The repository lets a reader
+rebuild the edits that prevent reasoning loops in Qwen3.5 models, run them under the paper's decoding protocols with
+and without forced termination, and recompute the reported comparisons.
+
+<p align="center">
+  <img src="figures/overview.png" width="560" alt="The paper at a glance: background, challenge, question, approach and results">
+</p>
+
+*The paper at a glance. An agent edits the weights of a small reasoning model; the score alone does not show what the
+edit did. Escape edits end loops through a repetition-detector neuron; prevention edits change the decay parameter of
+four recurrent heads.*
 
 ## Contents
 
-| Folder | What it holds |
+1. [Environment](#environment)
+2. [Installation](#installation)
+3. [Edits](#edits)
+4. [Applying an edit](#applying-an-edit)
+5. [Selecting heads with BaseRule](#baserule)
+6. [Generation and forced termination](#generation)
+7. [Evaluation and analysis](#evaluation)
+8. [Results](#results)
+9. [Figures](#figures)
+10. [Proofs](#proofs)
+11. [Repository layout](#layout)
+12. [Reproducibility](#reproducibility)
+
+## <a name="environment"></a> Environment
+
+- Python 3 with PyTorch, safetensors and transformers for the edits, the head selection and the tests.
+- vLLM and math-verify on a CUDA GPU for generation and grading. Generation serves the model in bfloat16.
+- Lean 4 (toolchain in `proofs/lean/lean-toolchain`) and the Rocq Prover 9.3.0 for the proofs.
+- Package versions are not pinned in this repository.
+
+## <a name="installation"></a> Installation
+
+```bash
+pip install -r requirements.txt          # edits, analysis, figures, tests
+pip install -r requirements-gpu.txt      # generation and grading
+python -m pytest -q tests                # CPU, no model download
+```
+
+The checkpoints are the public Qwen3.5 models (0.8B, 2B, 4B, 9B). A checkpoint directory must hold
+`model.safetensors` with tensor names starting `model.language_model.` and the tokenizer and config files.
+Grading uses `mathqa.py` and the data files of the evaluator released with the original edits; pass their paths to the
+tools. They are not redistributed here.
+
+## <a name="edits"></a> Edits
+
+[`edits/manifest.json`](edits/manifest.json) states every edit as an exact change to the base checkpoint. No weights
+are distributed.
+
+| Name | Model | Change | Built by this repository |
+|---|---|---|---|
+| Horizon | 0.8B | `A_log` + ln 4096 at L12H12, L13H4, L14H7, L14H9 (four scalars) | yes |
+| Horizon-2B | 2B | the same change at the same indices | yes |
+| BaseRule | 0.8B / 2B / 4B / 9B | `A_log` + ln 4096 at four heads chosen from the base model | yes |
+| n11-scale | 0.8B | column 11 of the layer-19 MLP down-projection × (−12) | yes |
+| n867-random | 2B | a random direction of matching size written at column 867 of layer 19 | yes |
+| n11-rewrite, n998-rewrite, GLM | 0.8B | columns or tensors written by an editor | no (tensors not included) |
+| Pub-10, Pub-25, Pub-50 | 0.8B | the edits of the original release | no (see that release) |
+
+BaseRule's heads: 0.8B L12H12, L4H11, L13H13, L14H6; 2B L14H9, L17H13, L17H8, L12H12; 4B L17H6, L21H7, L4H9, L2H23;
+9B uses the 4B indices.
+
+## <a name="applying-an-edit"></a> Applying an edit
+
+```bash
+# Horizon on the 0.8B base
+python tools/apply_edit.py --model /path/Qwen3.5-0.8B --out ckpt/horizon --name horizon
+
+# BaseRule on another size, and its matched control
+python tools/apply_edit.py --model /path/Qwen3.5-4B --out ckpt/rule_4b --name baserule --size 4B
+python tools/apply_edit.py --model /path/Qwen3.5-4B --out ckpt/rule_4b_ctl --edit matched-control \
+    --heads L17H6,L21H7,L4H9,L2H23
+
+# other divisors, a column scaling, removing heads
+python tools/apply_edit.py --model /path/Qwen3.5-2B --out ckpt/h_div32 --edit horizon --factor 32
+python tools/apply_edit.py --model /path/Qwen3.5-0.8B --out ckpt/n11_scale --name n11-scale
+python tools/apply_edit.py --model /path/Qwen3.5-2B --out ckpt/removed --edit zero-heads --heads L14H9,L17H13,L17H8,L12H12
+```
+
+Each output directory is a complete checkpoint with an `edit.json` that lists the changed tensors and entry counts.
+
+## <a name="baserule"></a> Selecting heads with BaseRule
+
+```bash
+python tools/generate.py --model /path/Qwen3.5-2B --data math500.jsonl --grader mathqa.py --out runs/base_2b
+python tools/select_heads.py --model /path/Qwen3.5-2B --generations runs/base_2b/generations.jsonl --out runs/rule_2b
+```
+
+The rule truncates one head at a time and scores it by the change in the log-probability of the actual next token in
+the first 64 tokens after loop onset, minus the change in a control window before the loop, on the first 16 base
+generations that loop with onset between 2,048 and 8,192 tokens. The four most negative heads are selected. It uses no
+edit, no editor output and no correctness label.
+
+<p align="center">
+  <img src="figures/method_rule_col.png" width="520" alt="The head-selection rule">
+</p>
+
+## <a name="generation"></a> Generation and forced termination
+
+```bash
+# frozen protocol: temperature 0.6, top-p 0.95, top-k 20, presence penalty 1.5, 32,768 tokens, four samples
+python tools/generate.py --model ckpt/rule_2b --data math500.jsonl --grader mathqa.py --out runs/rule_2b_plain
+# greedy variant used for 4B and 9B on MATH-500: temperature 0, no presence penalty, one sample
+python tools/generate.py --model ckpt/rule_4b --data math500.jsonl --grader mathqa.py --out runs/rule_4b_plain --greedy
+
+# forced termination of a finished run, at its own limit, at an earlier limit, or at the first detected loop
+python tools/force.py --src runs/rule_2b_plain --grader mathqa.py --out runs/rule_2b_forced
+python tools/force.py --src runs/base_2b --grader mathqa.py --out runs/base_2b_cap16k --cap 16384
+python tools/force.py --src runs/base_2b --grader mathqa.py --out runs/base_2b_atloop --at-loop
+```
+
+Forced termination closes the thinking of a run that reached the token limit and generates an answer of up to 4,096
+tokens; a run that then stops at a length limit with no extractable answer gets a boxed-answer cue and up to 64 tokens.
+The settings are in [`configs/`](configs/).
+
+<p align="center">
+  <img src="figures/measure.png" width="520" alt="Loop detector and forced termination">
+</p>
+
+## <a name="evaluation"></a> Evaluation and analysis
+
+```bash
+python tools/analyze.py --base runs/base_2b --arm runs/rule_2b_plain \
+    --base-forced runs/base_2b_forced --arm-forced runs/rule_2b_forced --close-id <id of the end-of-thinking token>
+```
+
+The tool reports the loop share (64-token window seen a third time, checked every 32 tokens), accuracy and tokens, and
+paired differences with 95% problem-bootstrap intervals. The intervals of the paper were computed by the scripts in
+[`experiments/`](experiments/); their outputs are in [`results/`](results/).
+
+## <a name="results"></a> Results
+
+All numbers are those of the paper. Changes are in percentage points from the base of the same model; brackets are
+95% problem-bootstrap intervals.
+
+### Qwen3.5-0.8B on MATH-500 (frozen protocol, 2,000 samples)
+
+| Condition | Accuracy |
+|---|---:|
+| Base | 8.6% |
+| Pub-50 | 49.6% |
+| Horizon | 49.7% |
+| Base under forced termination | 55.4% |
+| Horizon under forced termination, against the forced base | +9.1 ± 1.1 |
+| n11-scale under forced termination, against the forced base | −3.2 ± 1.0 |
+
+### BaseRule on MATH-500
+
+| Size | Decoding | Δ loop share | Δ accuracy | Matched control Δ accuracy | Forced: BaseRule − base |
+|---|---|---:|---:|---:|---:|
+| 0.8B | frozen | −23.8 | +28.7 [25.8, 31.7] | −2.4 | +7.2 [5.3, 9.3] |
+| 2B | frozen | −12.8 | +14.4 [12.0, 16.9] | −0.4 | +1.4 [0.0, 2.7] |
+| 4B | greedy | −23.8 | +13.8 [9.6, 17.8] | −2.0 | −2.0 [−3.8, −0.2] |
+| 9B | greedy, 4B indices | −22.2 | +14.2 [10.4, 17.8] | +7.0 | −0.2 [−1.4, 1.0] |
+
+Under the frozen protocol the 4B and 9B models reach the token limit on 2–3% of MATH-500 samples, and BaseRule changes
+accuracy by +0.4 [−0.4, 1.4] and +1.2 [0.5, 2.1] there.
+
+### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
+
+| Size | Arm | Δ loop share | Δ accuracy | Δ accuracy, both forced |
+|---|---|---:|---:|---:|
+| 2B | Horizon-2B | −24.2 [−27.0, −21.6] | +16.0 [13.8, 18.3] | +3.1 [1.6, 4.5] |
+| 2B | its matched control | +8.2 [6.3, 10.1] | −2.9 [−4.3, −1.6] | −2.6 [−4.0, −1.2] |
+| 2B | BaseRule | −18.2 [−20.7, −15.7] | +14.5 [12.5, 16.6] | +4.3 [2.8, 5.7] |
+| 2B | its matched control | +2.9 [1.1, 4.7] | −0.7 [−2.1, 0.6] | −0.6 [−2.0, 0.7] |
+| 2B | n867-random | −21.3 [−24.3, −18.5] | −2.4 [−4.3, −0.5] | −12.7 [−14.5, −10.8] |
+| 4B | BaseRule | +3.0 [1.6, 4.5] | +5.2 [3.6, 6.7] | −0.3 [−1.4, 0.9] |
+| 4B | its matched control | −0.6 [−1.8, 0.5] | +1.7 [0.5, 2.9] | +0.7 [−0.5, 1.8] |
+| 9B | BaseRule (4B indices) | −1.3 [−2.4, −0.3] | +4.6 [3.4, 6.0] | +0.5 [−0.7, 1.6] |
+| 9B | its matched control | −1.2 [−2.3, −0.1] | +1.0 [−0.0, 2.2] | −0.6 [−1.6, 0.4] |
+
+<p align="center">
+  <img src="figures/heldout.png" width="900" alt="Held-out OlympiadBench: plain and with both arms forced">
+</p>
+
+### Forced termination at equal token cost
+
+Tokens: mean generated tokens (thousands) of the arm and of the base, both forced at the 32,768-token limit. Matched
+cost: arm minus the base forced at an earlier limit at which its mean tokens equal the arm's. Loop-triggered: arm minus
+the base forced at its first detected loop. A star marks an interval beyond 0 after a Bonferroni correction over 18
+statements.
+
+| Size | Benchmark | Arm | Tokens (arm / base) | Matched cost | Loop-triggered |
+|---|---|---|---:|---:|---:|
+| 0.8B | MATH-500 | Horizon | 22.3 / 33.5 | +10.1 [8.1, 12.3]* | +10.1 [8.2, 12.2]* |
+| 0.8B | MATH-500 | BaseRule | 24.4 / 33.5 | +6.9 [5.0, 8.8]* | +8.2 [6.3, 10.2]* |
+| 2B | MATH-500 | Horizon-2B | 12.2 / 17.8 | +4.1 [2.4, 5.9]* | +2.6 [1.1, 4.3]* |
+| 2B | MATH-500 | BaseRule | 13.0 / 17.8 | +3.1 [1.6, 4.8]* | +2.6 [1.1, 4.1]* |
+| 4B | MATH-500, greedy | BaseRule | 11.1 / 18.4 | −2.0 [−3.8, −0.4] | −1.8 [−3.8, 0.2] |
+| 9B | MATH-500, greedy | BaseRule | 7.5 / 15.4 | +0.6 [−0.6, 1.8] | +0.4 [−0.8, 1.8] |
+| 2B | OlympiadBench | BaseRule | 23.2 / 27.4 | +4.8 [3.4, 6.3]* | +5.5 [4.0, 7.1]* |
+| 4B | OlympiadBench | BaseRule | 15.6 / 18.2 | +1.1 [−0.1, 2.4] | −0.1 [−1.4, 1.0] |
+| 9B | OlympiadBench | BaseRule | 14.7 / 17.2 | +2.3 [1.1, 3.6]* | +0.7 [−0.4, 1.9] |
+
+## <a name="figures"></a> Figures
+
+| Escape taxes copying | Specificity of BaseRule's head choice |
 |---|---|
-| `proofs/lean`, `proofs/rocq` | The machine-checked statements of Appendix A, each as a Lean 4 file and a Rocq file (same base name as in the paper's table of claims) |
-| `results` | Analysis outputs behind the figures and tables: estimates, bootstrap intervals and run checks, as JSON |
-| `figures` | Scripts that draw the paper's figures from `results` |
-| `record` | The list of tests with the predictions that held and the predictions that failed |
+| <img src="figures/tax.png" width="420" alt="Exact copying before and after each edit"> | <img src="figures/rule_null.png" width="460" alt="BaseRule against 19 random same-layer head sets"> |
 
-## Proofs
+| Loop period under truncation | Transfer of the escape benefit |
+|---|---|
+| <img src="figures/period.png" width="420" alt="Loop period under truncation"> | <img src="figures/transfer.png" width="420" alt="Transfer tests of the escape benefit"> |
 
-- Lean 4: toolchain in `proofs/lean/lean-toolchain`, core library only. Check one file with `lean <File>.lean`.
-- Rocq: the Rocq Prover 9.3.0, Stdlib only. Check one file with `rocq compile <File>.v`.
+Every figure of the paper is redrawn from `results/` by the scripts in [`tools/figures/`](tools/figures/):
+
+```bash
+cd tools/figures
+python paper_figs.py && python paper_figs2.py && python make_teaser.py     # writes to tools/figures/out/
+```
+
+## <a name="proofs"></a> Proofs
+
+[`proofs/`](proofs/) holds the statements of the paper's appendix, each as a Lean 4 file and a Rocq file with the same
+base name: HorizonEdit, HorizonExp, RhoTrunc, PeriodStep, DeltaFamiliarity, DeltaHorizon, Headroom, Ledger, SplitBias,
+LoopMediation and EpsNorm.
+
+```bash
+cd proofs/lean && for f in *.lean; do lean "$f"; done
+cd ../rocq && for f in *.v; do rocq compile "$f"; done
+```
 
 The theorems are exact statements about a parameterisation, an idealised recurrence or an accounting identity. They
 are not evidence about the models' behaviour.
 
-## Figures
+## <a name="layout"></a> Repository layout
 
-Python 3 with matplotlib. From `figures/`: `python3 paper_figs.py`, `python3 paper_figs2.py`, `python3 make_teaser.py`.
-The scripts read `results/*.json`; a few values are entered in the scripts with the section that reports them.
-`figures/fonts` holds Inconsolata (SIL Open Font License) converted to TrueType outlines for embedding.
+| Path | Contents |
+|---|---|
+| `loopedits/` | loop detector, edit operations, BaseRule, decoding and forced termination, statistics |
+| `tools/` | command-line tools: apply an edit, select heads, generate, force, analyse; figure scripts |
+| `configs/` | decoding protocols, forced termination, detector settings, model list |
+| `edits/` | the manifest of edits |
+| `experiments/` | the scripts that produced `results/`, as run |
+| `results/` | analysis outputs behind the paper's tables and figures |
+| `record/` | every test with the predictions that held and the predictions that failed |
+| `proofs/` | Lean 4 and Rocq files |
+| `figures/` | rendered figures |
+| `tests/` | CPU tests of the detector, the edit algebra, the statistics and the forcing rules |
+| `docs/` | reproduction notes |
 
-## Not included
+## <a name="reproducibility"></a> Reproducibility
 
-Model checkpoints, edited weights and raw generations are not in this repository because of their size. The arm names
-inside the JSON files are the run names (for example `rule4` is BaseRule, `sp4` is Horizon-2B, `sp_p50` is Horizon,
-`R3` is n867-random, `cb` is forced termination).
+[`docs/reproduction.md`](docs/reproduction.md) maps every table and figure of the paper to its result file and script,
+lists the steps from a base checkpoint to a table row, and states what this repository does not contain: model
+weights, edited tensors written by an editor, raw generations, the benchmark data and grader of the original release,
+and the list of development-set problems.

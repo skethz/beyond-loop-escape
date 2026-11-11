@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+tools/figures/out/
+*.vo
+*.vok
+*.vos
+*.glob
+*.olean
+.lake/
+runs/
+ckpt/

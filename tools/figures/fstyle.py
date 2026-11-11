@@ -13,7 +13,9 @@ from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 HERE = Path(__file__).resolve().parent
-RES = HERE.parent / "results"
+RES = HERE.parent.parent / "results"
+OUT = HERE / "out"
+OUT.mkdir(exist_ok=True)
 ORANGE, INK, GRAY = "#D97757", "#2E2D29", "#53565A"
 
 
@@ -101,8 +103,8 @@ def num(v, d=1):
 
 
 def save(fig, name):
-    fig.savefig(HERE / f"{name}.pdf")
-    fig.savefig(HERE / f"{name}.png", dpi=220)
+    fig.savefig(OUT / f"{name}.pdf")
+    fig.savefig(OUT / f"{name}.png", dpi=220)
     plt.close(fig)
     print("wrote", name)
 

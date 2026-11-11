@@ -1,0 +1,12 @@
+{
+  "name": "greedy variant",
+  "description": "used for Qwen3.5-4B and 9B on MATH-500, where the frozen protocol rarely reaches the token limit",
+  "sampling": {
+    "temperature": 0.0,
+    "max_tokens": 32768,
+    "seed": 0
+  },
+  "presence_penalty": "none",
+  "thinking": true,
+  "samples_per_problem": 1
+}

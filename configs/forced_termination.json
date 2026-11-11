@@ -1,0 +1,20 @@
+{
+  "name": "forced termination",
+  "round_0": {
+    "when": "thinking reached the token limit",
+    "append": "\n</think>\n\n",
+    "max_new_tokens": 4096
+  },
+  "round_1": {
+    "when": "stopped at a length limit after the thinking closed, with no extractable answer",
+    "append": "\n\nThe final answer is $\\boxed{",
+    "max_new_tokens": 64
+  },
+  "continuation_seed": "problem seed + 7919 * (round + 1) + 104729 * sample",
+  "earlier_limits": [
+    4096,
+    8192,
+    16384
+  ],
+  "loop_triggered": "cut at the first loop detection inside the thinking, then round 0 and round 1"
+}

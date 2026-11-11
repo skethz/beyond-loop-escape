@@ -1,0 +1,22 @@
+# Experiment scripts as run
+
+These are the scripts that produced the files in `results/`, kept in the form in which they were run. They are a
+record, not a library: use `loopedits/` and `tools/` for new runs.
+
+- Paths are placeholders set in `common.py` (environment variables `LOOPEDITS_MAIN` and `LOOPEDITS_RUNS`).
+- Arm names are run names: `rule4` is BaseRule, `rulectl4` its matched control, `sp4` is Horizon-2B, `ctl4` its
+  matched control, `sp_p50` is Horizon, `sp_p25` is n11-scale, `R3` is n867-random, `cb` is forced termination.
+- Identifiers such as T67, S3f or H1 in the docstrings are internal labels of single tests.
+- Several scripts check that they are started through a GPU launcher of the cluster they ran on; that launcher, the
+  script that selects the development set, and one GPU model loader are not included. `loopedits/rule.py` contains an
+  equivalent loader.
+
+| Script | Role |
+|---|---|
+| `build_ckpt.py`, `build_alog.py`, `build_scale.py`, `s3_build.py`, `x_build.py`, `e7_build.py`, `e91011_build.py`, `build_q2b_rand_dirs.py` | build edited checkpoints |
+| `math500.py`, `mathset.py` | plain generation under the frozen protocol |
+| `cb3.py`, `s3f_cb.py`, `s3f_caps.py` | forced termination; earlier limits and loop-triggered forcing |
+| `f3_rule.py` | head scores of BaseRule |
+| `loopdetect.py` | loop detector |
+| `*_analyze.py`, `h1x_crosstab.py`, `r1_period.py`, `e3_arm.py`, `fp2_cont.py`, `fp3_cont.py` | analyses and local probes |
+| `t40_sampler_law.py` | model loading and the sampling law used by the probes |

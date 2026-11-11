@@ -1,0 +1,16 @@
+{
+  "name": "frozen protocol",
+  "description": "the evaluator released with the original edits, unchanged",
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 32768,
+    "seed": 0
+  },
+  "thinking": true,
+  "samples_per_problem": 4,
+  "grader": "math-verify through the release's mathqa.py",
+  "engine": "vLLM, bfloat16"
+}

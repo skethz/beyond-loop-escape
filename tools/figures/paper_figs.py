@@ -8,13 +8,13 @@ tight so the caption sits close, and only the two main results span both columns
   fig_published.pdf         one column   Sec. 4.6   e12, e13, e14 analysis files
   fig_specific.pdf          one column   Sec. 6.7   hy_analysis.json
   fig_method_rule_col.pdf   one column   Sec. 5.4   schematic
-Written straight into ../figures/. The exploratory versions stay in results.py and methods.py.
+Written into out/.
 """
 import numpy as np
 
 from fstyle import *
 
-FIG = HERE.parent / "figures"
+FIG = OUT
 B, S, T = 8.6, 8.0, 7.6  # title, label, tick sizes (pt); Fig. 1 uses at most 7.4
 plt.rcParams.update({"font.size": S, "axes.labelsize": S, "xtick.labelsize": T, "ytick.labelsize": T,
                      "axes.titlesize": S, "legend.fontsize": T, "lines.markersize": 3.6})
@@ -22,7 +22,7 @@ plt.rcParams.update({"font.size": S, "axes.labelsize": S, "xtick.labelsize": T, 
 
 def out(fig, name):
     fig.savefig(FIG / f"{name}.pdf", bbox_inches="tight", pad_inches=0.01)
-    fig.savefig(HERE / f"paper_{name}.png", dpi=220, bbox_inches="tight", pad_inches=0.01)
+    fig.savefig(OUT / f"paper_{name}.png", dpi=220, bbox_inches="tight", pad_inches=0.01)
     plt.close(fig)
     print("wrote", name)
 

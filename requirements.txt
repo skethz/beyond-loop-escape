@@ -1,0 +1,6 @@
+numpy
+torch
+safetensors
+transformers
+matplotlib
+pytest

@@ -1,0 +1,32 @@
+{
+  "note": "Hub revisions are not listed here; the paper pins each checkpoint to a hub revision and checks SHA-256.",
+  "models": {
+    "0.8B": "Qwen3.5-0.8B (the edited model)",
+    "2B": "Qwen3.5-2B",
+    "4B": "Qwen3.5-4B",
+    "9B": "Qwen3.5-9B",
+    "gemma": "Gemma 3 270M (escape analysis only)"
+  },
+  "gdn_heads": {
+    "0.8B": {
+      "layers": 24,
+      "gdn_layers": 18,
+      "heads_per_layer": 16
+    },
+    "2B": {
+      "layers": 24,
+      "gdn_layers": 18,
+      "heads_per_layer": 16
+    },
+    "4B": {
+      "layers": 32,
+      "gdn_layers": 24,
+      "heads_per_layer": 32
+    },
+    "9B": {
+      "layers": 32,
+      "gdn_layers": 24,
+      "heads_per_layer": 32
+    }
+  }
+}
