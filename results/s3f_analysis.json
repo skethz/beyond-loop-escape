@@ -1,0 +1,1408 @@
+{
+  "settings": {
+    "oly_9b": {
+      "n_problems": 674,
+      "n_samples": 4,
+      "arms": {
+        "base": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.8468100890207715,
+              "mean_tokens": 17221.952522255193
+            },
+            "plain": {
+              "acc": 0.7511127596439169,
+              "mean_tokens": 16632.72403560831
+            },
+            "c4096": {
+              "acc": 0.7181008902077152,
+              "mean_tokens": 6182.860163204748,
+              "cut": 2269,
+              "cut_frac": 0.8416172106824926,
+              "boxed": 1099,
+              "acc_cut_rows": 0.6725429704715734,
+              "acc_cut_rows_cb32k": 0.8254737769942706
+            },
+            "c8192": {
+              "acc": 0.7640949554896143,
+              "mean_tokens": 8844.087166172107,
+              "cut": 1681,
+              "cut_frac": 0.6235163204747775,
+              "boxed": 850,
+              "acc_cut_rows": 0.6389054134443783,
+              "acc_cut_rows_cb32k": 0.7715645449137418
+            },
+            "c16384": {
+              "acc": 0.8130563798219584,
+              "mean_tokens": 12706.821587537092,
+              "cut": 1127,
+              "cut_frac": 0.418026706231454,
+              "boxed": 563,
+              "acc_cut_rows": 0.6095829636202307,
+              "acc_cut_rows_cb32k": 0.6903283052351376
+            },
+            "df": {
+              "acc": 0.8449554896142433,
+              "mean_tokens": 16656.45103857567,
+              "cut": 148,
+              "cut_frac": 0.05489614243323442,
+              "boxed": 77,
+              "acc_cut_rows": 0.6621621621621622,
+              "acc_cut_rows_cb32k": 0.6959459459459459
+            },
+            "cstar_rule4": {
+              "acc": 0.8290059347181009,
+              "mean_tokens": 14639.84384272997,
+              "cut": 874,
+              "cut_frac": 0.3241839762611276,
+              "boxed": 422,
+              "acc_cut_rows": 0.5640732265446224,
+              "acc_cut_rows_cb32k": 0.6189931350114416
+            }
+          }
+        },
+        "rule4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.8516320474777448,
+              "mean_tokens": 14690.930637982196
+            },
+            "plain": {
+              "acc": 0.7967359050445104,
+              "mean_tokens": 14329.066765578635
+            },
+            "c4096": {
+              "acc": 0.7414688427299704,
+              "mean_tokens": 5826.969955489614,
+              "cut": 2024,
+              "cut_frac": 0.7507418397626113,
+              "boxed": 909,
+              "acc_cut_rows": 0.66600790513834,
+              "acc_cut_rows_cb32k": 0.8127470355731226
+            },
+            "c8192": {
+              "acc": 0.7778189910979229,
+              "mean_tokens": 8165.211424332344,
+              "cut": 1473,
+              "cut_frac": 0.5463649851632048,
+              "boxed": 659,
+              "acc_cut_rows": 0.6211812627291242,
+              "acc_cut_rows_cb32k": 0.7562797012898846
+            },
+            "c16384": {
+              "acc": 0.8252967359050445,
+              "mean_tokens": 11361.362388724036,
+              "cut": 908,
+              "cut_frac": 0.3367952522255193,
+              "boxed": 392,
+              "acc_cut_rows": 0.5770925110132159,
+              "acc_cut_rows_cb32k": 0.6552863436123348
+            },
+            "df": {
+              "acc": 0.8520029673590505,
+              "mean_tokens": 14319.43137982196,
+              "cut": 112,
+              "cut_frac": 0.04154302670623145,
+              "boxed": 35,
+              "acc_cut_rows": 0.6607142857142857,
+              "acc_cut_rows_cb32k": 0.6517857142857143
+            }
+          },
+          "matched_cap": 22009,
+          "M": {
+            "diff": [
+              0.022626112759643918,
+              0.010756676557863502,
+              0.035979228486646884
+            ],
+            "bonf": [
+              0.022626112759643918,
+              0.004900263765248929,
+              0.043358473458621725
+            ],
+            "token_ratio": 0.9965225623542089,
+            "reading": "beyond decoding at matched cost",
+            "reading_bonf": "beyond decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              0.0066765578635014835,
+              -0.004080118694362018,
+              0.018916913946587538
+            ],
+            "bonf": [
+              0.0066765578635014835,
+              -0.008902077151335312,
+              0.025676413616880948
+            ],
+            "reading": "not distinguishable from loop-triggered forcing",
+            "reading_bonf": "not distinguishable from loop-triggered forcing",
+            "base_df_tokens": 16656.45103857567,
+            "arm_cb32k_tokens": 14690.930637982196
+          },
+          "frontier": {
+            "arm_tokens": 14690.930637982196,
+            "base_interp_acc": 0.8278889596243509,
+            "arm_minus_base_frontier": [
+              0.02374308785339385,
+              0.01260138514429609,
+              0.03566075367300666
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": null,
+            "token_ratio_at_arm_acc": null
+          }
+        }
+      }
+    },
+    "oly_4b": {
+      "n_problems": 674,
+      "n_samples": 4,
+      "arms": {
+        "base": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.8163946587537092,
+              "mean_tokens": 18187.48887240356
+            },
+            "plain": {
+              "acc": 0.7047477744807121,
+              "mean_tokens": 17498.998145400594
+            },
+            "c4096": {
+              "acc": 0.702893175074184,
+              "mean_tokens": 6248.834569732938,
+              "cut": 2259,
+              "cut_frac": 0.8379080118694362,
+              "boxed": 1168,
+              "acc_cut_rows": 0.6538291279327136,
+              "acc_cut_rows_cb32k": 0.7892872952633909
+            },
+            "c8192": {
+              "acc": 0.7373887240356083,
+              "mean_tokens": 8979.154673590505,
+              "cut": 1748,
+              "cut_frac": 0.6483679525222552,
+              "boxed": 924,
+              "acc_cut_rows": 0.6138443935926774,
+              "acc_cut_rows_cb32k": 0.7356979405034325
+            },
+            "c16384": {
+              "acc": 0.7826409495548962,
+              "mean_tokens": 13072.272997032642,
+              "cut": 1198,
+              "cut_frac": 0.4443620178041543,
+              "boxed": 631,
+              "acc_cut_rows": 0.5575959933222037,
+              "acc_cut_rows_cb32k": 0.6335559265442404
+            },
+            "df": {
+              "acc": 0.8149109792284867,
+              "mean_tokens": 17531.694362017803,
+              "cut": 180,
+              "cut_frac": 0.06676557863501484,
+              "boxed": 89,
+              "acc_cut_rows": 0.5888888888888889,
+              "acc_cut_rows_cb32k": 0.6111111111111112
+            },
+            "cstar_rule4": {
+              "acc": 0.8022997032640949,
+              "mean_tokens": 15607.73553412463,
+              "cut": 912,
+              "cut_frac": 0.33827893175074186,
+              "boxed": 452,
+              "acc_cut_rows": 0.506578947368421,
+              "acc_cut_rows_cb32k": 0.5482456140350878
+            }
+          }
+        },
+        "rule4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.8137982195845698,
+              "mean_tokens": 15631.356083086053
+            },
+            "plain": {
+              "acc": 0.7548219584569733,
+              "mean_tokens": 15225.254080118695
+            },
+            "c4096": {
+              "acc": 0.7169881305637982,
+              "mean_tokens": 5942.541543026707,
+              "cut": 2131,
+              "cut_frac": 0.7904302670623146,
+              "boxed": 987,
+              "acc_cut_rows": 0.65415297982168,
+              "acc_cut_rows_cb32k": 0.7766306898169874
+            },
+            "c8192": {
+              "acc": 0.755192878338279,
+              "mean_tokens": 8403.28115727003,
+              "cut": 1560,
+              "cut_frac": 0.5786350148367952,
+              "boxed": 683,
+              "acc_cut_rows": 0.6019230769230769,
+              "acc_cut_rows_cb32k": 0.7032051282051283
+            },
+            "c16384": {
+              "acc": 0.7896884272997032,
+              "mean_tokens": 11803.188056379822,
+              "cut": 999,
+              "cut_frac": 0.37054896142433236,
+              "boxed": 403,
+              "acc_cut_rows": 0.5115115115115115,
+              "acc_cut_rows_cb32k": 0.5765765765765766
+            },
+            "df": {
+              "acc": 0.8086053412462908,
+              "mean_tokens": 14691.137240356084,
+              "cut": 261,
+              "cut_frac": 0.09681008902077151,
+              "boxed": 104,
+              "acc_cut_rows": 0.4827586206896552,
+              "acc_cut_rows_cb32k": 0.5363984674329502
+            }
+          },
+          "matched_cap": 23390,
+          "M": {
+            "diff": [
+              0.011498516320474777,
+              -0.0014929525222551923,
+              0.02410979228486647
+            ],
+            "bonf": [
+              0.011498516320474777,
+              -0.007872259314210353,
+              0.0293026706231454
+            ],
+            "token_ratio": 0.9984888995659831,
+            "reading": "not distinguishable from decoding at matched cost",
+            "reading_bonf": "not distinguishable from decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              -0.001112759643916914,
+              -0.014094955489614243,
+              0.010385756676557863
+            ],
+            "bonf": [
+              -0.001112759643916914,
+              -0.020029673590504452,
+              0.015949554896142432
+            ],
+            "reading": "not distinguishable from loop-triggered forcing",
+            "reading_bonf": "not distinguishable from loop-triggered forcing",
+            "base_df_tokens": 17531.694362017803,
+            "arm_cb32k_tokens": 15631.356083086053
+          },
+          "frontier": {
+            "arm_tokens": 15631.356083086053,
+            "base_interp_acc": 0.7995275381968632,
+            "arm_minus_base_frontier": [
+              0.014270681387706596,
+              0.0025779824152972115,
+              0.025819290841234334
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": 17794.01072814426,
+            "token_ratio_at_arm_acc": 0.8784616533001409
+          }
+        }
+      }
+    },
+    "oly_2b": {
+      "n_problems": 674,
+      "n_samples": 4,
+      "arms": {
+        "base": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.5968100890207715,
+              "mean_tokens": 27403.31268545994
+            },
+            "plain": {
+              "acc": 0.37351632047477745,
+              "mean_tokens": 25295.816023738873
+            },
+            "c4096": {
+              "acc": 0.49666172106824924,
+              "mean_tokens": 7213.823442136499,
+              "cut": 2570,
+              "cut_frac": 0.9532640949554896,
+              "boxed": 1868,
+              "acc_cut_rows": 0.4750972762645914,
+              "acc_cut_rows_cb32k": 0.5801556420233464
+            },
+            "c8192": {
+              "acc": 0.5370919881305638,
+              "mean_tokens": 10714.285237388724,
+              "cut": 2323,
+              "cut_frac": 0.8616468842729971,
+              "boxed": 1691,
+              "acc_cut_rows": 0.4709427464485579,
+              "acc_cut_rows_cb32k": 0.5402496771416272
+            },
+            "c16384": {
+              "acc": 0.5667655786350149,
+              "mean_tokens": 16939.327522255193,
+              "cut": 1972,
+              "cut_frac": 0.7314540059347181,
+              "boxed": 1482,
+              "acc_cut_rows": 0.42190669371196754,
+              "acc_cut_rows_cb32k": 0.4629817444219067
+            },
+            "df": {
+              "acc": 0.5841988130563798,
+              "mean_tokens": 20149.975890207716,
+              "cut": 1332,
+              "cut_frac": 0.4940652818991098,
+              "boxed": 1067,
+              "acc_cut_rows": 0.3686186186186186,
+              "acc_cut_rows_cb32k": 0.39414414414414417
+            },
+            "cstar_rule4": {
+              "acc": 0.591246290801187,
+              "mean_tokens": 23201.450667655787,
+              "cut": 1732,
+              "cut_frac": 0.642433234421365,
+              "boxed": 1304,
+              "acc_cut_rows": 0.38683602771362585,
+              "acc_cut_rows_cb32k": 0.39549653579676675
+            }
+          }
+        },
+        "rule4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.6394658753709199,
+              "mean_tokens": 23229.320103857568
+            },
+            "plain": {
+              "acc": 0.5189169139465876,
+              "mean_tokens": 21652.467729970325
+            },
+            "c4096": {
+              "acc": 0.5233679525222552,
+              "mean_tokens": 6912.284495548962,
+              "cut": 2360,
+              "cut_frac": 0.8753709198813057,
+              "boxed": 1664,
+              "acc_cut_rows": 0.4635593220338983,
+              "acc_cut_rows_cb32k": 0.5961864406779661
+            },
+            "c8192": {
+              "acc": 0.5667655786350149,
+              "mean_tokens": 10032.094213649852,
+              "cut": 2068,
+              "cut_frac": 0.7670623145400594,
+              "boxed": 1469,
+              "acc_cut_rows": 0.45019342359767894,
+              "acc_cut_rows_cb32k": 0.5449709864603481
+            },
+            "c16384": {
+              "acc": 0.6012611275964391,
+              "mean_tokens": 15302.16728486647,
+              "cut": 1605,
+              "cut_frac": 0.5953264094955489,
+              "boxed": 1216,
+              "acc_cut_rows": 0.3613707165109034,
+              "acc_cut_rows_cb32k": 0.4255451713395639
+            },
+            "df": {
+              "acc": 0.6212908011869436,
+              "mean_tokens": 18993.148367952523,
+              "cut": 842,
+              "cut_frac": 0.31231454005934717,
+              "boxed": 678,
+              "acc_cut_rows": 0.30760095011876487,
+              "acc_cut_rows_cb32k": 0.3657957244655582
+            }
+          },
+          "matched_cap": 25851,
+          "M": {
+            "diff": [
+              0.04821958456973294,
+              0.033744436201780414,
+              0.0626947329376854
+            ],
+            "bonf": [
+              0.04821958456973294,
+              0.0272821876030333,
+              0.07064066106165508
+            ],
+            "token_ratio": 0.9988002474425778,
+            "reading": "beyond decoding at matched cost",
+            "reading_bonf": "beyond decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              0.05526706231454006,
+              0.04043026706231454,
+              0.07085497032640944
+            ],
+            "bonf": [
+              0.05526706231454006,
+              0.03412462908011869,
+              0.08176825750082421
+            ],
+            "reading": "beyond loop-triggered forcing",
+            "reading_bonf": "beyond loop-triggered forcing",
+            "base_df_tokens": 20149.975890207716,
+            "arm_cb32k_tokens": 23229.320103857568
+          },
+          "frontier": {
+            "arm_tokens": 23229.320103857568,
+            "base_interp_acc": 0.5848255953969659,
+            "arm_minus_base_frontier": [
+              0.05464027997395404,
+              0.040871000717167386,
+              0.06842124720946532
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": null,
+            "token_ratio_at_arm_acc": null
+          }
+        }
+      }
+    },
+    "m500_2b": {
+      "n_problems": 500,
+      "n_samples": 4,
+      "arms": {
+        "base": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.8905,
+              "mean_tokens": 17843.334
+            },
+            "plain": {
+              "acc": 0.673,
+              "mean_tokens": 16938.025
+            },
+            "c4096": {
+              "acc": 0.8145,
+              "mean_tokens": 5650.288,
+              "cut": 1534,
+              "cut_frac": 0.767,
+              "boxed": 725,
+              "acc_cut_rows": 0.7594524119947849,
+              "acc_cut_rows_cb32k": 0.8585397653194263
+            },
+            "c8192": {
+              "acc": 0.8385,
+              "mean_tokens": 8148.105,
+              "cut": 1154,
+              "cut_frac": 0.577,
+              "boxed": 593,
+              "acc_cut_rows": 0.7227036395147314,
+              "acc_cut_rows_cb32k": 0.8128249566724437
+            },
+            "c16384": {
+              "acc": 0.868,
+              "mean_tokens": 12058.353,
+              "cut": 879,
+              "cut_frac": 0.4395,
+              "boxed": 481,
+              "acc_cut_rows": 0.7053469852104665,
+              "acc_cut_rows_cb32k": 0.7565415244596132
+            },
+            "df": {
+              "acc": 0.8775,
+              "mean_tokens": 13356.856,
+              "cut": 604,
+              "cut_frac": 0.302,
+              "boxed": 362,
+              "acc_cut_rows": 0.6556291390728477,
+              "acc_cut_rows_cb32k": 0.6986754966887417
+            },
+            "cstar_rule4": {
+              "acc": 0.8725,
+              "mean_tokens": 12963.5245,
+              "cut": 828,
+              "cut_frac": 0.414,
+              "boxed": 449,
+              "acc_cut_rows": 0.6980676328502415,
+              "acc_cut_rows_cb32k": 0.7415458937198067
+            },
+            "cstar_sp4": {
+              "acc": 0.863,
+              "mean_tokens": 12123.967,
+              "cut": 876,
+              "cut_frac": 0.438,
+              "boxed": 483,
+              "acc_cut_rows": 0.6929223744292238,
+              "acc_cut_rows_cb32k": 0.7557077625570776
+            }
+          }
+        },
+        "rule4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.904,
+              "mean_tokens": 13008.1385
+            },
+            "plain": {
+              "acc": 0.8165,
+              "mean_tokens": 12498.2785
+            },
+            "c4096": {
+              "acc": 0.8335,
+              "mean_tokens": 5098.8455,
+              "cut": 1218,
+              "cut_frac": 0.609,
+              "boxed": 574,
+              "acc_cut_rows": 0.7315270935960592,
+              "acc_cut_rows_cb32k": 0.8472906403940886
+            },
+            "c8192": {
+              "acc": 0.855,
+              "mean_tokens": 7011.3475,
+              "cut": 859,
+              "cut_frac": 0.4295,
+              "boxed": 476,
+              "acc_cut_rows": 0.6728754365541327,
+              "acc_cut_rows_cb32k": 0.7869615832363213
+            },
+            "c16384": {
+              "acc": 0.877,
+              "mean_tokens": 9734.1195,
+              "cut": 586,
+              "cut_frac": 0.293,
+              "boxed": 334,
+              "acc_cut_rows": 0.6228668941979523,
+              "acc_cut_rows_cb32k": 0.7150170648464164
+            },
+            "df": {
+              "acc": 0.8905,
+              "mean_tokens": 10798.6455,
+              "cut": 348,
+              "cut_frac": 0.174,
+              "boxed": 227,
+              "acc_cut_rows": 0.5718390804597702,
+              "acc_cut_rows_cb32k": 0.6494252873563219
+            }
+          },
+          "matched_cap": 18634,
+          "M": {
+            "diff": [
+              0.0315,
+              0.016,
+              0.048
+            ],
+            "bonf": [
+              0.0315,
+              0.007105555555555556,
+              0.0555
+            ],
+            "token_ratio": 0.9965703009696584,
+            "reading": "beyond decoding at matched cost",
+            "reading_bonf": "beyond decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              0.0265,
+              0.0115,
+              0.041
+            ],
+            "bonf": [
+              0.0265,
+              0.0033881944444444445,
+              0.04961180555555552
+            ],
+            "reading": "beyond loop-triggered forcing",
+            "reading_bonf": "beyond loop-triggered forcing",
+            "base_df_tokens": 13356.856,
+            "arm_cb32k_tokens": 13008.1385
+          },
+          "frontier": {
+            "arm_tokens": 13008.1385,
+            "base_interp_acc": 0.8716940784680192,
+            "arm_minus_base_frontier": [
+              0.032305921531980863,
+              0.017325078616870077,
+              0.04744454047013114
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": null,
+            "token_ratio_at_arm_acc": null
+          }
+        },
+        "sp4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.904,
+              "mean_tokens": 12161.6615
+            },
+            "plain": {
+              "acc": 0.835,
+              "mean_tokens": 11728.8795
+            },
+            "c4096": {
+              "acc": 0.836,
+              "mean_tokens": 4988.2985,
+              "cut": 1181,
+              "cut_frac": 0.5905,
+              "boxed": 521,
+              "acc_cut_rows": 0.724809483488569,
+              "acc_cut_rows_cb32k": 0.8399661303979679
+            },
+            "c8192": {
+              "acc": 0.854,
+              "mean_tokens": 6799.3625,
+              "cut": 791,
+              "cut_frac": 0.3955,
+              "boxed": 438,
+              "acc_cut_rows": 0.6460176991150443,
+              "acc_cut_rows_cb32k": 0.7724399494310998
+            },
+            "c16384": {
+              "acc": 0.8805,
+              "mean_tokens": 9242.2095,
+              "cut": 522,
+              "cut_frac": 0.261,
+              "boxed": 315,
+              "acc_cut_rows": 0.5823754789272031,
+              "acc_cut_rows_cb32k": 0.6724137931034483
+            },
+            "df": {
+              "acc": 0.8935,
+              "mean_tokens": 10462.881,
+              "cut": 285,
+              "cut_frac": 0.1425,
+              "boxed": 179,
+              "acc_cut_rows": 0.6,
+              "acc_cut_rows_cb32k": 0.6736842105263158
+            }
+          },
+          "matched_cap": 16536,
+          "M": {
+            "diff": [
+              0.041,
+              0.024,
+              0.0585
+            ],
+            "bonf": [
+              0.041,
+              0.016388194444444445,
+              0.072
+            ],
+            "token_ratio": 0.9969005468537337,
+            "reading": "beyond decoding at matched cost",
+            "reading_bonf": "beyond decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              0.0265,
+              0.011,
+              0.0435
+            ],
+            "bonf": [
+              0.0265,
+              0.003776388888888889,
+              0.05333541666666656
+            ],
+            "reading": "beyond loop-triggered forcing",
+            "reading_bonf": "beyond loop-triggered forcing",
+            "base_df_tokens": 13356.856,
+            "arm_cb32k_tokens": 12161.6615
+          },
+          "frontier": {
+            "arm_tokens": 12161.6615,
+            "base_interp_acc": 0.8684018062029936,
+            "arm_minus_base_frontier": [
+              0.03559819379700646,
+              0.019619219742776382,
+              0.05304002695080928
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": null,
+            "token_ratio_at_arm_acc": null
+          }
+        }
+      }
+    },
+    "m500_08": {
+      "n_problems": 500,
+      "n_samples": 4,
+      "arms": {
+        "base": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.554,
+              "mean_tokens": 33491.874
+            },
+            "plain": {
+              "acc": 0.086,
+              "mean_tokens": 30630.7485
+            },
+            "c4096": {
+              "acc": 0.5365,
+              "mean_tokens": 7058.908,
+              "cut": 1920,
+              "cut_frac": 0.96,
+              "boxed": 1372,
+              "acc_cut_rows": 0.5171875,
+              "acc_cut_rows_cb32k": 0.5354166666666667
+            },
+            "c8192": {
+              "acc": 0.541,
+              "mean_tokens": 10874.733,
+              "cut": 1868,
+              "cut_frac": 0.934,
+              "boxed": 1339,
+              "acc_cut_rows": 0.5085653104925053,
+              "acc_cut_rows_cb32k": 0.5224839400428265
+            },
+            "c16384": {
+              "acc": 0.5385,
+              "mean_tokens": 18399.491,
+              "cut": 1846,
+              "cut_frac": 0.923,
+              "boxed": 1295,
+              "acc_cut_rows": 0.5,
+              "acc_cut_rows_cb32k": 0.5167930660888408
+            },
+            "df": {
+              "acc": 0.5445,
+              "mean_tokens": 10277.285,
+              "cut": 1815,
+              "cut_frac": 0.9075,
+              "boxed": 1285,
+              "acc_cut_rows": 0.50633608815427,
+              "acc_cut_rows_cb32k": 0.5168044077134987
+            },
+            "cstar_rule4": {
+              "acc": 0.5575,
+              "mean_tokens": 24449.3965,
+              "cut": 1845,
+              "cut_frac": 0.9225,
+              "boxed": 1294,
+              "acc_cut_rows": 0.5203252032520326,
+              "acc_cut_rows_cb32k": 0.5165311653116531
+            },
+            "cstar_sp_p50": {
+              "acc": 0.544,
+              "mean_tokens": 22362.5335,
+              "cut": 1845,
+              "cut_frac": 0.9225,
+              "boxed": 1307,
+              "acc_cut_rows": 0.5056910569105691,
+              "acc_cut_rows_cb32k": 0.5165311653116531
+            }
+          }
+        },
+        "rule4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.6265,
+              "mean_tokens": 24439.8395
+            },
+            "plain": {
+              "acc": 0.373,
+              "mean_tokens": 22709.318
+            },
+            "c4096": {
+              "acc": 0.5995,
+              "mean_tokens": 5964.157,
+              "cut": 1629,
+              "cut_frac": 0.8145,
+              "boxed": 907,
+              "acc_cut_rows": 0.5107427869858809,
+              "acc_cut_rows_cb32k": 0.5438919582565992
+            },
+            "c8192": {
+              "acc": 0.6205,
+              "mean_tokens": 8964.6065,
+              "cut": 1424,
+              "cut_frac": 0.712,
+              "boxed": 829,
+              "acc_cut_rows": 0.4768258426966292,
+              "acc_cut_rows_cb32k": 0.48525280898876405
+            },
+            "c16384": {
+              "acc": 0.629,
+              "mean_tokens": 14330.216,
+              "cut": 1273,
+              "cut_frac": 0.6365,
+              "boxed": 750,
+              "acc_cut_rows": 0.4351924587588374,
+              "acc_cut_rows_cb32k": 0.4312647289866457
+            },
+            "df": {
+              "acc": 0.609,
+              "mean_tokens": 9010.15,
+              "cut": 1338,
+              "cut_frac": 0.669,
+              "boxed": 812,
+              "acc_cut_rows": 0.4439461883408072,
+              "acc_cut_rows_cb32k": 0.4701046337817638
+            }
+          },
+          "matched_cap": 22949,
+          "M": {
+            "diff": [
+              0.069,
+              0.05,
+              0.08801249999999992
+            ],
+            "bonf": [
+              0.069,
+              0.04077638888888889,
+              0.09784166666666624
+            ],
+            "token_ratio": 1.0003910418478812,
+            "reading": "beyond decoding at matched cost",
+            "reading_bonf": "beyond decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              0.082,
+              0.0635,
+              0.1015
+            ],
+            "bonf": [
+              0.082,
+              0.05505277777777778,
+              0.10994722222222209
+            ],
+            "reading": "beyond loop-triggered forcing",
+            "reading_bonf": "beyond loop-triggered forcing",
+            "base_df_tokens": 10277.285,
+            "arm_cb32k_tokens": 24439.8395
+          },
+          "frontier": {
+            "arm_tokens": 24439.8395,
+            "base_interp_acc": 0.5447034870006944,
+            "arm_minus_base_frontier": [
+              0.08179651299930557,
+              0.0642581298066259,
+              0.10089926149216323
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": null,
+            "token_ratio_at_arm_acc": null
+          }
+        },
+        "sp_p50": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.645,
+              "mean_tokens": 22338.7555
+            },
+            "plain": {
+              "acc": 0.497,
+              "mean_tokens": 20830.162
+            },
+            "c4096": {
+              "acc": 0.583,
+              "mean_tokens": 6277.1185,
+              "cut": 1624,
+              "cut_frac": 0.812,
+              "boxed": 1103,
+              "acc_cut_rows": 0.48645320197044334,
+              "acc_cut_rows_cb32k": 0.562807881773399
+            },
+            "c8192": {
+              "acc": 0.612,
+              "mean_tokens": 9216.7915,
+              "cut": 1427,
+              "cut_frac": 0.7135,
+              "boxed": 1003,
+              "acc_cut_rows": 0.46180798878766643,
+              "acc_cut_rows_cb32k": 0.5080588647512263
+            },
+            "c16384": {
+              "acc": 0.6325,
+              "mean_tokens": 14307.5105,
+              "cut": 1174,
+              "cut_frac": 0.587,
+              "boxed": 881,
+              "acc_cut_rows": 0.4088586030664395,
+              "acc_cut_rows_cb32k": 0.4301533219761499
+            },
+            "df": {
+              "acc": 0.6255,
+              "mean_tokens": 13680.9385,
+              "cut": 1047,
+              "cut_frac": 0.5235,
+              "boxed": 792,
+              "acc_cut_rows": 0.396370582617001,
+              "acc_cut_rows_cb32k": 0.43361986628462273
+            }
+          },
+          "matched_cap": 20672,
+          "M": {
+            "diff": [
+              0.101,
+              0.0805,
+              0.1235
+            ],
+            "bonf": [
+              0.101,
+              0.06888819444444445,
+              0.1325
+            ],
+            "token_ratio": 1.001064428141487,
+            "reading": "beyond decoding at matched cost",
+            "reading_bonf": "beyond decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              0.1005,
+              0.0815,
+              0.12151249999999993
+            ],
+            "bonf": [
+              0.1005,
+              0.06938819444444445,
+              0.13161180555555552
+            ],
+            "reading": "beyond loop-triggered forcing",
+            "reading_bonf": "beyond loop-triggered forcing",
+            "base_df_tokens": 10277.285,
+            "arm_cb32k_tokens": 22338.7555
+          },
+          "frontier": {
+            "arm_tokens": 22338.7555,
+            "base_interp_acc": 0.5425456566567387,
+            "arm_minus_base_frontier": [
+              0.10245434334326131,
+              0.08280962352613443,
+              0.12371305322718802
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": null,
+            "token_ratio_at_arm_acc": null
+          }
+        }
+      }
+    },
+    "m500g_9b": {
+      "n_problems": 500,
+      "n_samples": 1,
+      "arms": {
+        "base": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.98,
+              "mean_tokens": 15391.704
+            },
+            "plain": {
+              "acc": 0.78,
+              "mean_tokens": 15102.82
+            },
+            "c4096": {
+              "acc": 0.956,
+              "mean_tokens": 4455.74,
+              "cut": 350,
+              "cut_frac": 0.7,
+              "boxed": 38,
+              "acc_cut_rows": 0.9371428571428572,
+              "acc_cut_rows_cb32k": 0.9714285714285714
+            },
+            "c8192": {
+              "acc": 0.972,
+              "mean_tokens": 6785.08,
+              "cut": 263,
+              "cut_frac": 0.526,
+              "boxed": 22,
+              "acc_cut_rows": 0.9467680608365019,
+              "acc_cut_rows_cb32k": 0.9619771863117871
+            },
+            "c16384": {
+              "acc": 0.98,
+              "mean_tokens": 10264.154,
+              "cut": 182,
+              "cut_frac": 0.364,
+              "boxed": 14,
+              "acc_cut_rows": 0.9505494505494505,
+              "acc_cut_rows_cb32k": 0.9505494505494505
+            },
+            "df": {
+              "acc": 0.974,
+              "mean_tokens": 8113.762,
+              "cut": 164,
+              "cut_frac": 0.328,
+              "boxed": 15,
+              "acc_cut_rows": 0.9390243902439024,
+              "acc_cut_rows_cb32k": 0.9573170731707317
+            },
+            "cstar_rule4": {
+              "acc": 0.972,
+              "mean_tokens": 7596.512,
+              "cut": 237,
+              "cut_frac": 0.474,
+              "boxed": 20,
+              "acc_cut_rows": 0.9451476793248945,
+              "acc_cut_rows_cb32k": 0.9620253164556962
+            }
+          }
+        },
+        "rule4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.978,
+              "mean_tokens": 7500.608
+            },
+            "plain": {
+              "acc": 0.922,
+              "mean_tokens": 7392.952
+            },
+            "c4096": {
+              "acc": 0.95,
+              "mean_tokens": 3804.128,
+              "cut": 206,
+              "cut_frac": 0.412,
+              "boxed": 32,
+              "acc_cut_rows": 0.8786407766990292,
+              "acc_cut_rows_cb32k": 0.9466019417475728
+            },
+            "c8192": {
+              "acc": 0.974,
+              "mean_tokens": 4937.852,
+              "cut": 117,
+              "cut_frac": 0.234,
+              "boxed": 13,
+              "acc_cut_rows": 0.8974358974358975,
+              "acc_cut_rows_cb32k": 0.9145299145299145
+            },
+            "c16384": {
+              "acc": 0.98,
+              "mean_tokens": 6148.648,
+              "cut": 52,
+              "cut_frac": 0.104,
+              "boxed": 9,
+              "acc_cut_rows": 0.8461538461538461,
+              "acc_cut_rows_cb32k": 0.8269230769230769
+            },
+            "df": {
+              "acc": 0.97,
+              "mean_tokens": 5615.312,
+              "cut": 53,
+              "cut_frac": 0.106,
+              "boxed": 11,
+              "acc_cut_rows": 0.8113207547169812,
+              "acc_cut_rows_cb32k": 0.8867924528301887
+            }
+          },
+          "matched_cap": 9833,
+          "M": {
+            "diff": [
+              0.006,
+              -0.006,
+              0.018
+            ],
+            "bonf": [
+              0.006,
+              -0.012,
+              0.024
+            ],
+            "token_ratio": 1.0127861634683482,
+            "reading": "not distinguishable from decoding at matched cost",
+            "reading_bonf": "not distinguishable from decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              0.004,
+              -0.008,
+              0.018
+            ],
+            "bonf": [
+              0.004,
+              -0.016,
+              0.024
+            ],
+            "reading": "not distinguishable from loop-triggered forcing",
+            "reading_bonf": "not distinguishable from loop-triggered forcing",
+            "base_df_tokens": 8113.762,
+            "arm_cb32k_tokens": 7500.608
+          },
+          "frontier": {
+            "arm_tokens": 7500.608,
+            "base_interp_acc": 0.9736453297630346,
+            "arm_minus_base_frontier": [
+              0.004354670236965341,
+              -0.00863158508717424,
+              0.0173514036066009
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": 9394.3855,
+            "token_ratio_at_arm_acc": 0.7984139037087631
+          }
+        }
+      }
+    },
+    "m500g_4b": {
+      "n_problems": 500,
+      "n_samples": 1,
+      "arms": {
+        "base": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.966,
+              "mean_tokens": 18369.94
+            },
+            "plain": {
+              "acc": 0.692,
+              "mean_tokens": 17918.168
+            },
+            "c4096": {
+              "acc": 0.938,
+              "mean_tokens": 4636.432,
+              "cut": 374,
+              "cut_frac": 0.748,
+              "boxed": 51,
+              "acc_cut_rows": 0.9171122994652406,
+              "acc_cut_rows_cb32k": 0.9545454545454546
+            },
+            "c8192": {
+              "acc": 0.958,
+              "mean_tokens": 7204.02,
+              "cut": 287,
+              "cut_frac": 0.574,
+              "boxed": 36,
+              "acc_cut_rows": 0.926829268292683,
+              "acc_cut_rows_cb32k": 0.9407665505226481
+            },
+            "c16384": {
+              "acc": 0.968,
+              "mean_tokens": 11295.248,
+              "cut": 230,
+              "cut_frac": 0.46,
+              "boxed": 20,
+              "acc_cut_rows": 0.9304347826086956,
+              "acc_cut_rows_cb32k": 0.9260869565217391
+            },
+            "df": {
+              "acc": 0.964,
+              "mean_tokens": 8004.782,
+              "cut": 229,
+              "cut_frac": 0.458,
+              "boxed": 27,
+              "acc_cut_rows": 0.9213973799126638,
+              "acc_cut_rows_cb32k": 0.925764192139738
+            },
+            "cstar_rule4": {
+              "acc": 0.966,
+              "mean_tokens": 11097.478,
+              "cut": 232,
+              "cut_frac": 0.464,
+              "boxed": 21,
+              "acc_cut_rows": 0.9267241379310345,
+              "acc_cut_rows_cb32k": 0.9267241379310345
+            }
+          }
+        },
+        "rule4": {
+          "variants": {
+            "cb32k": {
+              "acc": 0.946,
+              "mean_tokens": 11088.58
+            },
+            "plain": {
+              "acc": 0.83,
+              "mean_tokens": 10747.986
+            },
+            "c4096": {
+              "acc": 0.938,
+              "mean_tokens": 4024.464,
+              "cut": 245,
+              "cut_frac": 0.49,
+              "boxed": 37,
+              "acc_cut_rows": 0.8734693877551021,
+              "acc_cut_rows_cb32k": 0.889795918367347
+            },
+            "c8192": {
+              "acc": 0.942,
+              "mean_tokens": 5556.388,
+              "cut": 164,
+              "cut_frac": 0.328,
+              "boxed": 29,
+              "acc_cut_rows": 0.8292682926829268,
+              "acc_cut_rows_cb32k": 0.8414634146341463
+            },
+            "c16384": {
+              "acc": 0.95,
+              "mean_tokens": 7640.57,
+              "cut": 113,
+              "cut_frac": 0.226,
+              "boxed": 26,
+              "acc_cut_rows": 0.7964601769911505,
+              "acc_cut_rows_cb32k": 0.7787610619469026
+            },
+            "df": {
+              "acc": 0.948,
+              "mean_tokens": 5982.854,
+              "cut": 110,
+              "cut_frac": 0.22,
+              "boxed": 23,
+              "acc_cut_rows": 0.7909090909090909,
+              "acc_cut_rows_cb32k": 0.7818181818181819
+            }
+          },
+          "matched_cap": 15953,
+          "M": {
+            "diff": [
+              -0.02,
+              -0.038,
+              -0.004
+            ],
+            "bonf": [
+              -0.02,
+              -0.05,
+              0.004447222222222081
+            ],
+            "token_ratio": 1.000802447202437,
+            "reading": "below decoding at matched cost",
+            "reading_bonf": "not distinguishable from decoding at matched cost"
+          },
+          "D": {
+            "diff": [
+              -0.018,
+              -0.038,
+              0.002
+            ],
+            "bonf": [
+              -0.018,
+              -0.04644722222222222,
+              0.014
+            ],
+            "reading": "not distinguishable from loop-triggered forcing",
+            "reading_bonf": "not distinguishable from loop-triggered forcing",
+            "base_df_tokens": 8004.782,
+            "arm_cb32k_tokens": 11088.58
+          },
+          "frontier": {
+            "arm_tokens": 11088.58,
+            "base_interp_acc": 0.9674948509347315,
+            "arm_minus_base_frontier": [
+              -0.02149485093473158,
+              -0.04004329382909462,
+              -0.0034667458052080147
+            ],
+            "boot_used": 2000,
+            "base_tokens_at_arm_acc": 5663.4672,
+            "token_ratio_at_arm_acc": 1.9579136964013846
+          }
+        }
+      }
+    }
+  },
+  "readings": {
+    "M_oly_9b_rule4": "beyond decoding at matched cost",
+    "D_oly_9b_rule4": "not distinguishable from loop-triggered forcing",
+    "M_oly_9b_rule4_bonf": "beyond decoding at matched cost",
+    "D_oly_9b_rule4_bonf": "not distinguishable from loop-triggered forcing",
+    "M_oly_4b_rule4": "not distinguishable from decoding at matched cost",
+    "D_oly_4b_rule4": "not distinguishable from loop-triggered forcing",
+    "M_oly_4b_rule4_bonf": "not distinguishable from decoding at matched cost",
+    "D_oly_4b_rule4_bonf": "not distinguishable from loop-triggered forcing",
+    "M_oly_2b_rule4": "beyond decoding at matched cost",
+    "D_oly_2b_rule4": "beyond loop-triggered forcing",
+    "M_oly_2b_rule4_bonf": "beyond decoding at matched cost",
+    "D_oly_2b_rule4_bonf": "beyond loop-triggered forcing",
+    "M_m500_2b_rule4": "beyond decoding at matched cost",
+    "D_m500_2b_rule4": "beyond loop-triggered forcing",
+    "M_m500_2b_rule4_bonf": "beyond decoding at matched cost",
+    "D_m500_2b_rule4_bonf": "beyond loop-triggered forcing",
+    "M_m500_2b_sp4": "beyond decoding at matched cost",
+    "D_m500_2b_sp4": "beyond loop-triggered forcing",
+    "M_m500_2b_sp4_bonf": "beyond decoding at matched cost",
+    "D_m500_2b_sp4_bonf": "beyond loop-triggered forcing",
+    "M_m500_08_rule4": "beyond decoding at matched cost",
+    "D_m500_08_rule4": "beyond loop-triggered forcing",
+    "M_m500_08_rule4_bonf": "beyond decoding at matched cost",
+    "D_m500_08_rule4_bonf": "beyond loop-triggered forcing",
+    "M_m500_08_sp_p50": "beyond decoding at matched cost",
+    "D_m500_08_sp_p50": "beyond loop-triggered forcing",
+    "M_m500_08_sp_p50_bonf": "beyond decoding at matched cost",
+    "D_m500_08_sp_p50_bonf": "beyond loop-triggered forcing",
+    "M_m500g_9b_rule4": "not distinguishable from decoding at matched cost",
+    "D_m500g_9b_rule4": "not distinguishable from loop-triggered forcing",
+    "M_m500g_9b_rule4_bonf": "not distinguishable from decoding at matched cost",
+    "D_m500g_9b_rule4_bonf": "not distinguishable from loop-triggered forcing",
+    "M_m500g_4b_rule4": "below decoding at matched cost",
+    "D_m500g_4b_rule4": "not distinguishable from loop-triggered forcing",
+    "M_m500g_4b_rule4_bonf": "not distinguishable from decoding at matched cost",
+    "D_m500g_4b_rule4_bonf": "not distinguishable from loop-triggered forcing"
+  },
+  "checks": {
+    "s3f/oly_9b/base/c4096": true,
+    "s3f/oly_9b/base/c8192": true,
+    "s3f/oly_9b/base/c16384": true,
+    "s3f/oly_9b/base/df": true,
+    "s3f/oly_9b/base/cstar_rule4": true,
+    "s3f/oly_9b/rule4/c4096": true,
+    "s3f/oly_9b/rule4/c8192": true,
+    "s3f/oly_9b/rule4/c16384": true,
+    "s3f/oly_9b/rule4/df": true,
+    "s3f/oly_4b/base/c4096": true,
+    "s3f/oly_4b/base/c8192": true,
+    "s3f/oly_4b/base/c16384": true,
+    "s3f/oly_4b/base/df": true,
+    "s3f/oly_4b/base/cstar_rule4": true,
+    "s3f/oly_4b/rule4/c4096": true,
+    "s3f/oly_4b/rule4/c8192": true,
+    "s3f/oly_4b/rule4/c16384": true,
+    "s3f/oly_4b/rule4/df": true,
+    "s3f/oly_2b/base/c4096": true,
+    "s3f/oly_2b/base/c8192": true,
+    "s3f/oly_2b/base/c16384": true,
+    "s3f/oly_2b/base/df": true,
+    "s3f/oly_2b/base/cstar_rule4": true,
+    "s3f/oly_2b/rule4/c4096": true,
+    "s3f/oly_2b/rule4/c8192": true,
+    "s3f/oly_2b/rule4/c16384": true,
+    "s3f/oly_2b/rule4/df": true,
+    "s3f/m500_2b/base/c4096": true,
+    "s3f/m500_2b/base/c8192": true,
+    "s3f/m500_2b/base/c16384": true,
+    "s3f/m500_2b/base/df": true,
+    "s3f/m500_2b/base/cstar_rule4": true,
+    "s3f/m500_2b/base/cstar_sp4": true,
+    "s3f/m500_2b/rule4/c4096": true,
+    "s3f/m500_2b/rule4/c8192": true,
+    "s3f/m500_2b/rule4/c16384": true,
+    "s3f/m500_2b/rule4/df": true,
+    "s3f/m500_2b/sp4/c4096": true,
+    "s3f/m500_2b/sp4/c8192": true,
+    "s3f/m500_2b/sp4/c16384": true,
+    "s3f/m500_2b/sp4/df": true,
+    "s3f/m500_08/base/c4096": true,
+    "s3f/m500_08/base/c8192": true,
+    "s3f/m500_08/base/c16384": true,
+    "s3f/m500_08/base/df": true,
+    "s3f/m500_08/base/cstar_rule4": true,
+    "s3f/m500_08/base/cstar_sp_p50": true,
+    "s3f/m500_08/rule4/c4096": true,
+    "s3f/m500_08/rule4/c8192": true,
+    "s3f/m500_08/rule4/c16384": true,
+    "s3f/m500_08/rule4/df": true,
+    "s3f/m500_08/sp_p50/c4096": true,
+    "s3f/m500_08/sp_p50/c8192": true,
+    "s3f/m500_08/sp_p50/c16384": true,
+    "s3f/m500_08/sp_p50/df": true,
+    "s3f/m500g_9b/base/c4096": true,
+    "s3f/m500g_9b/base/c8192": true,
+    "s3f/m500g_9b/base/c16384": true,
+    "s3f/m500g_9b/base/df": true,
+    "s3f/m500g_9b/base/cstar_rule4": true,
+    "s3f/m500g_9b/rule4/c4096": true,
+    "s3f/m500g_9b/rule4/c8192": true,
+    "s3f/m500g_9b/rule4/c16384": true,
+    "s3f/m500g_9b/rule4/df": true,
+    "s3f/m500g_4b/base/c4096": true,
+    "s3f/m500g_4b/base/c8192": true,
+    "s3f/m500g_4b/base/c16384": true,
+    "s3f/m500g_4b/base/df": true,
+    "s3f/m500g_4b/base/cstar_rule4": true,
+    "s3f/m500g_4b/rule4/c4096": true,
+    "s3f/m500g_4b/rule4/c8192": true,
+    "s3f/m500g_4b/rule4/c16384": true,
+    "s3f/m500g_4b/rule4/df": true
+  },
+  "seed": 82,
+  "n_boot": 2000,
+  "k_primary": 18,
+  "tol": 0.1
+}

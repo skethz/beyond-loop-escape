@@ -1,0 +1,191 @@
+{
+  "A": {
+    "base": {
+      "L": 0.302,
+      "acc": 0.673,
+      "cut": 0.322,
+      "n_samples": 2000
+    },
+    "rule4": {
+      "L": 0.174,
+      "acc": 0.8165,
+      "cut": 0.165,
+      "n_samples": 2000,
+      "dL": [
+        -0.128,
+        -0.1515,
+        -0.1055
+      ],
+      "dacc": [
+        0.1435,
+        0.1195,
+        0.1675
+      ]
+    },
+    "rulectl4": {
+      "L": 0.31,
+      "acc": 0.6695,
+      "cut": 0.3285,
+      "n_samples": 2000,
+      "dL": [
+        0.008,
+        -0.0135,
+        0.028
+      ],
+      "dacc": [
+        -0.0035,
+        -0.0215,
+        0.013
+      ]
+    },
+    "attnrule4": {
+      "L": 0.1885,
+      "acc": 0.696,
+      "cut": 0.2975,
+      "n_samples": 2000,
+      "dL": [
+        -0.1135,
+        -0.1395,
+        -0.08648750000000006
+      ],
+      "dacc": [
+        0.023,
+        0.002,
+        0.0445
+      ]
+    },
+    "attnrulectl4": {
+      "L": 0.9135,
+      "acc": 0.0755,
+      "cut": 0.9185,
+      "n_samples": 2000,
+      "dL": [
+        0.6115,
+        0.5789875,
+        0.6445124999999999
+      ],
+      "dacc": [
+        -0.5975,
+        -0.632,
+        -0.562
+      ]
+    },
+    "gdnabl4": {
+      "L": 0.1725,
+      "acc": 0.8245,
+      "cut": 0.164,
+      "n_samples": 2000,
+      "dL": [
+        -0.1295,
+        -0.1555,
+        -0.104
+      ],
+      "dacc": [
+        0.1515,
+        0.127,
+        0.175
+      ]
+    },
+    "gdnablctl4": {
+      "L": 0.3255,
+      "acc": 0.6565,
+      "cut": 0.342,
+      "n_samples": 2000,
+      "dL": [
+        0.0235,
+        0.0055,
+        0.043512499999999926
+      ],
+      "dacc": [
+        -0.0165,
+        -0.0335,
+        0.002
+      ]
+    }
+  },
+  "B": {
+    "base": {
+      "L": 0.086,
+      "acc": 0.94,
+      "cut": 0.022,
+      "n_samples": 500
+    },
+    "attnrule4": {
+      "L": 0.052,
+      "acc": 0.944,
+      "cut": 0.016,
+      "n_samples": 500,
+      "dL": [
+        -0.034,
+        -0.062,
+        -0.008
+      ],
+      "dacc": [
+        0.004,
+        -0.016,
+        0.024
+      ]
+    },
+    "attnrulectl4": {
+      "L": 0.054,
+      "acc": 0.948,
+      "cut": 0.022,
+      "n_samples": 500,
+      "dL": [
+        -0.032,
+        -0.058,
+        -0.008
+      ],
+      "dacc": [
+        0.008,
+        -0.01,
+        0.026
+      ]
+    }
+  },
+  "C": {
+    "base": {
+      "L": 0.018,
+      "acc": 0.924,
+      "cut": 0.022,
+      "n_samples": 500
+    }
+  },
+  "unfinished": [
+    "hy/g/nem4b_ssmrule4",
+    "hy/g/nem4b_ssmrulectl4"
+  ],
+  "rule_B": {
+    "top10": [
+      "L22H13",
+      "L13H29",
+      "L24H22",
+      "L20H13",
+      "L33H15",
+      "L7H7",
+      "L14H31",
+      "L28H30",
+      "L13H11",
+      "L19H20"
+    ],
+    "window": [
+      2048,
+      8192
+    ],
+    "ns_used": 16,
+    "check_hf_greedy_agree": 0.9934896007180214,
+    "check_partial_vs_full_max_abs": 0.0,
+    "check_lm_head_vs_forward_max_abs": 0.0
+  },
+  "arm_status": {
+    "B": "untestable (no headroom)",
+    "C": "untestable (no headroom)"
+  },
+  "predictions": {
+    "HY-A1": "holds",
+    "HY-A2": "removing the GDN heads suffices",
+    "HY-B1": "untestable (no headroom)",
+    "HY-C1": "untestable (no headroom)",
+    "HY-L": "recurrent-specific within Qwen3.5-2B; pure-attention arm not tested [HY-B1: untestable (no headroom)] [HY-C1: untestable (no headroom)]"
+  }
+}

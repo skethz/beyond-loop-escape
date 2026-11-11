@@ -1,0 +1,194 @@
+{
+  "base": {
+    "q2b": {
+      "plain": 0.3735,
+      "cb": 0.5968,
+      "C": 0.2233
+    },
+    "q4b": {
+      "plain": 0.7047,
+      "cb": 0.8164,
+      "C": 0.1116
+    },
+    "q9b": {
+      "plain": 0.7511,
+      "cb": 0.8468,
+      "C": 0.0957
+    }
+  },
+  "R3": {
+    "size": "q2b",
+    "plain": 0.3498,
+    "cb": 0.47,
+    "d_plain": [
+      -0.0237,
+      -0.0427,
+      -0.0056
+    ],
+    "d_cb": [
+      -0.1269,
+      -0.1454,
+      -0.1079
+    ],
+    "recovery": -0.106
+  },
+  "sp4": {
+    "size": "q2b",
+    "plain": 0.5334,
+    "cb": 0.6276,
+    "d_plain": [
+      0.1599,
+      0.1384,
+      0.1829
+    ],
+    "d_cb": [
+      0.0308,
+      0.0159,
+      0.0449
+    ],
+    "recovery": 0.716
+  },
+  "rule4_2b": {
+    "size": "q2b",
+    "plain": 0.5189,
+    "cb": 0.6395,
+    "d_plain": [
+      0.1454,
+      0.1261,
+      0.1658
+    ],
+    "d_cb": [
+      0.0427,
+      0.0282,
+      0.0575
+    ],
+    "recovery": 0.651
+  },
+  "rule4_4b": {
+    "size": "q4b",
+    "plain": 0.7548,
+    "cb": 0.8138,
+    "d_plain": [
+      0.0501,
+      0.0356,
+      0.0649
+    ],
+    "d_cb": [
+      -0.0026,
+      -0.0145,
+      0.0093
+    ],
+    "recovery": 0.449
+  },
+  "rulectl4_4b": {
+    "size": "q4b",
+    "plain": 0.72,
+    "cb": 0.8231,
+    "d_plain": [
+      0.0152,
+      0.0041,
+      0.0267
+    ],
+    "d_cb": [
+      0.0067,
+      -0.0052,
+      0.0182
+    ],
+    "recovery": 0.136
+  },
+  "rule4_9b": {
+    "size": "q9b",
+    "plain": 0.7967,
+    "cb": 0.8516,
+    "d_plain": [
+      0.0456,
+      0.033,
+      0.0597
+    ],
+    "d_cb": [
+      0.0048,
+      -0.007,
+      0.0163
+    ],
+    "recovery": 0.476
+  },
+  "rulectl4_9b": {
+    "size": "q9b",
+    "plain": 0.7604,
+    "cb": 0.8409,
+    "d_plain": [
+      0.0093,
+      -0.0015,
+      0.0204
+    ],
+    "d_cb": [
+      -0.0059,
+      -0.0163,
+      0.0041
+    ],
+    "recovery": 0.097
+  },
+  "contrasts_cb": {
+    "sp4-R3": [
+      0.1576,
+      0.1369,
+      0.1792
+    ],
+    "rule4_2b-R3": [
+      0.1695,
+      0.1476,
+      0.1914
+    ],
+    "rule4_4b-rulectl4_4b": [
+      -0.0093,
+      -0.0223,
+      0.003
+    ],
+    "rule4_9b-rulectl4_9b": [
+      0.0108,
+      0.0,
+      0.0215
+    ]
+  },
+  "predictions": {
+    "HCB-P1": "holds",
+    "HCB-P2": "holds",
+    "HCB-P3": "holds"
+  },
+  "labels": {
+    "sp4": "beyond forcing",
+    "rule4_2b": "beyond forcing",
+    "rule4_4b": "within forcing",
+    "rule4_9b": "within forcing",
+    "rulectl4_4b": "within forcing",
+    "rulectl4_9b": "within forcing",
+    "rule4_4b-rulectl4_4b": "not specific under forcing",
+    "rule4_9b-rulectl4_9b": "not specific under forcing"
+  },
+  "unfinished": [],
+  "bootstrap": {
+    "B": 2000,
+    "seed": 47
+  },
+  "arm_root": "runs/hcb/olympiadcb",
+  "grade_mismatch": {
+    "runs/s1y/olympiadcb/q2b": [],
+    "runs/s1y/olympiadcb/q4b": [
+      "olympiad_2423#0",
+      "olympiad_2423#1",
+      "olympiad_2423#2",
+      "olympiad_2423#3"
+    ],
+    "runs/s1y/olympiadcb/q9b": [
+      "olympiad_2303#0",
+      "olympiad_2303#1"
+    ],
+    "runs/hcb/olympiadcb/q2b_col_r3_s-24": [],
+    "runs/hcb/olympiadcb/q2b_alog_sp4": [],
+    "runs/hcb/olympiadcb/q2b_alog_rule4": [],
+    "runs/hcb/olympiadcb/q4b_alog_rule4": [],
+    "runs/hcb/olympiadcb/q4b_alog_rulectl4": [],
+    "runs/hcb/olympiadcb/q9b_alog_rule4": [],
+    "runs/hcb/olympiadcb/q9b_alog_rulectl4": []
+  }
+}
