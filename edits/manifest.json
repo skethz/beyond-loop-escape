@@ -80,7 +80,40 @@
             "L4H9",
             "L2H23"
           ],
-          "note": "the 4B indices, applied to the 9B model"
+          "note": "the 4B indices, applied to the 9B model (the rows labelled 9B in the paper)"
+        },
+        "9B, selected on the 9B base": {
+          "heads": [
+            "L4H9",
+            "L21H7",
+            "L17H6",
+            "L10H16"
+          ],
+          "matched_control_heads": [
+            "L4H27",
+            "L21H10",
+            "L17H19",
+            "L10H9"
+          ],
+          "note": "the rule run on the 9B base itself; results in results/n9_analysis.json (arm rule9)"
+        },
+        "2B, selected from OlympiadBench loops": {
+          "heads": [
+            "L12H12",
+            "L4H11",
+            "L1H7",
+            "L8H9"
+          ],
+          "note": "results/ds_analysis.json (arm ds)"
+        },
+        "4B, selected from OlympiadBench loops": {
+          "heads": [
+            "L1H5",
+            "L22H4",
+            "L17H6",
+            "L20H13"
+          ],
+          "note": "results/ds_analysis.json (arm ds)"
         }
       },
       "control": "tools/apply_edit.py --edit matched-control with the same heads",

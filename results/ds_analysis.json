@@ -1,0 +1,258 @@
+{
+  "part": "ds",
+  "sizes": {
+    "2b": {
+      "build": {
+        "ds": [
+          "L12H12",
+          "L4H11",
+          "L1H7",
+          "L8H9"
+        ],
+        "math": [
+          "L14H9",
+          "L17H13",
+          "L17H8",
+          "L12H12"
+        ],
+        "overlap": [
+          "L12H12"
+        ],
+        "n_overlap": 1,
+        "ds_equals_math": false,
+        "math_rank_in_ds_top10": {
+          "L14H9": null,
+          "L17H13": null,
+          "L17H8": null,
+          "L12H12": 1
+        }
+      },
+      "P1": {
+        "n_overlap": 1,
+        "holds": false
+      },
+      "n_problems": 500,
+      "arms": {
+        "base": {
+          "correct": 0.673,
+          "looped": 0.302,
+          "cut": 0.322
+        },
+        "math": {
+          "correct": 0.8165,
+          "looped": 0.174,
+          "cut": 0.165
+        },
+        "ds": {
+          "correct": 0.767,
+          "looped": 0.2785,
+          "cut": 0.2215
+        }
+      },
+      "P2": {
+        "diff": [
+          0.094,
+          0.073,
+          0.1165
+        ],
+        "bonf": [
+          0.094,
+          0.0675,
+          0.12383541666666656
+        ],
+        "label": "beyond",
+        "label_bonf": "beyond"
+      },
+      "P3": {
+        "diff": [
+          -0.0495,
+          -0.067,
+          -0.0315
+        ],
+        "bonf": [
+          -0.0495,
+          -0.072,
+          -0.02516458333333344
+        ],
+        "label": "below",
+        "label_bonf": "below"
+      },
+      "P4": {
+        "diff": [
+          -0.0235,
+          -0.0445,
+          -0.002
+        ],
+        "bonf": [
+          -0.0235,
+          -0.0515,
+          0.004
+        ],
+        "label": "below",
+        "label_bonf": "not distinguishable"
+      },
+      "math_minus_base": [
+        0.1435,
+        0.1205,
+        0.168
+      ],
+      "holds": {
+        "P2": true,
+        "P3": false,
+        "P4": true
+      },
+      "holds_bonf": {
+        "P2": true,
+        "P3": false,
+        "P4": false
+      },
+      "DS_L": "smaller gain",
+      "DS_L_bonf": "smaller gain",
+      "excl_math_rule_problems": {
+        "n_problems": 486,
+        "ds-math": [
+          -0.050411522633744855,
+          -0.06738683127572016,
+          -0.032407407407407406
+        ],
+        "ds-base": [
+          0.09207818930041152,
+          0.07047325102880658,
+          0.11369598765432092
+        ],
+        "math-base": [
+          0.14248971193415638,
+          0.11779835390946503,
+          0.16565072016460897
+        ]
+      }
+    },
+    "4b": {
+      "build": {
+        "ds": [
+          "L1H5",
+          "L22H4",
+          "L17H6",
+          "L20H13"
+        ],
+        "math": [
+          "L17H6",
+          "L21H7",
+          "L4H9",
+          "L2H23"
+        ],
+        "overlap": [
+          "L17H6"
+        ],
+        "n_overlap": 1,
+        "ds_equals_math": false,
+        "math_rank_in_ds_top10": {
+          "L17H6": 3,
+          "L21H7": null,
+          "L4H9": null,
+          "L2H23": null
+        }
+      },
+      "P1": {
+        "n_overlap": 1,
+        "holds": false
+      },
+      "n_problems": 500,
+      "arms": {
+        "base": {
+          "correct": 0.692,
+          "looped": 0.458,
+          "cut": 0.424
+        },
+        "math": {
+          "correct": 0.83,
+          "looped": 0.22,
+          "cut": 0.208
+        },
+        "ds": {
+          "correct": 0.77,
+          "looped": 0.396,
+          "cut": 0.356
+        }
+      },
+      "P2": {
+        "diff": [
+          0.078,
+          0.032,
+          0.12404999999999973
+        ],
+        "bonf": [
+          0.078,
+          0.012658333333333332,
+          0.142
+        ],
+        "label": "beyond",
+        "label_bonf": "beyond"
+      },
+      "P3": {
+        "diff": [
+          -0.06,
+          -0.1,
+          -0.022
+        ],
+        "bonf": [
+          -0.06,
+          -0.112,
+          -0.01
+        ],
+        "label": "below",
+        "label_bonf": "below"
+      },
+      "P4": {
+        "diff": [
+          -0.062,
+          -0.114,
+          -0.011950000000000273
+        ],
+        "bonf": [
+          -0.062,
+          -0.126,
+          0.004
+        ],
+        "label": "below",
+        "label_bonf": "not distinguishable"
+      },
+      "math_minus_base": [
+        0.138,
+        0.096,
+        0.182
+      ],
+      "holds": {
+        "P2": true,
+        "P3": false,
+        "P4": true
+      },
+      "holds_bonf": {
+        "P2": true,
+        "P3": false,
+        "P4": false
+      },
+      "DS_L": "smaller gain",
+      "DS_L_bonf": "smaller gain",
+      "excl_math_rule_problems": {
+        "n_problems": 484,
+        "ds-math": [
+          -0.05785123966942149,
+          -0.09509297520661157,
+          -0.01859504132231405
+        ],
+        "ds-base": [
+          0.0743801652892562,
+          0.028925619834710745,
+          0.11983471074380166
+        ],
+        "math-base": [
+          0.1322314049586777,
+          0.08677685950413223,
+          0.17355371900826447
+        ]
+      }
+    }
+  },
+  "unfinished": []
+}

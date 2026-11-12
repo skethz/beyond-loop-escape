@@ -85,5 +85,9 @@ Labels in quotes are the registered outcome labels.
 | S1o | output scaling vs horizon dose ("graded", "differs") | — | — | §6.7 |
 | S5c | recall and variable tracking (rule: no "cost"; recall at ceiling from 2B) | — | — | §5.3 |
 | S3f | arm under forcing vs forcing the base earlier at matched token cost, M, and vs loop-triggered forcing, D (M "beyond", Bonferroni, at 0.8B rule and sp_p50, 2B rule and sp4 on MATH-500, 2B and 9B rule on OlympiadBench; "not distinguishable" at 4B OlympiadBench and 9B MATH-500 greedy; "below" at 4B MATH-500 greedy, not Bonferroni-robust; results/s3f_analysis.json 6f836c14, 2026-11-11T22:48Z) | — | — | not yet in the paper |
+| NP | greedy gain split into presence penalty and temperature at 4B, 9B (NP-L "both" at both sizes, Bonferroni too: E_pp +4.4 / +5.9 pp, E_T +9.0 / +7.1 pp; results/np_analysis.json 0ae13d21, 2026-11-12T01:59Z) | P1–P3 | — | not yet in the paper |
+| DS | BaseRule chosen from OlympiadBench loops, evaluated on MATH-500 at 2B (frozen) and 4B (greedy) (DS-L "smaller gain" at both: 1 of 4 heads shared; ds − base +9.4 / +7.8 pp; ds − math −5.0 / −6.0 pp; results/ds_analysis.json c89e534d, 2026-11-12T02:02Z) | P2, P4 (95% only) | P1, P3 | not yet in the paper |
+| N9 | BaseRule applied to the 9B base, vs matched control and long4 (rule9 = 3 of 4 4B indices + L10H16; greedy +15.8, OlympiadBench +3.3, vs long4 +6.4 / +2.5, 4B OlympiadBench vs long4 +3.4, all Bonferroni; forced: no 9B arm differs from the forced base; results/n9_analysis.json 32db0968, 2026-11-12T02:41Z) | P1a, P1b, P2–P7 | — | not yet in the paper |
+| TS | truncation vs output scaling at 0.8B and 4B (RG "graded" at both; H "differs" at 0.8B, output gains less accuracy at matched loops: ÷32 −4.2 Bonferroni, ÷4096 −2.4; "not distinguished" at 4B; results/ts_analysis.json 4580b816, 2026-11-12T02:45Z) | RG (both), H 4B as expected | — | not yet in the paper |
 
-38 experiments.
+42 experiments.

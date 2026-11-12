@@ -33,12 +33,18 @@
 | Fig. 11, Table 6 (held-out OlympiadBench) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `t98_analyze.py` | `paper_figs.py` (`fig_heldout`) |
 | Fig. 12 (directions written into n11) | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
 | Detector activation by repeat | `t57_analysis.json` | not included | `paper_figs2.py` (`fig_detector`) |
-| Table 7 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
+| Table 5, row for the rule selected on 9B; comparison with the longest-horizon heads | `n9_analysis.json` | not included | — |
+| Table 7 (decoding and selection data) | `np_analysis.json`, `ds_analysis.json` | not included | — |
+| Section 6.7, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
+| Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
 
 Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its matched control, `sp4` Horizon-2B,
 `ctl4` its matched control, `sp_p50` Horizon, `sp_p25` n11-scale, `R3` n867-random, `cb` or `d_cb` forced termination,
-`k32`, `k256` the divisors 32 and 256.
+`k32`, `k256` the divisors 32 and 256; `rule9` the rule selected on the 9B base, `ctl9` its matched control,
+`idx4` the 4B indices at 9B, `long4` the four longest-horizon heads; `np_*`, `fz_*`, `g_*` the runs without the
+presence penalty, under the frozen protocol and greedy; `ds` the rule chosen from OlympiadBench loops, `math` the rule
+chosen from MATH-500 loops; `g075` … `g0` output scaling by 0.75 … 0.
 
 `record/experiments_record.md` lists every test with the predictions that held and the predictions that failed.
 

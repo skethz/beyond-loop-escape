@@ -66,7 +66,7 @@ are distributed.
 | Pub-10, Pub-25, Pub-50 | 0.8B | the edits of the original release | no (see that release) |
 
 BaseRule's heads: 0.8B L12H12, L4H11, L13H13, L14H6; 2B L14H9, L17H13, L17H8, L12H12; 4B L17H6, L21H7, L4H9, L2H23;
-9B uses the 4B indices.
+9B uses the 4B indices; run on the 9B base itself the rule selects L4H9, L21H7, L17H6, L10H16.
 
 ## <a name="applying-an-edit"></a> Applying an edit
 
@@ -160,9 +160,28 @@ All numbers are those of the paper. Changes are in percentage points from the ba
 | 2B | frozen | −12.8 | +14.4 [12.0, 16.9] | −0.4 | +1.4 [0.0, 2.7] |
 | 4B | greedy | −23.8 | +13.8 [9.6, 17.8] | −2.0 | −2.0 [−3.8, −0.2] |
 | 9B | greedy, 4B indices | −22.2 | +14.2 [10.4, 17.8] | +7.0 | −0.2 [−1.4, 1.0] |
+| 9B | greedy, selected on 9B | −23.6 | +15.8 [11.8, 19.2] | +6.2 | 0.0 [−1.2, 1.2] |
 
 Under the frozen protocol the 4B and 9B models reach the token limit on 2–3% of MATH-500 samples, and BaseRule changes
 accuracy by +0.4 [−0.4, 1.4] and +1.2 [0.5, 2.1] there.
+
+### Decoding and selection data for BaseRule on MATH-500
+
+Gain of BaseRule over the base, with the base loop share in parentheses. The 9B rows use the 4B indices.
+
+| Size | Frozen protocol | Temperature 0.6, no presence penalty | Greedy |
+|---|---:|---:|---:|
+| 4B | +0.5 [−0.6, 1.4] (2.7%) | +4.9 [3.2, 6.5] (23.0%) | +13.8 [9.8, 18.2] (45.8%) |
+| 9B | +1.3 [0.5, 2.1] (2.2%) | +7.1 [5.6, 8.7] (16.6%) | +14.2 [10.4, 18.0] (32.8%) |
+
+Heads chosen from MATH-500 loops (as in the paper) or from OlympiadBench loops; one of four heads is shared at each size.
+
+| Size | MATH-500 loops | OlympiadBench loops | Difference |
+|---|---:|---:|---:|
+| 2B (frozen) | +14.4 [12.1, 16.8] | +9.4 [7.3, 11.7] | −5.0 [−6.7, −3.2] |
+| 4B (greedy) | +13.8 [9.6, 18.2] | +7.8 [3.2, 12.4] | −6.0 [−10.0, −2.2] |
+
+Each analysis draws its own bootstrap, so the interval of a gain that appears in two tables can differ in its last digit.
 
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
 
