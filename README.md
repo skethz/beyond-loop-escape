@@ -183,6 +183,20 @@ Heads chosen from MATH-500 loops (as in the paper) or from OlympiadBench loops; 
 
 Each analysis draws its own bootstrap, so the interval of a gain that appears in two tables can differ in its last digit.
 
+### What truncation acts through (MATH-500, frozen protocol)
+
+Loop share / accuracy with the Horizon heads truncated, with the truncation kept but each head's normalised output
+restored to its mean base size, and with the full-memory output scaled by 1/8.
+
+| Size | Base | Truncation | Truncation, output size restored | Output × 1/8 |
+|---|---:|---:|---:|---:|
+| 0.8B | 0.908 / 8.6% | 0.524 / 49.7% | 0.944 / 4.7% | 0.528 / 47.3% |
+| 2B | 0.302 / 67.3% | 0.143 / 83.5% | 0.595 / 41.1% | 0.147 / 82.5% |
+
+Restoring the output size undoes the whole loop reduction (share undone 1.10 [1.05, 1.14] at 0.8B, 2.83 [2.47, 3.31] at
+2B). The restored runs used a hooked forward pass; a hook that changes nothing reproduces the unhooked run token for
+token.
+
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
 
 | Size | Arm | Δ loop share | Δ accuracy | Δ accuracy, both forced |

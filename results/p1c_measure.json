@@ -1,0 +1,65 @@
+{
+  "selection_cost": {
+    "2b": {
+      "samples": 16,
+      "heads": 288,
+      "gdn_layers": 18,
+      "layers": 24,
+      "forward_full": 16,
+      "forward_partial": 4608,
+      "forward_total": 4624,
+      "seq_len": {
+        "min": 3217,
+        "median": 6483.5,
+        "max": 8085,
+        "sum": 100920
+      },
+      "tokens_through_model": 29165880,
+      "token_layers": 380266560,
+      "token_layers_as_full_passes": 157.0,
+      "wall_seconds": 576.9505524979904,
+      "gpu_uuid": "GPU",
+      "gpu": "NVIDIA B200",
+      "note": "wall_seconds from run.json: model load to end, one GPU"
+    },
+    "9b": {
+      "samples": 16,
+      "heads": 768,
+      "gdn_layers": 24,
+      "layers": 32,
+      "forward_full": 16,
+      "forward_partial": 12288,
+      "forward_total": 12304,
+      "seq_len": {
+        "min": 3668,
+        "median": 6029.0,
+        "max": 8350,
+        "sum": 95360
+      },
+      "tokens_through_model": 73331840,
+      "token_layers": 1248071680,
+      "token_layers_as_full_passes": 409.0,
+      "wall_seconds": 3085.4381307270014,
+      "gpu_uuid": "GPU",
+      "gpu": "NVIDIA B200",
+      "note": "wall_seconds from run.json: model load to end, one GPU"
+    }
+  },
+  "write_norms": {
+    "tensor": "model.language_model.layers.19.mlp.down_proj.weight",
+    "column": 11,
+    "original": 0.27597008821926045,
+    "sp_p25": {
+      "edited_column": 3.3109063145926902,
+      "change": 3.586876021309651,
+      "cos_with_original": -0.999998502369609,
+      "checkpoint": "ckpt/sp_p25"
+    },
+    "def_plain_p10": {
+      "edited_column": 2.0466765393430673,
+      "change": 2.168015585606551,
+      "cos_with_original": -0.38529626545674,
+      "checkpoint": "ckpt/def_plain_p10"
+    }
+  }
+}

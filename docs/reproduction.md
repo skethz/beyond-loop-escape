@@ -36,6 +36,12 @@
 | Table 5, row for the rule selected on 9B; comparison with the longest-horizon heads | `n9_analysis.json` | not included | — |
 | Table 7 (decoding and selection data) | `np_analysis.json`, `ds_analysis.json` | not included | — |
 | Section 6.7, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
+| Section 4.3, the 21 directions: share of looped runs that finish | `p1a_analysis.json` | not included | — |
+| Section 4.4, write norms; Section 5.4, cost of one selection | `p1c_measure.json` | not included | — |
+| Section 4.4 and 5.1, copying at 0.8B and the forced result of n998-rewrite | `p1b_analysis.json` | not included | — |
+| Section 4.7, search for an escape site at 2B | `es_analysis.json` | not included | — |
+| Section 6.5, truncation with the output size restored | `p2b_analysis.json` | not included | — |
+| Section 6.7, mean ablation at 0.8B and 4B | `ma_analysis.json` | not included | — |
 | Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
 
