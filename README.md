@@ -240,6 +240,7 @@ are not evidence about the models' behaviour.
 | `tools/` | command-line tools: apply an edit, select heads, generate, force, analyse; figure scripts |
 | `configs/` | decoding protocols, forced termination, detector settings, model list |
 | `edits/` | the manifest of edits |
+| `data/` | the ids of the 512 development-set problems, in run order |
 | `experiments/` | the scripts that produced `results/`, as run |
 | `results/` | analysis outputs behind the paper's tables and figures |
 | `record/` | every test with the predictions that held and the predictions that failed |
@@ -252,5 +253,4 @@ are not evidence about the models' behaviour.
 
 [`docs/reproduction.md`](docs/reproduction.md) maps every table and figure of the paper to its result file and script,
 lists the steps from a base checkpoint to a table row, and states what this repository does not contain: model
-weights, edited tensors written by an editor, raw generations, the benchmark data and grader of the original release,
-and the list of development-set problems.
+weights, edited tensors written by an editor, raw generations, and the benchmark data and grader of the original release.

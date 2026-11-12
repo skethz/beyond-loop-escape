@@ -61,9 +61,8 @@ Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its 
 - Raw generations (token ids and text) of the runs; they are several gigabytes per model.
 - The benchmark data (MATH-500, OlympiadBench, the practice problems) and the grader `mathqa.py` of the original
   release. `tools/generate.py` and `tools/force.py` take their paths.
-- The development set: 256 MATH-train and 256 GSM8K-train problems chosen pseudo-randomly by a hash of the problem.
-  The id list and the selection script are not included, so the development-set numbers (Table 1, the divisor series
-  at 0.8B, the directions written into n11) cannot be regenerated from this repository alone.
+- The script that selected the development set (pseudo-randomly, by a hash of the problem). The selected ids are in
+  `data/development_set.json`, in the order of the runs, with the md5 of the two practice files they index.
 - The synthetic copying items, the long-context tests and the scripts of the probes on Gemma.
 - Hub revisions and file hashes of the checkpoints, and pinned package versions.
 - The cluster's GPU launcher that several scripts in `experiments/` require at start.
