@@ -194,8 +194,8 @@ restored to its mean base size, and with the full-memory output scaled by 1/8.
 | 2B | 0.302 / 67.3% | 0.143 / 83.5% | 0.595 / 41.1% | 0.147 / 82.5% |
 
 Restoring the output size undoes the whole loop reduction (share undone 1.10 [1.05, 1.14] at 0.8B, 2.83 [2.47, 3.31] at
-2B). The restored runs used a hooked forward pass; a hook that changes nothing reproduces the unhooked run token for
-token.
+2B). The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
+execution token for token. The other arms ran with graph execution, and the two execution modes were not compared.
 
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
 
