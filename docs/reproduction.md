@@ -44,6 +44,7 @@
 | Section 6.5, the same hook on the base model (constant output size) | `p2bf_analysis.json` | not included | — |
 | Section 5.4, BaseRule over five batches of loops; Section 7 and Appendix B, Minerva | `p2a_analysis.json` | not included | — |
 | Section 9, loop shares of Nemotron-3-Nano-4B and Qwen3-4B | `p2c_analysis.json` | not included | — |
+| Section 6.5, loop share against measured output size; output size of the control heads | `se_analysis.json` | not included | — |
 | Section 6.7, mean ablation at 0.8B and 4B | `ma_analysis.json` | not included | — |
 | Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
