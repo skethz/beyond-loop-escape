@@ -239,7 +239,9 @@ statements.
 `results/` also holds the analysis outputs of the tests run after the tables above were written: selection stability of
 BaseRule over batches of loops at 2B, 4B and 9B, the integrity battery and milder doses, truncation against removal on
 OlympiadBench, the two audit checks on labelled, public and audit-tuned edits, the 27B models, and runs continued to a
-limit of 65,536 tokens. [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
+limit of 65,536 tokens; then the restoration control on matched heads, the escape measure of the other-neuron writes,
+the token cost of loop-triggered forcing, the gate and value inputs of neuron 11 under head ablation, and BaseRule on
+OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G). [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
 [`record/experiments_record.md`](record/experiments_record.md).
 
 ## <a name="figures"></a> Figures

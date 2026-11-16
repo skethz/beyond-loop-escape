@@ -89,6 +89,11 @@
 | Record row R3-A | `r3a_ledger.json` | not included | — |
 | Record row XT | `xt_analysis.json` | not included | — |
 | Record row G3 (editor trials) | `ag3_analysis.json` | not included | — |
+| Record row R5-A | `r5a_analysis.json` | not included | — |
+| Record row R5-D | `r5d_analysis.json` | not included | — |
+| Record row R5-E | `r5e_tokens.json` | not included | — |
+| Record row R5-F | `r5f_analysis.json` | not included | — |
+| Record row R5-G | `r5g_analysis.json` | not included | — |
 | Intervals added after the first analysis for statements of Sections 4 to 7 | `posthoc_ci_equiv.json`, `posthoc_ci_heldout.json`, `posthoc_ci_mech.json`, `posthoc_ci_panel.json` | not included | — |
 
 Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its matched control, `sp4` Horizon-2B,

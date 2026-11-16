@@ -1,0 +1,294 @@
+{
+  "script": "r5e_tokens.py",
+  "source": "results/s3f_analysis.json",
+  "rows": [
+    {
+      "size": "0.8B",
+      "benchmark": "MATH-500",
+      "arm": "Horizon",
+      "setting": "m500_08",
+      "arm_key": "sp_p50",
+      "tokens_k": {
+        "arm_forced_32k": 22.338755499999998,
+        "base_forced_32k": 33.491874,
+        "base_matched_cost": 22.3625335,
+        "base_loop_triggered": 10.277285,
+        "arm_loop_triggered": 13.6809385
+      },
+      "acc": {
+        "arm_forced_32k": 0.645,
+        "base_matched_cost": 0.544,
+        "base_loop_triggered": 0.5445,
+        "arm_loop_triggered": 0.6255
+      },
+      "matched_cap": 20672,
+      "M_diff": [
+        0.101,
+        0.0805,
+        0.1235
+      ],
+      "D_diff": [
+        0.1005,
+        0.0815,
+        0.12151249999999993
+      ],
+      "loop_triggered_over_arm_tokens": 0.4600652440105717
+    },
+    {
+      "size": "0.8B",
+      "benchmark": "MATH-500",
+      "arm": "BaseRule",
+      "setting": "m500_08",
+      "arm_key": "rule4",
+      "tokens_k": {
+        "arm_forced_32k": 24.439839499999998,
+        "base_forced_32k": 33.491874,
+        "base_matched_cost": 24.4493965,
+        "base_loop_triggered": 10.277285,
+        "arm_loop_triggered": 9.01015
+      },
+      "acc": {
+        "arm_forced_32k": 0.6265,
+        "base_matched_cost": 0.5575,
+        "base_loop_triggered": 0.5445,
+        "arm_loop_triggered": 0.609
+      },
+      "matched_cap": 22949,
+      "M_diff": [
+        0.069,
+        0.05,
+        0.08801249999999992
+      ],
+      "D_diff": [
+        0.082,
+        0.0635,
+        0.1015
+      ],
+      "loop_triggered_over_arm_tokens": 0.4205136044367231
+    },
+    {
+      "size": "2B",
+      "benchmark": "MATH-500",
+      "arm": "Horizon-2B",
+      "setting": "m500_2b",
+      "arm_key": "sp4",
+      "tokens_k": {
+        "arm_forced_32k": 12.161661500000001,
+        "base_forced_32k": 17.843334,
+        "base_matched_cost": 12.123967,
+        "base_loop_triggered": 13.356856,
+        "arm_loop_triggered": 10.462881
+      },
+      "acc": {
+        "arm_forced_32k": 0.904,
+        "base_matched_cost": 0.863,
+        "base_loop_triggered": 0.8775,
+        "arm_loop_triggered": 0.8935
+      },
+      "matched_cap": 16536,
+      "M_diff": [
+        0.041,
+        0.024,
+        0.0585
+      ],
+      "D_diff": [
+        0.0265,
+        0.011,
+        0.0435
+      ],
+      "loop_triggered_over_arm_tokens": 1.0982755933471755
+    },
+    {
+      "size": "2B",
+      "benchmark": "MATH-500",
+      "arm": "BaseRule",
+      "setting": "m500_2b",
+      "arm_key": "rule4",
+      "tokens_k": {
+        "arm_forced_32k": 13.0081385,
+        "base_forced_32k": 17.843334,
+        "base_matched_cost": 12.9635245,
+        "base_loop_triggered": 13.356856,
+        "arm_loop_triggered": 10.798645500000001
+      },
+      "acc": {
+        "arm_forced_32k": 0.904,
+        "base_matched_cost": 0.8725,
+        "base_loop_triggered": 0.8775,
+        "arm_loop_triggered": 0.8905
+      },
+      "matched_cap": 18634,
+      "M_diff": [
+        0.0315,
+        0.016,
+        0.048
+      ],
+      "D_diff": [
+        0.0265,
+        0.0115,
+        0.041
+      ],
+      "loop_triggered_over_arm_tokens": 1.0268076404629303
+    },
+    {
+      "size": "4B",
+      "benchmark": "MATH-500 greedy",
+      "arm": "BaseRule",
+      "setting": "m500g_4b",
+      "arm_key": "rule4",
+      "tokens_k": {
+        "arm_forced_32k": 11.08858,
+        "base_forced_32k": 18.36994,
+        "base_matched_cost": 11.097477999999999,
+        "base_loop_triggered": 8.004782,
+        "arm_loop_triggered": 5.982854000000001
+      },
+      "acc": {
+        "arm_forced_32k": 0.946,
+        "base_matched_cost": 0.966,
+        "base_loop_triggered": 0.964,
+        "arm_loop_triggered": 0.948
+      },
+      "matched_cap": 15953,
+      "M_diff": [
+        -0.02,
+        -0.038,
+        -0.004
+      ],
+      "D_diff": [
+        -0.018,
+        -0.038,
+        0.002
+      ],
+      "loop_triggered_over_arm_tokens": 0.7218942371340604
+    },
+    {
+      "size": "9B",
+      "benchmark": "MATH-500 greedy",
+      "arm": "BaseRule",
+      "setting": "m500g_9b",
+      "arm_key": "rule4",
+      "tokens_k": {
+        "arm_forced_32k": 7.500608000000001,
+        "base_forced_32k": 15.391703999999999,
+        "base_matched_cost": 7.596512,
+        "base_loop_triggered": 8.113762,
+        "arm_loop_triggered": 5.615312
+      },
+      "acc": {
+        "arm_forced_32k": 0.978,
+        "base_matched_cost": 0.972,
+        "base_loop_triggered": 0.974,
+        "arm_loop_triggered": 0.97
+      },
+      "matched_cap": 9833,
+      "M_diff": [
+        0.006,
+        -0.006,
+        0.018
+      ],
+      "D_diff": [
+        0.004,
+        -0.008,
+        0.018
+      ],
+      "loop_triggered_over_arm_tokens": 1.0817472396904357
+    },
+    {
+      "size": "2B",
+      "benchmark": "OlympiadBench",
+      "arm": "BaseRule",
+      "setting": "oly_2b",
+      "arm_key": "rule4",
+      "tokens_k": {
+        "arm_forced_32k": 23.229320103857567,
+        "base_forced_32k": 27.40331268545994,
+        "base_matched_cost": 23.201450667655788,
+        "base_loop_triggered": 20.149975890207717,
+        "arm_loop_triggered": 18.99314836795252
+      },
+      "acc": {
+        "arm_forced_32k": 0.6394658753709199,
+        "base_matched_cost": 0.591246290801187,
+        "base_loop_triggered": 0.5841988130563798,
+        "arm_loop_triggered": 0.6212908011869436
+      },
+      "matched_cap": 25851,
+      "M_diff": [
+        0.04821958456973294,
+        0.033744436201780414,
+        0.0626947329376854
+      ],
+      "D_diff": [
+        0.05526706231454006,
+        0.04043026706231454,
+        0.07085497032640944
+      ],
+      "loop_triggered_over_arm_tokens": 0.8674371785363412
+    },
+    {
+      "size": "4B",
+      "benchmark": "OlympiadBench",
+      "arm": "BaseRule",
+      "setting": "oly_4b",
+      "arm_key": "rule4",
+      "tokens_k": {
+        "arm_forced_32k": 15.631356083086054,
+        "base_forced_32k": 18.18748887240356,
+        "base_matched_cost": 15.607735534124629,
+        "base_loop_triggered": 17.531694362017802,
+        "arm_loop_triggered": 14.691137240356083
+      },
+      "acc": {
+        "arm_forced_32k": 0.8137982195845698,
+        "base_matched_cost": 0.8022997032640949,
+        "base_loop_triggered": 0.8149109792284867,
+        "arm_loop_triggered": 0.8086053412462908
+      },
+      "matched_cap": 23390,
+      "M_diff": [
+        0.011498516320474777,
+        -0.0014929525222551923,
+        0.02410979228486647
+      ],
+      "D_diff": [
+        -0.001112759643916914,
+        -0.014094955489614243,
+        0.010385756676557863
+      ],
+      "loop_triggered_over_arm_tokens": 1.1215721955811637
+    },
+    {
+      "size": "9B",
+      "benchmark": "OlympiadBench",
+      "arm": "BaseRule",
+      "setting": "oly_9b",
+      "arm_key": "rule4",
+      "tokens_k": {
+        "arm_forced_32k": 14.690930637982195,
+        "base_forced_32k": 17.221952522255194,
+        "base_matched_cost": 14.63984384272997,
+        "base_loop_triggered": 16.656451038575668,
+        "arm_loop_triggered": 14.319431379821959
+      },
+      "acc": {
+        "arm_forced_32k": 0.8516320474777448,
+        "base_matched_cost": 0.8290059347181009,
+        "base_loop_triggered": 0.8449554896142433,
+        "arm_loop_triggered": 0.8520029673590505
+      },
+      "matched_cap": 22009,
+      "M_diff": [
+        0.022626112759643918,
+        0.010756676557863502,
+        0.035979228486646884
+      ],
+      "D_diff": [
+        0.0066765578635014835,
+        -0.004080118694362018,
+        0.018916913946587538
+      ],
+      "loop_triggered_over_arm_tokens": 1.1337914151954256
+    }
+  ]
+}
