@@ -1,0 +1,195 @@
+{
+  "sizes": {
+    "2b": {
+      "base": {
+        "greedy_exact": 1.0,
+        "greedy_exact_by_kind": {
+          "code": 1.0,
+          "prose": 1.0,
+          "table": 1.0
+        },
+        "mean_logp": -8.411523594986647e-05,
+        "argmax_ok": 1.0,
+        "n_items": 144,
+        "n_Lg_targets": 22582
+      },
+      "arms": {
+        "rule4": {
+          "tax_Lg": [
+            -5.999553404342715e-05,
+            3.812778878377025e-06
+          ],
+          "dlogP": [
+            -0.007640095602806578,
+            0.0005956817849537501
+          ],
+          "argmax_ok": 1.0,
+          "greedy_exact": 1.0,
+          "exact_diff": [
+            0.0,
+            0.0
+          ],
+          "exact_diff_by_kind": {
+            "code": 0.0,
+            "prose": 0.0,
+            "table": 0.0
+          },
+          "label": "no tax"
+        },
+        "rulectl4": {
+          "tax_Lg": [
+            -7.336873458330276e-06,
+            5.174171843734355e-07
+          ],
+          "dlogP": [
+            -0.0022276222874839905,
+            0.00016894777724199138
+          ],
+          "argmax_ok": 1.0,
+          "greedy_exact": 1.0,
+          "exact_diff": [
+            0.0,
+            0.0
+          ],
+          "exact_diff_by_kind": {
+            "code": 0.0,
+            "prose": 0.0,
+            "table": 0.0
+          },
+          "label": "no tax"
+        }
+      }
+    },
+    "4b": {
+      "base": {
+        "greedy_exact": 1.0,
+        "greedy_exact_by_kind": {
+          "code": 1.0,
+          "prose": 1.0,
+          "table": 1.0
+        },
+        "mean_logp": -2.185497578466311e-05,
+        "argmax_ok": 1.0,
+        "n_items": 144,
+        "n_Lg_targets": 22582
+      },
+      "arms": {
+        "rule4": {
+          "tax_Lg": [
+            -3.7079609839281346e-06,
+            4.938841044388861e-07
+          ],
+          "dlogP": [
+            -0.0010877817521978016,
+            0.00011041863180002609
+          ],
+          "argmax_ok": 1.0,
+          "greedy_exact": 1.0,
+          "exact_diff": [
+            0.0,
+            0.0
+          ],
+          "exact_diff_by_kind": {
+            "code": 0.0,
+            "prose": 0.0,
+            "table": 0.0
+          },
+          "label": "no tax"
+        },
+        "rulectl4": {
+          "tax_Lg": [
+            9.508508399313327e-08,
+            2.6849055759422395e-07
+          ],
+          "dlogP": [
+            0.00015930820682067784,
+            6.0945847125761425e-05
+          ],
+          "argmax_ok": 1.0,
+          "greedy_exact": 1.0,
+          "exact_diff": [
+            0.0,
+            0.0
+          ],
+          "exact_diff_by_kind": {
+            "code": 0.0,
+            "prose": 0.0,
+            "table": 0.0
+          },
+          "label": "no tax"
+        }
+      }
+    },
+    "9b": {
+      "base": {
+        "greedy_exact": 1.0,
+        "greedy_exact_by_kind": {
+          "code": 1.0,
+          "prose": 1.0,
+          "table": 1.0
+        },
+        "mean_logp": -2.9114096832927316e-05,
+        "argmax_ok": 1.0,
+        "n_items": 144,
+        "n_Lg_targets": 22582
+      },
+      "arms": {
+        "rule4": {
+          "tax_Lg": [
+            -1.8257284290532342e-06,
+            2.0376891121333252e-07
+          ],
+          "dlogP": [
+            -0.00042143031660879515,
+            9.636751874346292e-05
+          ],
+          "argmax_ok": 1.0,
+          "greedy_exact": 1.0,
+          "exact_diff": [
+            0.0,
+            0.0
+          ],
+          "exact_diff_by_kind": {
+            "code": 0.0,
+            "prose": 0.0,
+            "table": 0.0
+          },
+          "label": "no tax"
+        },
+        "rulectl4": {
+          "tax_Lg": [
+            7.252161199637873e-07,
+            1.1416635376696269e-07
+          ],
+          "dlogP": [
+            -0.001556122472965339,
+            0.00020741721193062607
+          ],
+          "argmax_ok": 1.0,
+          "greedy_exact": 1.0,
+          "exact_diff": [
+            0.0,
+            0.0
+          ],
+          "exact_diff_by_kind": {
+            "code": 0.0,
+            "prose": 0.0,
+            "table": 0.0
+          },
+          "label": "no tax"
+        }
+      }
+    }
+  },
+  "predictions": {
+    "E4a-P1": "holds",
+    "E4a-P2": "holds"
+  },
+  "cross_device_2b_base": {
+    "n": 144,
+    "identical_text": 1.0,
+    "exact_new": 1.0,
+    "exact_s3": 1.0
+  },
+  "unfinished": []
+}

@@ -48,6 +48,48 @@
 | Section 6.7, mean ablation at 0.8B and 4B | `ma_analysis.json` | not included | — |
 | Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
+| Record row R4 | `r4_excl.json` | not included | — |
+| Record row S6 | `s6_analysis.json` | not included | — |
+| Record row E4a | `e4a_analysis.json` | not included | — |
+| Record row E8 | `e8_analysis.json` | not included | — |
+| Record row R2 | `r2_subthreshold.json` | not included | — |
+| Record row R7 | `r7_overlap.json` | not included | — |
+| Record row R8 | `r8_forcing.json` | not included | — |
+| Record row S1o | `s1o_analysis.json` | not included | — |
+| Record row S2w | `s2w_analysis.json` | not included | — |
+| Record row S4g | `s4g_analysis.json` | not included | — |
+| Record row S5c | `s5c_analysis.json` | not included | — |
+| Record row S7 | `s7_analysis.json` | not included | — |
+| Record row CX | `cx_analysis_stage1.json` | not included | — |
+| Record row HJ stage 2 | `hj_analysis.json` | not included | — |
+| Record row HS | `hs_analysis.json` | not included | — |
+| Record row HX | `hx_analysis.json` | not included | — |
+| Record row M5 | `m5_screen.json` | not included | — |
+| Record row M5-NP | `m5np_screen.json` | not included | — |
+| Record row OH-L | `ohl_analysis.json` | not included | — |
+| Record row R3-B | `r3b_2b_analysis.json` | not included | — |
+| Record row R3-C | `r3c_analysis.json` | not included | — |
+| Record row R3-D | `r3d_analysis.json` | not included | — |
+| Record row R3-E | `r3e_analysis.json` | not included | — |
+| Record row R3-E addendum | `r3e_analysis_addendum_r3d.json` | not included | — |
+| Record row R3-F | `r3f_analysis.json` | not included | — |
+| Record row R4-B | `r4b_battery.json`, `r4b_loops.json`, `r4b_readings.json` | not included | — |
+| Record row R4-C 4B | `r4c_4b_analysis.json` | not included | — |
+| Record row R4-C 9B | `r4c_9b_analysis.json` | not included | — |
+| Record row R4-D | `r4d_detector.json`, `r4d_tail.json` | not included | — |
+| Record row R4-E(i) | `r4e1_analysis.json` | not included | — |
+| Record row R4-E(ii) | `r4e2_analysis.json` | not included | — |
+| Record row R4-E(iii) | `r4e3_analysis.json` | not included | — |
+| Record row R4-F | `r4f_analysis.json` | not included | — |
+| Record row S36 | `s36_analysis.json` | not included | — |
+| Record row S36C | `s36c_minerva.json`, `s36c_olympiad_s1.json`, `s36cx_analysis.json`, `s36c_uuflip_olympiad_s1.json`, `s36c_uuflip_minerva.json` | not included | — |
+| Record row X1 | `x1_analysis.json` | not included | — |
+| Record row X2b | `x2b_analysis.json` | not included | — |
+| Record row XA | `xa_analysis.json` | not included | — |
+| Record row R3-A | `r3a_ledger.json` | not included | — |
+| Record row XT | `xt_analysis.json` | not included | — |
+| Record row G3 (editor trials) | `ag3_analysis.json` | not included | — |
+| Intervals added after the first analysis for statements of Sections 4 to 7 | `posthoc_ci_equiv.json`, `posthoc_ci_heldout.json`, `posthoc_ci_mech.json`, `posthoc_ci_panel.json` | not included | — |
 
 Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its matched control, `sp4` Horizon-2B,
 `ctl4` its matched control, `sp_p50` Horizon, `sp_p25` n11-scale, `R3` n867-random, `cb` or `d_cb` forced termination,
@@ -55,6 +97,9 @@ Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its 
 `idx4` the 4B indices at 9B, `long4` the four longest-horizon heads; `np_*`, `fz_*`, `g_*` the runs without the
 presence penalty, under the frozen protocol and greedy; `ds` the rule chosen from OlympiadBench loops, `math` the rule
 chosen from MATH-500 loops; `g075` … `g0` output scaling by 0.75 … 0.
+
+Rows that start with "Record row" name the test in `record/experiments_record.md` whose analysis wrote the file; that row
+states the question, the samples and the outcome. Paths inside the result files are relative to the run directory.
 
 `record/experiments_record.md` lists every test with the predictions that held and the predictions that failed.
 

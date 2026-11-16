@@ -1,0 +1,125 @@
+{
+  "script": "s36c_uuflip.py",
+  "uses": "s36_uuflip.py",
+  "part": "olympiad_s1",
+  "kind": "descriptive (no registered reading)",
+  "seed": 263,
+  "n_boot": 2000,
+  "arms": {
+    "base": {
+      "n_U": 2108,
+      "pred_none_U": 3,
+      "pred_none_share_U": 0.0014231499051233396,
+      "acc_given_pred_U": 0.8973871733966746,
+      "think_end_missing_U": 0,
+      "median_len_U": 12073.0,
+      "median_think_len_U": 11434.0
+    },
+    "rule4": {
+      "n_U": 2141,
+      "pred_none_U": 4,
+      "pred_none_share_U": 0.0018682858477347033,
+      "acc_given_pred_U": 0.9012634534394011,
+      "think_end_missing_U": 0,
+      "median_len_U": 11956.0,
+      "median_think_len_U": 11316.0
+    },
+    "rulectl4": {
+      "n_U": 2118,
+      "pred_none_U": 2,
+      "pred_none_share_U": 0.0009442870632672333,
+      "acc_given_pred_U": 0.9007561436672968,
+      "think_end_missing_U": 0,
+      "median_len_U": 12335.5,
+      "median_think_len_U": 11712.5
+    }
+  },
+  "rule4_vs_base": {
+    "n_UU": 2033,
+    "n_slots": 2696,
+    "WR": 48,
+    "RW": 40,
+    "WR_wrong_pred_none": 0,
+    "RW_wrong_pred_none": 1,
+    "WR_wrong_no_think_end": 0,
+    "RW_wrong_no_think_end": 0,
+    "net_share_all_slots": [
+      0.002967359050445104,
+      -0.002967359050445104,
+      0.008902077151335312
+    ],
+    "net_format_share": [
+      -0.000370919881305638,
+      -0.001112759643916914,
+      0.0
+    ],
+    "net_answer_share": [
+      0.0033382789317507417,
+      -0.0025964391691394658,
+      0.009643916913946587
+    ],
+    "problems_with_net_positive": 22,
+    "top_problem_net": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "problems_with_net_negative": 17,
+    "median_len_UU_base": 11675.0,
+    "median_len_UU_edit": 11292.0,
+    "mean_len_UU_base": 13024.358583374324,
+    "mean_len_UU_edit": 12570.596655189376,
+    "median_len_diff_flips_edit_minus_base": -109.0
+  },
+  "rulectl4_vs_base": {
+    "n_UU": 2019,
+    "n_slots": 2696,
+    "WR": 48,
+    "RW": 39,
+    "WR_wrong_pred_none": 3,
+    "RW_wrong_pred_none": 2,
+    "WR_wrong_no_think_end": 0,
+    "RW_wrong_no_think_end": 0,
+    "net_share_all_slots": [
+      0.0033382789317507417,
+      -0.002596439169139466,
+      0.00927299703264095
+    ],
+    "net_format_share": [
+      0.000370919881305638,
+      -0.00185459940652819,
+      0.002225519287833828
+    ],
+    "net_answer_share": [
+      0.002967359050445104,
+      -0.0025964391691394658,
+      0.008531157270029673
+    ],
+    "problems_with_net_positive": 25,
+    "top_problem_net": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "problems_with_net_negative": 16,
+    "median_len_UU_base": 11608.0,
+    "median_len_UU_edit": 11774.0,
+    "mean_len_UU_base": 12935.620108964835,
+    "mean_len_UU_edit": 12964.747399702823,
+    "median_len_diff_flips_edit_minus_base": 253.0
+  }
+}

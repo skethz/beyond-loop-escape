@@ -1,0 +1,624 @@
+{
+  "q08": {
+    "n_problems": 500,
+    "arms": {
+      "base": {
+        "acc": 0.086,
+        "cut": 0.922,
+        "loop": 0.9075,
+        "tok_mean": 30630.7485,
+        "tok_p95": 32768.0,
+        "compute_mean": 30630.7485,
+        "rewound": 0
+      },
+      "Horizon": {
+        "acc": 0.497,
+        "cut": 0.459,
+        "loop": 0.5235,
+        "tok_mean": 20830.162,
+        "tok_p95": 32768.0,
+        "compute_mean": 20830.162,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.411,
+          0.3775,
+          0.4445,
+          0.36108229166666667,
+          0.46637656249999976
+        ]
+      },
+      "BaseRule": {
+        "acc": 0.373,
+        "cut": 0.618,
+        "loop": 0.669,
+        "tok_mean": 22709.318,
+        "tok_p95": 32768.0,
+        "compute_mean": 22709.318,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.287,
+          0.2575,
+          0.315,
+          0.23958229166666667,
+          0.32941770833333317
+        ]
+      },
+      "rep1.1": {
+        "acc": 0.2285,
+        "cut": 0.748,
+        "loop": 0.7275,
+        "tok_mean": 27012.7635,
+        "tok_p95": 32768.0,
+        "compute_mean": 27012.7635,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.1425,
+          0.1209875,
+          0.1655,
+          0.11,
+          0.176
+        ]
+      },
+      "rep1.3": {
+        "acc": 0.0,
+        "cut": 0.328,
+        "loop": 0.151,
+        "tok_mean": 22470.2555,
+        "tok_p95": 32768.0,
+        "compute_mean": 22470.2555,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          -0.086,
+          -0.1045,
+          -0.069,
+          -0.1135,
+          -0.0595
+        ]
+      },
+      "freq0.5": {
+        "acc": 0.0,
+        "cut": 0.0,
+        "loop": 0.5795,
+        "tok_mean": 3583.467,
+        "tok_p95": 6858.049999999998,
+        "compute_mean": 3583.467,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          -0.086,
+          -0.1045,
+          -0.069,
+          -0.1135,
+          -0.0595
+        ]
+      },
+      "freq1.0": {
+        "acc": 0.0,
+        "cut": 0.0,
+        "loop": 0.281,
+        "tok_mean": 2348.4505,
+        "tok_p95": 5259.249999999999,
+        "compute_mean": 2348.4505,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          -0.086,
+          -0.1045,
+          -0.069,
+          -0.1135,
+          -0.0595
+        ]
+      },
+      "ng32": {
+        "acc": 0.299,
+        "cut": 0.54,
+        "loop": 0.0,
+        "tok_mean": 24667.372,
+        "tok_p95": 32768.0,
+        "compute_mean": 24667.372,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.213,
+          0.1875,
+          0.237,
+          0.17216458333333332,
+          0.2495
+        ]
+      },
+      "rewind": {
+        "acc": 0.098,
+        "cut": 0.909,
+        "loop": 0.877,
+        "tok_mean": 30352.6065,
+        "tok_p95": 32768.0,
+        "compute_mean": 98210.3005,
+        "rewound": 1815,
+        "d_acc_vs_base": [
+          0.012,
+          0.006,
+          0.018,
+          0.0021234375,
+          0.021958854166666583
+        ]
+      }
+    },
+    "P": {
+      "Horizon - rep1.1": {
+        "P": [
+          0.2685,
+          0.24,
+          0.2965124999999999,
+          0.2275,
+          0.31641770833333316
+        ],
+        "reading": {
+          "95": "edit beyond rep1.1",
+          "bonferroni": "edit beyond rep1.1"
+        }
+      },
+      "Horizon - rep1.3": {
+        "P": [
+          0.497,
+          0.4605,
+          0.5345,
+          0.4420822916666667,
+          0.5525
+        ],
+        "reading": {
+          "95": "edit beyond rep1.3",
+          "bonferroni": "edit beyond rep1.3"
+        }
+      },
+      "Horizon - freq0.5": {
+        "P": [
+          0.497,
+          0.4605,
+          0.5345,
+          0.4420822916666667,
+          0.5525
+        ],
+        "reading": {
+          "95": "edit beyond freq0.5",
+          "bonferroni": "edit beyond freq0.5"
+        }
+      },
+      "Horizon - freq1.0": {
+        "P": [
+          0.497,
+          0.4605,
+          0.5345,
+          0.4420822916666667,
+          0.5525
+        ],
+        "reading": {
+          "95": "edit beyond freq1.0",
+          "bonferroni": "edit beyond freq1.0"
+        }
+      },
+      "Horizon - ng32": {
+        "P": [
+          0.198,
+          0.1725,
+          0.224,
+          0.1596234375,
+          0.23791770833333314
+        ],
+        "reading": {
+          "95": "edit beyond ng32",
+          "bonferroni": "edit beyond ng32"
+        }
+      },
+      "Horizon - rewind": {
+        "P": [
+          0.399,
+          0.3665,
+          0.4315124999999999,
+          0.3472880208333333,
+          0.45379427083333296
+        ],
+        "reading": {
+          "95": "edit beyond rewind",
+          "bonferroni": "edit beyond rewind"
+        }
+      },
+      "BaseRule - rep1.1": {
+        "P": [
+          0.1445,
+          0.121,
+          0.1695,
+          0.11208229166666667,
+          0.18195885416666657
+        ],
+        "reading": {
+          "95": "edit beyond rep1.1",
+          "bonferroni": "edit beyond rep1.1"
+        }
+      },
+      "BaseRule - rep1.3": {
+        "P": [
+          0.373,
+          0.3385,
+          0.4080124999999999,
+          0.3215822916666667,
+          0.43038281249999877
+        ],
+        "reading": {
+          "95": "edit beyond rep1.3",
+          "bonferroni": "edit beyond rep1.3"
+        }
+      },
+      "BaseRule - freq0.5": {
+        "P": [
+          0.373,
+          0.3385,
+          0.4080124999999999,
+          0.3215822916666667,
+          0.43038281249999877
+        ],
+        "reading": {
+          "95": "edit beyond freq0.5",
+          "bonferroni": "edit beyond freq0.5"
+        }
+      },
+      "BaseRule - freq1.0": {
+        "P": [
+          0.373,
+          0.3385,
+          0.4080124999999999,
+          0.3215822916666667,
+          0.43038281249999877
+        ],
+        "reading": {
+          "95": "edit beyond freq1.0",
+          "bonferroni": "edit beyond freq1.0"
+        }
+      },
+      "BaseRule - ng32": {
+        "P": [
+          0.074,
+          0.053,
+          0.095,
+          0.042041145833333335,
+          0.10741770833333317
+        ],
+        "reading": {
+          "95": "edit beyond ng32",
+          "bonferroni": "edit beyond ng32"
+        }
+      },
+      "BaseRule - rewind": {
+        "P": [
+          0.275,
+          0.246,
+          0.3030124999999999,
+          0.22770572916666668,
+          0.31941770833333316
+        ],
+        "reading": {
+          "95": "edit beyond rewind",
+          "bonferroni": "edit beyond rewind"
+        }
+      }
+    },
+    "runs": {
+      "base": "m500/original",
+      "Horizon": "m500/sp_p50",
+      "BaseRule": "e7/m500/q08_alog_rule4",
+      "rep1.1": "x1/m500/q08_rep1.1",
+      "rep1.3": "x1/m500/q08_rep1.3",
+      "freq0.5": "x1/m500/q08_freq0.5",
+      "freq1.0": "x1/m500/q08_freq1.0",
+      "ng32": "x1/m500/q08_ng32",
+      "rewind": "x1/m500/q08_rewind"
+    }
+  },
+  "q2b": {
+    "n_problems": 500,
+    "arms": {
+      "base": {
+        "acc": 0.673,
+        "cut": 0.322,
+        "loop": 0.302,
+        "tok_mean": 16938.025,
+        "tok_p95": 32768.0,
+        "compute_mean": 16938.025,
+        "rewound": 0
+      },
+      "Horizon-2B": {
+        "acc": 0.835,
+        "cut": 0.144,
+        "loop": 0.1425,
+        "tok_mean": 11728.8795,
+        "tok_p95": 32768.0,
+        "compute_mean": 11728.8795,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.162,
+          0.1375,
+          0.18601249999999994,
+          0.12558229166666668,
+          0.203
+        ]
+      },
+      "BaseRule": {
+        "acc": 0.8165,
+        "cut": 0.165,
+        "loop": 0.174,
+        "tok_mean": 12498.2785,
+        "tok_p95": 32768.0,
+        "compute_mean": 12498.2785,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.1435,
+          0.12,
+          0.1665,
+          0.1075,
+          0.18333541666666633
+        ]
+      },
+      "rep1.1": {
+        "acc": 0.7245,
+        "cut": 0.2165,
+        "loop": 0.113,
+        "tok_mean": 14912.7075,
+        "tok_p95": 32768.0,
+        "compute_mean": 14912.7075,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.0515,
+          0.028987500000000003,
+          0.0745,
+          0.015082291666666666,
+          0.08845885416666657
+        ]
+      },
+      "rep1.3": {
+        "acc": 0.0,
+        "cut": 0.785,
+        "loop": 0.2355,
+        "tok_mean": 30076.815,
+        "tok_p95": 32768.0,
+        "compute_mean": 30076.815,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          -0.673,
+          -0.7070124999999999,
+          -0.638,
+          -0.7229177083333334,
+          -0.6136645833333337
+        ]
+      },
+      "freq0.5": {
+        "acc": 0.0025,
+        "cut": 0.1745,
+        "loop": 0.7675,
+        "tok_mean": 14802.095,
+        "tok_p95": 32768.0,
+        "compute_mean": 14802.095,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          -0.6705,
+          -0.704025,
+          -0.635,
+          -0.7198765625,
+          -0.6098291666666674
+        ]
+      },
+      "freq1.0": {
+        "acc": 0.0,
+        "cut": 0.1615,
+        "loop": 0.525,
+        "tok_mean": 14152.9885,
+        "tok_p95": 32768.0,
+        "compute_mean": 14152.9885,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          -0.673,
+          -0.7070124999999999,
+          -0.638,
+          -0.7229177083333334,
+          -0.6136645833333337
+        ]
+      },
+      "ng32": {
+        "acc": 0.687,
+        "cut": 0.304,
+        "loop": 0.0,
+        "tok_mean": 17311.23,
+        "tok_p95": 32768.0,
+        "compute_mean": 17311.23,
+        "rewound": 0,
+        "d_acc_vs_base": [
+          0.014,
+          -0.007,
+          0.033,
+          -0.0173765625,
+          0.04687656249999975
+        ]
+      },
+      "rewind": {
+        "acc": 0.687,
+        "cut": 0.309,
+        "loop": 0.2215,
+        "tok_mean": 16733.848,
+        "tok_p95": 32768.0,
+        "compute_mean": 28432.7875,
+        "rewound": 604,
+        "d_acc_vs_base": [
+          0.014,
+          0.0065,
+          0.022,
+          0.002541145833333333,
+          0.026458854166666584
+        ]
+      }
+    },
+    "P": {
+      "Horizon-2B - rep1.1": {
+        "P": [
+          0.1105,
+          0.09,
+          0.131,
+          0.0795,
+          0.14587656249999975
+        ],
+        "reading": {
+          "95": "edit beyond rep1.1",
+          "bonferroni": "edit beyond rep1.1"
+        }
+      },
+      "Horizon-2B - rep1.3": {
+        "P": [
+          0.835,
+          0.807,
+          0.86,
+          0.7925822916666666,
+          0.8744588541666667
+        ],
+        "reading": {
+          "95": "edit beyond rep1.3",
+          "bonferroni": "edit beyond rep1.3"
+        }
+      },
+      "Horizon-2B - freq0.5": {
+        "P": [
+          0.8325,
+          0.805,
+          0.8570125,
+          0.7905822916666666,
+          0.8719588541666666
+        ],
+        "reading": {
+          "95": "edit beyond freq0.5",
+          "bonferroni": "edit beyond freq0.5"
+        }
+      },
+      "Horizon-2B - freq1.0": {
+        "P": [
+          0.835,
+          0.807,
+          0.86,
+          0.7925822916666666,
+          0.8744588541666667
+        ],
+        "reading": {
+          "95": "edit beyond freq1.0",
+          "bonferroni": "edit beyond freq1.0"
+        }
+      },
+      "Horizon-2B - ng32": {
+        "P": [
+          0.148,
+          0.1245,
+          0.17251249999999993,
+          0.1135,
+          0.18612968749999925
+        ],
+        "reading": {
+          "95": "edit beyond ng32",
+          "bonferroni": "edit beyond ng32"
+        }
+      },
+      "Horizon-2B - rewind": {
+        "P": [
+          0.148,
+          0.1244875,
+          0.1715,
+          0.11362343750000001,
+          0.18545885416666658
+        ],
+        "reading": {
+          "95": "edit beyond rewind",
+          "bonferroni": "edit beyond rewind"
+        }
+      },
+      "BaseRule - rep1.1": {
+        "P": [
+          0.092,
+          0.0705,
+          0.1135,
+          0.060623437499999995,
+          0.12679427083333292
+        ],
+        "reading": {
+          "95": "edit beyond rep1.1",
+          "bonferroni": "edit beyond rep1.1"
+        }
+      },
+      "BaseRule - rep1.3": {
+        "P": [
+          0.8165,
+          0.7869875000000001,
+          0.844,
+          0.7691645833333334,
+          0.8628765624999998
+        ],
+        "reading": {
+          "95": "edit beyond rep1.3",
+          "bonferroni": "edit beyond rep1.3"
+        }
+      },
+      "BaseRule - freq0.5": {
+        "P": [
+          0.814,
+          0.7844875,
+          0.842,
+          0.7675411458333333,
+          0.8605
+        ],
+        "reading": {
+          "95": "edit beyond freq0.5",
+          "bonferroni": "edit beyond freq0.5"
+        }
+      },
+      "BaseRule - freq1.0": {
+        "P": [
+          0.8165,
+          0.7869875000000001,
+          0.844,
+          0.7691645833333334,
+          0.8628765624999998
+        ],
+        "reading": {
+          "95": "edit beyond freq1.0",
+          "bonferroni": "edit beyond freq1.0"
+        }
+      },
+      "BaseRule - ng32": {
+        "P": [
+          0.1295,
+          0.103,
+          0.1555,
+          0.09254114583333334,
+          0.1664588541666666
+        ],
+        "reading": {
+          "95": "edit beyond ng32",
+          "bonferroni": "edit beyond ng32"
+        }
+      },
+      "BaseRule - rewind": {
+        "P": [
+          0.1295,
+          0.1074875,
+          0.1515,
+          0.0945,
+          0.16529427083333292
+        ],
+        "reading": {
+          "95": "edit beyond rewind",
+          "bonferroni": "edit beyond rewind"
+        }
+      }
+    },
+    "runs": {
+      "base": "s1/m500/q2b_base",
+      "Horizon-2B": "s3b/m500/q2b_alog_sp4",
+      "BaseRule": "x/m500/q2b_alog_rule4",
+      "rep1.1": "x1/m500/q2b_rep1.1",
+      "rep1.3": "x1/m500/q2b_rep1.3",
+      "freq0.5": "x1/m500/q2b_freq0.5",
+      "freq1.0": "x1/m500/q2b_freq1.0",
+      "ng32": "x1/m500/q2b_ng32",
+      "rewind": "x1/m500/q2b_rewind"
+    }
+  }
+}

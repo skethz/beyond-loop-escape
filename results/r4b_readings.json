@@ -1,0 +1,88 @@
+{
+  "B1": {
+    "08|/32": {
+      "task": "cp",
+      "battery": "non-inferior (gain)",
+      "loop_group": "G08m",
+      "dL_vs_base": [
+        -0.0625,
+        -0.07951250000000001,
+        -0.046499999999999986
+      ],
+      "reading": "avoids the cost, keeps a loop reduction"
+    },
+    "08|/256": {
+      "task": "cp",
+      "battery": "non-inferior",
+      "loop_group": "G08m",
+      "dL_vs_base": [
+        -0.13249999999999995,
+        -0.15549999999999997,
+        -0.11050000000000004
+      ],
+      "reading": "avoids the cost, keeps a loop reduction"
+    },
+    "4b|/32": {
+      "task": "vt",
+      "battery": "non-inferior",
+      "loop_group": "G4g",
+      "dL_vs_base": [
+        -0.126,
+        -0.178,
+        -0.07400000000000001
+      ],
+      "reading": "avoids the cost, keeps a loop reduction"
+    },
+    "4b|/256": {
+      "task": "vt",
+      "battery": "cost",
+      "loop_group": "G4g",
+      "dL_vs_base": [
+        -0.224,
+        -0.276,
+        -0.17600000000000002
+      ],
+      "reading": "cost remains"
+    }
+  },
+  "B2": {
+    "08|BaseRule /32|cp": "non-inferior (gain)",
+    "08|BaseRule /32|kvi": "non-inferior (gain)",
+    "08|BaseRule /32|vt": "untestable",
+    "08|BaseRule /256|cp": "non-inferior",
+    "08|BaseRule /256|kvi": "non-inferior (gain)",
+    "08|BaseRule /256|vt": "untestable",
+    "08|control /32|cp": "cost",
+    "08|control /32|kvi": "non-inferior",
+    "08|control /32|vt": "untestable",
+    "08|control /256|cp": "cost",
+    "08|control /256|kvi": "inconclusive",
+    "08|control /256|vt": "untestable",
+    "08|BaseRule /4096 (R3-C)|cp": "cost",
+    "08|BaseRule /4096 (R3-C)|kvi": "non-inferior",
+    "08|BaseRule /4096 (R3-C)|vt": "untestable",
+    "08|control /4096 (R3-C)|cp": "cost",
+    "08|control /4096 (R3-C)|kvi": "cost",
+    "08|control /4096 (R3-C)|vt": "untestable",
+    "4b|BaseRule /32|cp": "inconclusive",
+    "4b|BaseRule /32|kvi": "non-inferior",
+    "4b|BaseRule /32|vt": "non-inferior",
+    "4b|BaseRule /256|cp": "non-inferior",
+    "4b|BaseRule /256|kvi": "cost",
+    "4b|BaseRule /256|vt": "cost",
+    "4b|control /32|cp": "inconclusive",
+    "4b|control /32|kvi": "non-inferior",
+    "4b|control /32|vt": "non-inferior",
+    "4b|control /256|cp": "inconclusive",
+    "4b|control /256|kvi": "non-inferior",
+    "4b|control /256|vt": "non-inferior",
+    "4b|BaseRule /4096 (R3-C)|cp": "non-inferior",
+    "4b|BaseRule /4096 (R3-C)|kvi": "cost",
+    "4b|BaseRule /4096 (R3-C)|vt": "cost",
+    "4b|control /4096 (R3-C)|cp": "inconclusive",
+    "4b|control /4096 (R3-C)|kvi": "non-inferior",
+    "4b|control /4096 (R3-C)|vt": "non-inferior"
+  },
+  "script": "r4b_analyze.py",
+  "part": "all"
+}

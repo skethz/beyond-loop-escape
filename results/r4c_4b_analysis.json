@@ -1,0 +1,313 @@
+{
+  "script": "r4c_analyze.py",
+  "fam": "4b",
+  "margin_pp": -3.0,
+  "n_loops": 128,
+  "n_batches": 8,
+  "reference": {
+    "name": "q4b_alog_rule4",
+    "heads": [
+      "L17H6",
+      "L21H7",
+      "L4H9",
+      "L2H23"
+    ]
+  },
+  "base": {
+    "acc": [
+      0.692,
+      0.648,
+      0.732
+    ],
+    "acc_cb": [
+      0.966,
+      0.95,
+      0.98
+    ],
+    "loop": [
+      0.458,
+      0.414,
+      0.504
+    ],
+    "cut": [
+      0.424,
+      0.382,
+      0.47
+    ],
+    "screen_cap": [
+      0.38,
+      0.28,
+      0.47
+    ]
+  },
+  "sets": {
+    "k16_b01": {
+      "heads": [
+        "L17H6",
+        "L21H7",
+        "L4H9",
+        "L2H23"
+      ],
+      "status": "existing",
+      "existing": "q4b_alog_rule4",
+      "shared_ref": 4,
+      "runs": [
+        "x/g/q4b_alog_rule4",
+        "s4g/cb/q4b_alog_rule4",
+        "r4c/4b/screen/k16_b01"
+      ],
+      "acc": [
+        0.83,
+        0.796,
+        0.862
+      ],
+      "dacc": [
+        0.138,
+        0.094,
+        0.18
+      ],
+      "dL": [
+        -0.238,
+        -0.286,
+        -0.188
+      ],
+      "dcut": [
+        -0.216,
+        -0.266,
+        -0.1679500000000003
+      ],
+      "reading": "gain",
+      "d_cb": [
+        -0.02,
+        -0.038,
+        -0.002
+      ],
+      "cb_reading": "below",
+      "dcap": [
+        -0.18,
+        -0.29,
+        -0.07
+      ],
+      "accept": true
+    },
+    "k16_b04": {
+      "heads": [
+        "L4H9",
+        "L17H6",
+        "L21H7",
+        "L6H30"
+      ],
+      "status": "new",
+      "existing": null,
+      "shared_ref": 3,
+      "runs": [
+        "r4c/4b/m500/k16_b04",
+        "r4c/4b/m500cb/k16_b04",
+        "r4c/4b/screen/k16_b04"
+      ],
+      "acc": [
+        0.882,
+        0.854,
+        0.908
+      ],
+      "dacc": [
+        0.19,
+        0.146,
+        0.234
+      ],
+      "dL": [
+        -0.292,
+        -0.34205,
+        -0.246
+      ],
+      "dcut": [
+        -0.29,
+        -0.34,
+        -0.242
+      ],
+      "reading": "gain",
+      "d_cb": [
+        -0.006,
+        -0.024,
+        0.01
+      ],
+      "cb_reading": "not distinguishable",
+      "dcap": [
+        -0.25,
+        -0.36,
+        -0.14
+      ],
+      "accept": true
+    }
+  },
+  "slots": {
+    "k16_b01": {
+      "k": 16,
+      "heads": [
+        "L17H6",
+        "L21H7",
+        "L4H9",
+        "L2H23"
+      ],
+      "set": "k16_b01",
+      "status": "existing",
+      "shared_ref": 4,
+      "is_ref": true
+    },
+    "k16_b02": {
+      "k": 16,
+      "heads": [
+        "L17H6",
+        "L4H9",
+        "L21H7",
+        "L2H23"
+      ],
+      "set": "k16_b01",
+      "status": "dup",
+      "shared_ref": 4,
+      "is_ref": true
+    },
+    "k16_b03": {
+      "k": 16,
+      "heads": [
+        "L4H9",
+        "L17H6",
+        "L21H7",
+        "L2H23"
+      ],
+      "set": "k16_b01",
+      "status": "dup",
+      "shared_ref": 4,
+      "is_ref": true
+    },
+    "k16_b04": {
+      "k": 16,
+      "heads": [
+        "L4H9",
+        "L17H6",
+        "L21H7",
+        "L6H30"
+      ],
+      "set": "k16_b04",
+      "status": "new",
+      "shared_ref": 3,
+      "is_ref": false
+    },
+    "k16_b05": {
+      "k": 16,
+      "heads": [
+        "L4H9",
+        "L17H6",
+        "L21H7",
+        "L2H23"
+      ],
+      "set": "k16_b01",
+      "status": "dup",
+      "shared_ref": 4,
+      "is_ref": true
+    },
+    "k16_b06": {
+      "k": 16,
+      "heads": [
+        "L4H9",
+        "L21H7",
+        "L17H6",
+        "L2H23"
+      ],
+      "set": "k16_b01",
+      "status": "dup",
+      "shared_ref": 4,
+      "is_ref": true
+    },
+    "k16_b07": {
+      "k": 16,
+      "heads": [
+        "L17H6",
+        "L21H7",
+        "L4H9",
+        "L2H23"
+      ],
+      "set": "k16_b01",
+      "status": "dup",
+      "shared_ref": 4,
+      "is_ref": true
+    },
+    "k16_b08": {
+      "k": 16,
+      "heads": [
+        "L4H9",
+        "L2H23",
+        "L17H6",
+        "L21H7"
+      ],
+      "set": "k16_b01",
+      "status": "dup",
+      "shared_ref": 4,
+      "is_ref": true
+    },
+    "full": {
+      "k": 128,
+      "heads": [
+        "L4H9",
+        "L17H6",
+        "L21H7",
+        "L2H23"
+      ],
+      "set": "k16_b01",
+      "status": "dup",
+      "shared_ref": 4,
+      "is_ref": true
+    }
+  },
+  "k16": {
+    "batches": 8,
+    "gain": 8,
+    "harm": 0,
+    "no_effect": 0,
+    "untested": 0,
+    "dacc_median": 13.8,
+    "dacc_min": 13.8,
+    "dacc_max": 19.0,
+    "distinct_sets": 2,
+    "accepted": 8,
+    "equal_to_reference": 7,
+    "mean_shared_ref": 3.875
+  },
+  "screen": {
+    "table": {
+      "gain": {
+        "accepted": 2,
+        "abstained": 0
+      }
+    },
+    "misses_accepted_harm": 0,
+    "lost_abstained_gain": 0,
+    "spearman_dcap_dacc": null,
+    "n_sets": 2
+  },
+  "readings": {
+    "C-1": "stable gain",
+    "C-2": "holds; no harmful set to screen",
+    "C-3": {
+      "beyond": 0,
+      "below": 1,
+      "not distinguishable": 1
+    },
+    "C-4": {
+      "equal_to_reference": 7,
+      "batches": 8,
+      "mean_shared_ref": 3.875,
+      "distinct_sets": 2,
+      "full_set": {
+        "heads": [
+          "L4H9",
+          "L17H6",
+          "L21H7",
+          "L2H23"
+        ],
+        "shared_ref": 4,
+        "reading": "gain"
+      }
+    }
+  }
+}

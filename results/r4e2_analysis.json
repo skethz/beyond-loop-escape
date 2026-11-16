@@ -1,0 +1,109 @@
+{
+  "script": "r4e2_analyze.py",
+  "seed": 461,
+  "n_boot": 2000,
+  "runs": {
+    "abl": [
+      "r4e2/m500/abl4",
+      "r4e2/m500cb/abl4"
+    ],
+    "rule": [
+      "x/m500/q2b_alog_rule4",
+      "e3cb/m500cb/q2b_alog_rule4"
+    ],
+    "base": [
+      "s1/m500/q2b_base",
+      "s1/m500cb/q2b_base"
+    ]
+  },
+  "E_ii_a": {
+    "set": [
+      "L14H9",
+      "L12H12",
+      "L17H8",
+      "L14H7"
+    ],
+    "baserule": [
+      "L14H9",
+      "L17H13",
+      "L17H8",
+      "L12H12"
+    ],
+    "shared": [
+      "L12H12",
+      "L14H9",
+      "L17H8"
+    ],
+    "n_shared": 3,
+    "includes_L12H12": true,
+    "equal": false,
+    "baserule_ablation_ranks": {
+      "L14H9": 1,
+      "L17H13": 11,
+      "L17H8": 3,
+      "L12H12": 2
+    }
+  },
+  "quantities": {
+    "abl": {
+      "dacc": [
+        0.1565,
+        0.132,
+        0.181
+      ],
+      "d_cb": [
+        0.022,
+        0.007987500000000002,
+        0.0355
+      ],
+      "dcut": [
+        -0.171,
+        -0.197,
+        -0.146
+      ]
+    },
+    "rule": {
+      "dacc": [
+        0.1435,
+        0.119,
+        0.1665
+      ],
+      "d_cb": [
+        0.0135,
+        -0.0005124999999999993,
+        0.0275
+      ],
+      "dcut": [
+        -0.157,
+        -0.181,
+        -0.133
+      ]
+    },
+    "abl_minus_rule": {
+      "dacc": [
+        0.013,
+        -0.004,
+        0.03
+      ],
+      "d_cb": [
+        0.0085,
+        -0.0045,
+        0.0225
+      ]
+    }
+  },
+  "E_ii_b": {
+    "plain": "gain",
+    "forced": "beyond forcing"
+  },
+  "E_ii_c": {
+    "reading": "not distinguishable",
+    "d": [
+      0.013,
+      -0.004,
+      0.03
+    ],
+    "within_3pp_point": true,
+    "forced": "not distinguishable"
+  }
+}

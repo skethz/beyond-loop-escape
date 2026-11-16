@@ -234,6 +234,14 @@ statements.
 | 4B | OlympiadBench | BaseRule | 15.6 / 18.2 | +1.1 [−0.1, 2.4] | −0.1 [−1.4, 1.0] |
 | 9B | OlympiadBench | BaseRule | 14.7 / 17.2 | +2.3 [1.1, 3.6]* | +0.7 [−0.4, 1.9] |
 
+### Later tests
+
+`results/` also holds the analysis outputs of the tests run after the tables above were written: selection stability of
+BaseRule over batches of loops at 2B, 4B and 9B, the integrity battery and milder doses, truncation against removal on
+OlympiadBench, the two audit checks on labelled, public and audit-tuned edits, the 27B models, and runs continued to a
+limit of 65,536 tokens. [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
+[`record/experiments_record.md`](record/experiments_record.md).
+
 ## <a name="figures"></a> Figures
 
 | Escape taxes copying | Specificity of BaseRule's head choice |

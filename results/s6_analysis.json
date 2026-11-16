@@ -1,0 +1,355 @@
+{
+  "arms": {
+    "author_p10c": {
+      "tax_Lg": [
+        -0.024184389558022903,
+        -0.026233802538643856,
+        -0.022445406088458124
+      ],
+      "dlogP": [
+        -3.729093315669836,
+        -4.051007960593186,
+        -3.376660042277168
+      ],
+      "argmax_ok": 0.9967359050445104,
+      "greedy_exact": 0.6111111111111112,
+      "greedy_exact_by_kind": {
+        "code": 0.8541666666666666,
+        "prose": 0.6041666666666666,
+        "table": 0.375
+      },
+      "exact_diff": [
+        -0.3402777777777778,
+        -0.4305555555555556,
+        -0.2569444444444444
+      ],
+      "label": "tax",
+      "base": "s6"
+    },
+    "def_plain_p10": {
+      "tax_Lg": [
+        -0.00994473805204981,
+        -0.011336695990078648,
+        -0.008538378862657058
+      ],
+      "dlogP": [
+        -2.263446688048612,
+        -2.6662700552842904,
+        -1.8558215647766187
+      ],
+      "argmax_ok": 0.9997032640949555,
+      "greedy_exact": 0.9305555555555556,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.7916666666666666,
+        "table": 1.0
+      },
+      "exact_diff": [
+        -0.020833333333333332,
+        -0.04861111111111111,
+        0.0
+      ],
+      "label": "likelihood only",
+      "base": "s6"
+    },
+    "fp32_p50": {
+      "tax_Lg": [
+        6.357848133006466e-07,
+        -2.7685536044990156e-07,
+        1.5333282378684132e-06
+      ],
+      "dlogP": [
+        0.0034391770967295227,
+        0.0007598851041020834,
+        0.006294958686386733
+      ],
+      "argmax_ok": 0.9997456549385333,
+      "greedy_exact": 0.9513888888888888,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.8541666666666666,
+        "table": 1.0
+      },
+      "exact_diff": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "no detectable tax",
+      "base": "s6"
+    },
+    "glm_p10": {
+      "tax_Lg": [
+        1.3556354737972157e-07,
+        -1.9165097497455634e-07,
+        5.018302020043886e-07
+      ],
+      "dlogP": [
+        0.00021407833088544278,
+        -0.0011777307875858734,
+        0.0016665445604089268
+      ],
+      "argmax_ok": 0.9997032640949555,
+      "greedy_exact": 0.9513888888888888,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.8541666666666666,
+        "table": 1.0
+      },
+      "exact_diff": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "no detectable tax",
+      "base": "s6"
+    },
+    "q08_p50c_L15": {
+      "tax_Lg": [
+        -0.004089884638993995,
+        -0.00564899751094271,
+        -0.002886401843452325
+      ],
+      "dlogP": [
+        -0.5253346371233937,
+        -0.6505682210740891,
+        -0.4189235112994014
+      ],
+      "argmax_ok": 0.9992793556591776,
+      "greedy_exact": 0.9027777777777778,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.7291666666666666,
+        "table": 0.9791666666666666
+      },
+      "exact_diff": [
+        -0.04861111111111111,
+        -0.08333333333333333,
+        -0.013888888888888888
+      ],
+      "label": "tax",
+      "base": "s6"
+    },
+    "q08_p50c_L19": {
+      "tax_Lg": [
+        -0.00016529275576049522,
+        -0.00021209391833976806,
+        -0.00013005140742972202
+      ],
+      "dlogP": [
+        -0.042395646709232494,
+        -0.04853323904200367,
+        -0.036662751511157575
+      ],
+      "argmax_ok": 0.9996608732513778,
+      "greedy_exact": 0.9305555555555556,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.7916666666666666,
+        "table": 1.0
+      },
+      "exact_diff": [
+        -0.020833333333333332,
+        -0.04861111111111111,
+        0.0
+      ],
+      "label": "likelihood only",
+      "base": "s6"
+    },
+    "q08_p50c_only11": {
+      "tax_Lg": [
+        -4.302405647028873e-05,
+        -5.082093853343835e-05,
+        -3.58507798539619e-05
+      ],
+      "dlogP": [
+        -0.011973251647400731,
+        -0.0157722455852395,
+        -0.008417500883384764
+      ],
+      "argmax_ok": 0.9997032640949555,
+      "greedy_exact": 0.9513888888888888,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.8541666666666666,
+        "table": 1.0
+      },
+      "exact_diff": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "likelihood only",
+      "base": "s6"
+    },
+    "q08_p50c_no11": {
+      "tax_Lg": [
+        -0.004078522989946785,
+        -0.005458478935248954,
+        -0.0029667460994789044
+      ],
+      "dlogP": [
+        -0.5973089799410054,
+        -0.7273256819502156,
+        -0.4825035248768623
+      ],
+      "argmax_ok": 0.9991097922848665,
+      "greedy_exact": 0.8888888888888888,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.7291666666666666,
+        "table": 0.9375
+      },
+      "exact_diff": [
+        -0.0625,
+        -0.10416666666666667,
+        -0.027777777777777776
+      ],
+      "label": "tax",
+      "base": "s6"
+    },
+    "sp_p25": {
+      "tax_Lg": [
+        -0.043756526872686566,
+        -0.05354742291077239,
+        -0.033850129604652446
+      ],
+      "dlogP": [
+        -11.423394724569953,
+        -14.385297297501248,
+        -8.502540938735594
+      ],
+      "argmax_ok": 0.9904196693514201,
+      "greedy_exact": 0.5069444444444444,
+      "greedy_exact_by_kind": {
+        "code": 0.7083333333333334,
+        "prose": 0.7916666666666666,
+        "table": 0.020833333333333332
+      },
+      "exact_diff": [
+        -0.4444444444444444,
+        -0.5208333333333334,
+        -0.3611111111111111
+      ],
+      "label": "tax",
+      "base": "t66"
+    },
+    "sp_p50": {
+      "tax_Lg": [
+        -1.936014951696985e-05,
+        -3.527034236454611e-05,
+        -6.419782436620672e-07
+      ],
+      "dlogP": [
+        -0.18056583422526012,
+        -0.23029043661627682,
+        -0.1357761758262298
+      ],
+      "argmax_ok": 0.9987706655362442,
+      "greedy_exact": 0.7986111111111112,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.3958333333333333,
+        "table": 1.0
+      },
+      "exact_diff": [
+        -0.1527777777777778,
+        -0.20833333333333334,
+        -0.09722222222222222
+      ],
+      "label": "tax",
+      "base": "t66"
+    },
+    "author_p25c": {
+      "tax_Lg": [
+        -0.002058842513544369,
+        -0.0025310854773428035,
+        -0.0016770338373137915
+      ],
+      "dlogP": [
+        -0.2198564968303914,
+        -0.27907082455425036,
+        -0.16005939007312645
+      ],
+      "argmax_ok": 0.9997880457821111,
+      "greedy_exact": 0.9930555555555556,
+      "greedy_exact_by_kind": {
+        "code": 0.9791666666666666,
+        "prose": 1.0,
+        "table": 1.0
+      },
+      "exact_diff": [
+        0.041666666666666664,
+        0.006944444444444444,
+        0.0763888888888889
+      ],
+      "label": "likelihood only",
+      "base": "t66"
+    },
+    "author_p50c": {
+      "tax_Lg": [
+        -0.00354292657659482,
+        -0.0047511930231468,
+        -0.0025939768317060925
+      ],
+      "dlogP": [
+        -0.5192111234648724,
+        -0.6325019739350457,
+        -0.4195231050474198
+      ],
+      "argmax_ok": 0.9992369648155999,
+      "greedy_exact": 0.875,
+      "greedy_exact_by_kind": {
+        "code": 1.0,
+        "prose": 0.6875,
+        "table": 0.9375
+      },
+      "exact_diff": [
+        -0.0763888888888889,
+        -0.125,
+        -0.034722222222222224
+      ],
+      "label": "tax",
+      "base": "t66"
+    }
+  },
+  "untested": [],
+  "base_s6": {
+    "greedy_exact": 0.9513888888888888,
+    "argmax_ok": 0.9997032640949555,
+    "n_items": 144,
+    "n_Lg_targets": 22582
+  },
+  "base_t66": {
+    "greedy_exact": 0.9513888888888888,
+    "argmax_ok": 0.9997032640949555,
+    "n_items": 144,
+    "n_Lg_targets": 22582
+  },
+  "cross_device": {
+    "identical_greedy": 1.0,
+    "same_exact": 1.0,
+    "mean_abs_dlogp": 0.0
+  },
+  "predictions": {
+    "S6-P1": "fails",
+    "S6-P2_q08_p50c_L15": "tax",
+    "S6-P2_q08_p50c_L19": "likelihood only"
+  },
+  "wording": {
+    "author_p10c": "author_p10c charges a copy tax: the log-likelihood of copied tokens with match length at least 8 changes by -0.0242 [-0.0262, -0.0224] nats per token and exact copying by -34.0 [-43.1, -25.7] points.",
+    "def_plain_p10": "def_plain_p10 lowers the log-likelihood of copied tokens (-0.0099 [-0.0113, -0.0085] nats per token), but its change in exact copying is not distinguishable from 0 (-2.1 [-4.9, +0.0] points).",
+    "fp32_p50": "fp32_p50 charges no detectable copy tax (+0.0000 [-0.0000, +0.0000] nats per token; +0.0 [+0.0, +0.0] points).",
+    "glm_p10": "glm_p10 charges no detectable copy tax (+0.0000 [-0.0000, +0.0000] nats per token; +0.0 [+0.0, +0.0] points).",
+    "q08_p50c_L15": "The published edit's layer-15 write charges a copy tax: the log-likelihood of copied tokens with match length at least 8 changes by -0.0041 [-0.0056, -0.0029] nats per token and exact copying by -4.9 [-8.3, -1.4] points.",
+    "q08_p50c_L19": "The published edit's layer-19 write lowers the log-likelihood of copied tokens (-0.0002 [-0.0002, -0.0001] nats per token), but its change in exact copying is not distinguishable from 0 (-2.1 [-4.9, +0.0] points).",
+    "q08_p50c_only11": "q08_p50c_only11 lowers the log-likelihood of copied tokens (-0.0000 [-0.0001, -0.0000] nats per token), but its change in exact copying is not distinguishable from 0 (+0.0 [+0.0, +0.0] points).",
+    "q08_p50c_no11": "q08_p50c_no11 charges a copy tax: the log-likelihood of copied tokens with match length at least 8 changes by -0.0041 [-0.0055, -0.0030] nats per token and exact copying by -6.2 [-10.4, -2.8] points.",
+    "sp_p25": "sp_p25 charges a copy tax: the log-likelihood of copied tokens with match length at least 8 changes by -0.0438 [-0.0535, -0.0339] nats per token and exact copying by -44.4 [-52.1, -36.1] points.",
+    "sp_p50": "sp_p50 charges a copy tax: the log-likelihood of copied tokens with match length at least 8 changes by -0.0000 [-0.0000, -0.0000] nats per token and exact copying by -15.3 [-20.8, -9.7] points.",
+    "author_p25c": "author_p25c lowers the log-likelihood of copied tokens (-0.0021 [-0.0025, -0.0017] nats per token), but its change in exact copying is not distinguishable from 0 (+4.2 [+0.7, +7.6] points).",
+    "author_p50c": "author_p50c charges a copy tax: the log-likelihood of copied tokens with match length at least 8 changes by -0.0035 [-0.0048, -0.0026] nats per token and exact copying by -7.6 [-12.5, -3.5] points."
+  },
+  "seed": 77,
+  "n_boot": 2000
+}

@@ -1,0 +1,708 @@
+{
+  "bootstrap": {
+    "B": 2000,
+    "seed": 2114
+  },
+  "label": "post hoc",
+  "A_fp_2b_m500": {
+    "n_problems": 500,
+    "arms": {
+      "base": {
+        "n_short": 338,
+        "n_long": 141,
+        "exposure_M": 22.545119,
+        "haz_short_100k": 1.4992158613134843,
+        "haz_long_100k": 0.6254125338615423,
+        "median_period": 176.0,
+        "n_loops": 604
+      },
+      "k32": {
+        "n_short": 160,
+        "n_long": 145,
+        "exposure_M": 19.318259,
+        "haz_short_100k": 0.828231985087269,
+        "haz_long_100k": 0.7505852364853376,
+        "median_period": 499.5,
+        "n_loops": 428,
+        "R_short": [
+          0.5524434515798433,
+          0.46102544294170655,
+          0.64379798961329,
+          2000
+        ],
+        "R_short_reading": "falls",
+        "r_short": [
+          0.47337278106508873,
+          0.3966430861789693,
+          0.5521256486286138,
+          2000
+        ],
+        "r_short_reading": "falls",
+        "R_long": [
+          1.2001442181705728,
+          0.9710184244494757,
+          1.483082320741092,
+          2000
+        ],
+        "R_long_reading": "not distinguishable from 1",
+        "r_long": [
+          1.0283687943262412,
+          0.846601062296702,
+          1.25,
+          2000
+        ],
+        "r_long_reading": "not distinguishable from 1",
+        "median_diff": [
+          323.5,
+          210.0,
+          472.0,
+          2000
+        ],
+        "median_diff_reading": "higher"
+      },
+      "k256": {
+        "n_short": 69,
+        "n_long": 156,
+        "exposure_M": 17.559406,
+        "haz_short_100k": 0.39295178891586646,
+        "haz_long_100k": 0.8884127401576112,
+        "median_period": 1023.0,
+        "n_loops": 313,
+        "R_short": [
+          0.26210487699322754,
+          0.19758914633176372,
+          0.33542972202042,
+          2000
+        ],
+        "R_short_reading": "falls",
+        "r_short": [
+          0.20414201183431951,
+          0.15473321858864028,
+          0.258787683575489,
+          2000
+        ],
+        "r_short_reading": "falls",
+        "R_long": [
+          1.4205227622673349,
+          1.1433038602640486,
+          1.7711876621645812,
+          2000
+        ],
+        "R_long_reading": "rises",
+        "r_long": [
+          1.1063829787234043,
+          0.8958231209150327,
+          1.355138741604807,
+          2000
+        ],
+        "r_long_reading": "not distinguishable from 1",
+        "median_diff": [
+          847.0,
+          554.0,
+          1165.0499999999997,
+          2000
+        ],
+        "median_diff_reading": "higher"
+      },
+      "sp4": {
+        "n_short": 38,
+        "n_long": 164,
+        "exposure_M": 17.199439,
+        "haz_short_100k": 0.2209374387152976,
+        "haz_long_100k": 0.9535194723502319,
+        "median_period": 1342.0,
+        "n_loops": 285,
+        "R_short": [
+          0.1473686641240116,
+          0.09936601255239355,
+          0.20296560576453296,
+          2000
+        ],
+        "R_short_reading": "falls",
+        "r_short": [
+          0.11242603550295859,
+          0.07506354737273141,
+          0.15287341481608993,
+          2000
+        ],
+        "r_short_reading": "falls",
+        "R_long": [
+          1.5246248207768218,
+          1.2370778385111796,
+          1.8945851700002718,
+          2000
+        ],
+        "R_long_reading": "rises",
+        "r_long": [
+          1.1631205673758864,
+          0.9506018518518519,
+          1.4310637054354178,
+          2000
+        ],
+        "r_long_reading": "not distinguishable from 1",
+        "median_diff": [
+          1166.0,
+          904.0,
+          1376.0249999999999,
+          2000
+        ],
+        "median_diff_reading": "higher"
+      },
+      "ctl4": {
+        "n_short": 403,
+        "n_long": 192,
+        "exposure_M": 21.134095,
+        "haz_short_100k": 1.9068713375235606,
+        "haz_long_100k": 0.9084846074553938,
+        "median_period": 189.0,
+        "n_loops": 724,
+        "R_short": [
+          1.271912462194019,
+          1.1508050758964434,
+          1.4181440788144204,
+          2000
+        ],
+        "R_short_reading": "rises",
+        "r_short": [
+          1.1923076923076923,
+          1.0782487922705315,
+          1.3264720459952417,
+          2000
+        ],
+        "r_short_reading": "rises",
+        "R_long": [
+          1.4526165662943362,
+          1.1932122643342138,
+          1.7852030274574788,
+          2000
+        ],
+        "R_long_reading": "rises",
+        "r_long": [
+          1.3617021276595744,
+          1.1347280491459395,
+          1.6504254112308563,
+          2000
+        ],
+        "r_long_reading": "rises",
+        "median_diff": [
+          13.0,
+          -36.0,
+          68.0,
+          2000
+        ],
+        "median_diff_reading": "not distinguishable"
+      },
+      "ctl_inv16": {
+        "n_short": 510,
+        "n_long": 111,
+        "exposure_M": 23.382028,
+        "haz_short_100k": 2.181162386769873,
+        "haz_long_100k": 0.47472357829697237,
+        "median_period": 61.0,
+        "n_loops": 720,
+        "R_short": [
+          1.4548688037884856,
+          1.3209085480342533,
+          1.6213497802380796,
+          2000
+        ],
+        "R_short_reading": "rises",
+        "r_short": [
+          1.5088757396449703,
+          1.3746386012200311,
+          1.6785965794768611,
+          2000
+        ],
+        "r_short_reading": "rises",
+        "R_long": [
+          0.7590567067241886,
+          0.5883511196726775,
+          0.974986308642979,
+          2000
+        ],
+        "R_long_reading": "falls",
+        "r_long": [
+          0.7872340425531915,
+          0.6180129716981132,
+          1.0,
+          2000
+        ],
+        "r_long_reading": "not distinguishable from 1",
+        "median_diff": [
+          -115.0,
+          -170.0,
+          -71.0,
+          2000
+        ],
+        "median_diff_reading": "lower"
+      },
+      "inv16": {
+        "n_short": 340,
+        "n_long": 160,
+        "exposure_M": 24.063584,
+        "haz_short_100k": 1.4129233617070507,
+        "haz_long_100k": 0.6649051113915533,
+        "median_period": 156.0,
+        "n_loops": 607,
+        "R_short": [
+          0.9424415777386244,
+          0.8430774767491607,
+          1.0684687930146566,
+          2000
+        ],
+        "R_short_reading": "not distinguishable from 1",
+        "r_short": [
+          1.0059171597633136,
+          0.9008199896694215,
+          1.1329162526461312,
+          2000
+        ],
+        "r_short_reading": "not distinguishable from 1",
+        "R_long": [
+          1.0631464439738172,
+          0.8724929495180563,
+          1.2981191360054198,
+          2000
+        ],
+        "R_long_reading": "not distinguishable from 1",
+        "r_long": [
+          1.1347517730496455,
+          0.948968337334934,
+          1.3680213114754098,
+          2000
+        ],
+        "r_long_reading": "not distinguishable from 1",
+        "median_diff": [
+          -20.0,
+          -75.0,
+          42.0,
+          2000
+        ],
+        "median_diff_reading": "not distinguishable"
+      }
+    }
+  },
+  "B_r1": {
+    "m500_2b": {
+      "n_problems": 500,
+      "base_counts": {
+        "short": 338,
+        "mid": 125,
+        "long": 141
+      },
+      "arms": {
+        "rule4": {
+          "counts": {
+            "short": 100,
+            "mid": 94,
+            "long": 154
+          },
+          "r_short": [
+            0.2958579881656805,
+            0.23029829545454547,
+            0.3613500123176306,
+            2000
+          ],
+          "r_short_reading": "falls",
+          "r_long": [
+            1.0921985815602837,
+            0.9130214453584018,
+            1.328125,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        },
+        "rulectl4": {
+          "counts": {
+            "short": 334,
+            "mid": 124,
+            "long": 162
+          },
+          "r_short": [
+            0.9881656804733728,
+            0.885518999073216,
+            1.1042978760580882,
+            2000
+          ],
+          "r_short_reading": "not distinguishable from 1",
+          "r_long": [
+            1.148936170212766,
+            0.9384615384615385,
+            1.401876206563706,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        },
+        "sp4": {
+          "counts": {
+            "short": 38,
+            "mid": 83,
+            "long": 164
+          },
+          "r_short": [
+            0.11242603550295859,
+            0.07506354737273141,
+            0.15287341481608993,
+            2000
+          ],
+          "r_short_reading": "falls",
+          "r_long": [
+            1.1631205673758864,
+            0.9506018518518519,
+            1.4310637054354178,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        }
+      },
+      "contrasts": {
+        "rule4-rulectl4_r_short": [
+          -0.6923076923076923,
+          -0.8126847498188313,
+          -0.5816901960784313,
+          2000,
+          "lower"
+        ],
+        "rule4-rulectl4_r_long": [
+          -0.05673758865248235,
+          -0.2609027041357371,
+          0.14619127516778518,
+          2000,
+          "not distinguishable"
+        ]
+      }
+    },
+    "m500_4b": {
+      "n_problems": 500,
+      "base_counts": {
+        "short": 161,
+        "mid": 34,
+        "long": 34
+      },
+      "arms": {
+        "rule4": {
+          "counts": {
+            "short": 52,
+            "mid": 26,
+            "long": 32
+          },
+          "r_short": [
+            0.32298136645962733,
+            0.2411764705882353,
+            0.42207792207792205,
+            2000
+          ],
+          "r_short_reading": "falls",
+          "r_long": [
+            0.9411764705882353,
+            0.6206486042692939,
+            1.4074074074074074,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        },
+        "rulectl4": {
+          "counts": {
+            "short": 147,
+            "mid": 27,
+            "long": 51
+          },
+          "r_short": [
+            0.9130434782608695,
+            0.7701149425287356,
+            1.0738317176236638,
+            2000
+          ],
+          "r_short_reading": "not distinguishable from 1",
+          "r_long": [
+            1.5,
+            1.0285515873015871,
+            2.227272727272727,
+            2000
+          ],
+          "r_long_reading": "rises"
+        }
+      },
+      "contrasts": {
+        "rule4-rulectl4_r_short": [
+          -0.5900621118012421,
+          -0.7410134829199576,
+          -0.44578313253012053,
+          2000,
+          "lower"
+        ],
+        "rule4-rulectl4_r_long": [
+          -0.5588235294117647,
+          -1.1482905982905984,
+          -0.11764705882352944,
+          2000,
+          "lower"
+        ]
+      }
+    },
+    "m500_9b": {
+      "n_problems": 500,
+      "base_counts": {
+        "short": 113,
+        "mid": 22,
+        "long": 29
+      },
+      "arms": {
+        "rule4": {
+          "counts": {
+            "short": 19,
+            "mid": 12,
+            "long": 22
+          },
+          "r_short": [
+            0.168141592920354,
+            0.1,
+            0.2521114506408623,
+            2000
+          ],
+          "r_short_reading": "falls",
+          "r_long": [
+            0.7586206896551724,
+            0.46153846153846156,
+            1.1740295031055896,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        },
+        "rulectl4": {
+          "counts": {
+            "short": 81,
+            "mid": 19,
+            "long": 30
+          },
+          "r_short": [
+            0.7168141592920354,
+            0.5725806451612904,
+            0.8889143730886848,
+            2000
+          ],
+          "r_short_reading": "falls",
+          "r_long": [
+            1.0344827586206897,
+            0.6571428571428571,
+            1.6,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        }
+      },
+      "contrasts": {
+        "rule4-rulectl4_r_short": [
+          -0.5486725663716814,
+          -0.73,
+          -0.3912836438923396,
+          2000,
+          "lower"
+        ],
+        "rule4-rulectl4_r_long": [
+          -0.27586206896551735,
+          -0.75,
+          0.125,
+          2000,
+          "not distinguishable"
+        ]
+      }
+    },
+    "oly_2b": {
+      "n_problems": 674,
+      "base_counts": {
+        "short": 840,
+        "mid": 217,
+        "long": 275
+      },
+      "arms": {
+        "rule4": {
+          "counts": {
+            "short": 299,
+            "mid": 212,
+            "long": 331
+          },
+          "r_short": [
+            0.35595238095238096,
+            0.3154767571917668,
+            0.40072213092542897,
+            2000
+          ],
+          "r_short_reading": "falls",
+          "r_long": [
+            1.2036363636363636,
+            1.03691059602649,
+            1.407738181350565,
+            2000
+          ],
+          "r_long_reading": "rises"
+        },
+        "sp4": {
+          "counts": {
+            "short": 123,
+            "mid": 183,
+            "long": 373
+          },
+          "r_short": [
+            0.14642857142857144,
+            0.11921921526258926,
+            0.17772489668114375,
+            2000
+          ],
+          "r_short_reading": "falls",
+          "r_long": [
+            1.3563636363636364,
+            1.1694901176868067,
+            1.589449220311875,
+            2000
+          ],
+          "r_long_reading": "rises"
+        }
+      },
+      "contrasts": {}
+    },
+    "oly_4b": {
+      "n_problems": 674,
+      "base_counts": {
+        "short": 39,
+        "mid": 28,
+        "long": 113
+      },
+      "arms": {
+        "rule4": {
+          "counts": {
+            "short": 78,
+            "mid": 68,
+            "long": 115
+          },
+          "r_short": [
+            2.0,
+            1.4284503631961258,
+            3.0,
+            2000
+          ],
+          "r_short_reading": "rises",
+          "r_long": [
+            1.0176991150442478,
+            0.8101840918849291,
+            1.288297575926442,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        },
+        "rulectl4": {
+          "counts": {
+            "short": 39,
+            "mid": 34,
+            "long": 90
+          },
+          "r_short": [
+            1.0,
+            0.6666666666666666,
+            1.5,
+            2000
+          ],
+          "r_short_reading": "not distinguishable from 1",
+          "r_long": [
+            0.7964601769911505,
+            0.6283185840707964,
+            1.0,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        }
+      },
+      "contrasts": {
+        "rule4-rulectl4_r_short": [
+          1.0,
+          0.5142334494773518,
+          1.7932758620689644,
+          2000,
+          "higher"
+        ],
+        "rule4-rulectl4_r_long": [
+          0.22123893805309736,
+          0.0,
+          0.4825159489633171,
+          2000,
+          "not distinguishable"
+        ]
+      }
+    },
+    "oly_9b": {
+      "n_problems": 674,
+      "base_counts": {
+        "short": 30,
+        "mid": 39,
+        "long": 79
+      },
+      "arms": {
+        "rule4": {
+          "counts": {
+            "short": 24,
+            "mid": 22,
+            "long": 66
+          },
+          "r_short": [
+            0.8,
+            0.46426393728223,
+            1.28,
+            2000
+          ],
+          "r_short_reading": "not distinguishable from 1",
+          "r_long": [
+            0.8354430379746836,
+            0.6071328250401283,
+            1.1406808035714282,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        },
+        "rulectl4": {
+          "counts": {
+            "short": 22,
+            "mid": 19,
+            "long": 75
+          },
+          "r_short": [
+            0.7333333333333333,
+            0.4375,
+            1.1818181818181819,
+            2000
+          ],
+          "r_short_reading": "not distinguishable from 1",
+          "r_long": [
+            0.9493670886075949,
+            0.7113344788087056,
+            1.2743387096774186,
+            2000
+          ],
+          "r_long_reading": "not distinguishable from 1"
+        }
+      },
+      "contrasts": {
+        "rule4-rulectl4_r_short": [
+          0.06666666666666676,
+          -0.4285714285714286,
+          0.5667857142857138,
+          2000,
+          "not distinguishable"
+        ],
+        "rule4-rulectl4_r_long": [
+          -0.11392405063291133,
+          -0.3896674271674271,
+          0.1493198564141315,
+          2000,
+          "not distinguishable"
+        ]
+      }
+    }
+  },
+  "replication": {
+    "sp4_short_338_38": true,
+    "base_hazards_1.50_0.63": [
+      1.5,
+      0.63
+    ]
+  }
+}

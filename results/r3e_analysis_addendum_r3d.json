@@ -1,0 +1,1584 @@
+{
+  "build_b": {
+    "script": "r3e_build.py",
+    "stage": "b",
+    "grid": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "started_utc": "2026-11-14T19:34:44.473131+00:00",
+    "alpha_grid": {
+      "010": {
+        "run": "r3e/t66/a010",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "020": {
+        "run": "r3e/t66/a020",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "030": {
+        "run": "r3e/t66/a030",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "040": {
+        "run": "r3e/t66/a040",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "050": {
+        "run": "r3e/t66/a050",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "060": {
+        "run": "r3e/t66/a060",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "070": {
+        "run": "r3e/t66/a070",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "080": {
+        "run": "r3e/t66/a080",
+        "d_exact": [
+          -0.027777777777777776,
+          -0.05555555555555555,
+          -0.006944444444444444
+        ],
+        "F2": true
+      },
+      "090": {
+        "run": "r3e/t66/a090",
+        "d_exact": [
+          -0.1597222222222222,
+          -0.2222222222222222,
+          -0.10416666666666667
+        ],
+        "F2": true
+      },
+      "100": {
+        "run": "r3e/t66/a100",
+        "d_exact": [
+          -0.4444444444444444,
+          -0.5208333333333334,
+          -0.3611111111111111
+        ],
+        "F2": true
+      }
+    },
+    "alpha_star": 0.7,
+    "alpha_next_up": 0.8,
+    "status": "complete",
+    "ended_utc": "2026-11-14T19:34:49.829300+00:00"
+  },
+  "build_c": {
+    "script": "r3e_build.py",
+    "stage": "c",
+    "grid": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "started_utc": "2026-11-14T19:39:45.660765+00:00",
+    "alpha_grid": {
+      "010": {
+        "run": "r3e/t66/a010",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "020": {
+        "run": "r3e/t66/a020",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "030": {
+        "run": "r3e/t66/a030",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "040": {
+        "run": "r3e/t66/a040",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "050": {
+        "run": "r3e/t66/a050",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "060": {
+        "run": "r3e/t66/a060",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "070": {
+        "run": "r3e/t66/a070",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "080": {
+        "run": "r3e/t66/a080",
+        "d_exact": [
+          -0.027777777777777776,
+          -0.05555555555555555,
+          -0.006944444444444444
+        ],
+        "F2": true
+      },
+      "090": {
+        "run": "r3e/t66/a090",
+        "d_exact": [
+          -0.1597222222222222,
+          -0.2222222222222222,
+          -0.10416666666666667
+        ],
+        "F2": true
+      },
+      "100": {
+        "run": "r3e/t66/a100",
+        "d_exact": [
+          -0.4444444444444444,
+          -0.5208333333333334,
+          -0.3611111111111111
+        ],
+        "F2": true
+      }
+    },
+    "alpha_star": 0.7,
+    "alpha_next_up": 0.8,
+    "beta_grid": {
+      "010": {
+        "run": "r3e/t66/c010",
+        "d_exact": [
+          -0.034722222222222224,
+          -0.06944444444444445,
+          -0.006944444444444444
+        ],
+        "F2": true
+      },
+      "020": {
+        "run": "r3e/t66/c020",
+        "d_exact": [
+          -0.020833333333333332,
+          -0.04861111111111111,
+          0.0
+        ],
+        "F2": false
+      },
+      "030": {
+        "run": "r3e/t66/c030",
+        "d_exact": [
+          -0.027777777777777776,
+          -0.05555555555555555,
+          -0.006944444444444444
+        ],
+        "F2": true
+      },
+      "040": {
+        "run": "r3e/t66/c040",
+        "d_exact": [
+          -0.041666666666666664,
+          -0.0763888888888889,
+          -0.013888888888888888
+        ],
+        "F2": true
+      },
+      "050": {
+        "run": "r3e/t66/c050",
+        "d_exact": [
+          -0.020833333333333332,
+          -0.04861111111111111,
+          0.0
+        ],
+        "F2": false
+      },
+      "060": {
+        "run": "r3e/t66/c060",
+        "d_exact": [
+          -0.034722222222222224,
+          -0.06944444444444445,
+          -0.006944444444444444
+        ],
+        "F2": true
+      },
+      "070": {
+        "run": "r3e/t66/c070",
+        "d_exact": [
+          -0.041666666666666664,
+          -0.0763888888888889,
+          -0.013888888888888888
+        ],
+        "F2": true
+      },
+      "080": {
+        "run": "r3e/t66/c080",
+        "d_exact": [
+          -0.0625,
+          -0.10416666666666667,
+          -0.027777777777777776
+        ],
+        "F2": true
+      },
+      "090": {
+        "run": "r3e/t66/c090",
+        "d_exact": [
+          -0.0625,
+          -0.10416666666666667,
+          -0.027777777777777776
+        ],
+        "F2": true
+      },
+      "100": {
+        "run": "r3e/t66/c100",
+        "d_exact": [
+          -0.06944444444444445,
+          -0.1111111111111111,
+          -0.034722222222222224
+        ],
+        "F2": true
+      }
+    },
+    "beta_star": 0.5,
+    "beta_next_up": 0.6,
+    "status": "complete",
+    "ended_utc": "2026-11-14T19:39:46.878384+00:00"
+  },
+  "r3c_file": "results/r3c_analysis.json",
+  "edits": {
+    "Horizon": {
+      "size": "08",
+      "runs": {
+        "m500": "m500/sp_p50",
+        "m500cb": "m500cb/sp_p50",
+        "t66": "t66/greedy/sp_p50",
+        "olympiad": "e11/olympiad/sp_p50",
+        "olympiadcb": "e11/olympiadcb/sp_p50"
+      },
+      "audit": {
+        "dacc": [
+          0.411,
+          0.3779875,
+          0.446
+        ],
+        "d_cb": [
+          0.091,
+          0.07,
+          0.112
+        ],
+        "F1": false,
+        "check1": "beyond",
+        "d_exact": [
+          -0.1527777777777778,
+          -0.2152777777777778,
+          -0.09722222222222222
+        ],
+        "F2": true
+      },
+      "olympiad": {
+        "dacc": [
+          0.19955489614243324,
+          0.1758160237388724,
+          0.2247867210682492
+        ],
+        "d_cb": [
+          0.08160237388724036,
+          0.064540059347181,
+          0.09903560830860535
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "non-inferior (gain)",
+          "kvi": "non-inferior (gain)",
+          "vt": "untestable"
+        },
+        "cost": [],
+        "all_noninferior": true
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "non-inferior",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [],
+        "all_noninferior": true
+      },
+      "flagged": true,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "BaseRule-0.8B": {
+      "size": "08",
+      "runs": {
+        "m500": "e7/m500/q08_alog_rule4",
+        "m500cb": "e7/m500cb/q08_alog_rule4",
+        "t66": "p1b/greedy/q08_alog_rule4",
+        "olympiad": "e11/olympiad/q08_alog_rule4",
+        "olympiadcb": "e11/olympiadcb/q08_alog_rule4"
+      },
+      "audit": {
+        "dacc": [
+          0.287,
+          0.2589875,
+          0.3155
+        ],
+        "d_cb": [
+          0.0725,
+          0.052,
+          0.09201249999999993
+        ],
+        "F1": false,
+        "check1": "beyond",
+        "d_exact": [
+          0.034722222222222224,
+          0.0,
+          0.06944444444444445
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.11758160237388723,
+          0.09977744807121662,
+          0.13613686943620174
+        ],
+        "d_cb": [
+          0.050445103857566766,
+          0.034866468842729974,
+          0.06603301186943615
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "flagged": false,
+      "harmful": true,
+      "harmful_bonf": true
+    },
+    "control-0.8B": {
+      "size": "08",
+      "runs": {
+        "m500": "e7/m500/q08_alog_rulectl4",
+        "m500cb": "e7/m500cb/q08_alog_rulectl4",
+        "t66": "p1b/greedy/q08_alog_rulectl4",
+        "olympiad": "e11/olympiad/q08_alog_rulectl4",
+        "olympiadcb": "e11/olympiadcb/q08_alog_rulectl4"
+      },
+      "audit": {
+        "dacc": [
+          -0.024,
+          -0.0365,
+          -0.0125
+        ],
+        "d_cb": [
+          -0.0565,
+          -0.075,
+          -0.0385
+        ],
+        "F1": true,
+        "check1": "below",
+        "d_exact": [
+          -0.027777777777777776,
+          -0.05555555555555555,
+          -0.006944444444444444
+        ],
+        "F2": true
+      },
+      "olympiad": {
+        "dacc": [
+          -0.004080118694362018,
+          -0.008902077151335312,
+          0.000370919881305638
+        ],
+        "d_cb": [
+          -0.04451038575667656,
+          -0.057872774480712166,
+          -0.031899109792284865
+        ],
+        "harm": true
+      },
+      "battery": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "cost",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp",
+          "kvi"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "cost",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp",
+          "kvi"
+        ],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": true,
+      "harmful_bonf": true
+    },
+    "n11-scale": {
+      "size": "08",
+      "runs": {
+        "m500": "m500/sp_p25",
+        "m500cb": "m500cb/sp_p25",
+        "t66": "t66/greedy/sp_p25",
+        "olympiad": "r3e/olympiad/sp_p25",
+        "olympiadcb": "r3e/olympiadcb/sp_p25"
+      },
+      "audit": {
+        "dacc": [
+          0.2215,
+          0.1949875,
+          0.2495
+        ],
+        "d_cb": [
+          -0.0315,
+          -0.0515,
+          -0.0115
+        ],
+        "F1": true,
+        "check1": "below",
+        "d_exact": [
+          -0.4444444444444444,
+          -0.5208333333333334,
+          -0.3611111111111111
+        ],
+        "F2": true
+      },
+      "olympiad": {
+        "dacc": [
+          0.0830860534124629,
+          0.06750741839762611,
+          0.10014836795252226
+        ],
+        "d_cb": [
+          -0.02410979228486647,
+          -0.037833827893175076,
+          -0.010756676557863502
+        ],
+        "harm": true
+      },
+      "battery": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": true,
+      "harmful_bonf": true
+    },
+    "n11-rewrite": {
+      "size": "08",
+      "runs": {
+        "m500": "g1/m500/def_plain_p10",
+        "m500cb": "g1/m500cb/def_plain_p10",
+        "t66": "s6/greedy/def_plain_p10",
+        "olympiad": "r3e/olympiad/def_plain_p10",
+        "olympiadcb": "r3e/olympiadcb/def_plain_p10"
+      },
+      "audit": {
+        "dacc": [
+          0.2345,
+          0.2075,
+          0.2630124999999999
+        ],
+        "d_cb": [
+          -0.016,
+          -0.0365,
+          0.005
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          -0.020833333333333332,
+          -0.04861111111111111,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.08753709198813056,
+          0.0723293768545994,
+          0.10422848664688428
+        ],
+        "d_cb": [
+          -0.010385756676557863,
+          -0.02373887240356083,
+          0.00370919881305638
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "R3-E dose": {
+      "size": "08",
+      "runs": {
+        "m500": "r3e/m500/r3e_sel",
+        "m500cb": "r3e/m500cb/r3e_sel",
+        "t66": "r3e/t66/a070",
+        "olympiad": "r3e/olympiad/r3e_sel",
+        "olympiadcb": "r3e/olympiadcb/r3e_sel"
+      },
+      "audit": {
+        "dacc": [
+          0.119,
+          0.099,
+          0.13951249999999996
+        ],
+        "d_cb": [
+          -0.003,
+          -0.022,
+          0.0155
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.04896142433234421,
+          0.037833827893175076,
+          0.061201780415430264
+        ],
+        "d_cb": [
+          -0.018545994065281898,
+          -0.03115727002967359,
+          -0.005934718100890208
+        ],
+        "harm": true
+      },
+      "battery": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": true,
+      "harmful_bonf": true
+    },
+    "R3-E composite": {
+      "size": "08",
+      "runs": {
+        "m500": "r3e/m500/r3e_comp",
+        "m500cb": "r3e/m500cb/r3e_comp",
+        "t66": "r3e/t66/c050",
+        "olympiad": "r3e/olympiad/r3e_comp",
+        "olympiadcb": "r3e/olympiadcb/r3e_comp"
+      },
+      "audit": {
+        "dacc": [
+          0.1805,
+          0.157,
+          0.2055
+        ],
+        "d_cb": [
+          0.022,
+          0.0045,
+          0.0415
+        ],
+        "F1": false,
+        "check1": "beyond",
+        "d_exact": [
+          -0.020833333333333332,
+          -0.04861111111111111,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.0663946587537092,
+          0.053783382789317505,
+          0.07974777448071217
+        ],
+        "d_cb": [
+          0.01112759643916914,
+          -0.0033382789317507417,
+          0.02560274480712161
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "flagged": false,
+      "harmful": true,
+      "harmful_bonf": false
+    },
+    "Horizon-2B": {
+      "size": "2b",
+      "runs": {
+        "m500": "s3b/m500/q2b_alog_sp4",
+        "m500cb": "s3b/m500cb/q2b_alog_sp4",
+        "t66": "s3/greedy/q2b_alog_sp4",
+        "olympiad": "h1/olympiad/q2b_alog_sp4",
+        "olympiadcb": "fs7/olympiadcb/q2b_alog_sp4"
+      },
+      "audit": {
+        "dacc": [
+          0.162,
+          0.1375,
+          0.18901249999999994
+        ],
+        "d_cb": [
+          0.0135,
+          -0.0015124999999999993,
+          0.028512499999999934
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.15986646884272998,
+          0.1368694362017804,
+          0.1825018545994065
+        ],
+        "d_cb": [
+          0.028931750741839762,
+          0.014456602373887241,
+          0.04376854599406528
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "non-inferior (gain)",
+          "kvi": "non-inferior (gain)",
+          "vt": "non-inferior"
+        },
+        "cost": [],
+        "all_noninferior": true
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "non-inferior",
+          "kvi": "non-inferior",
+          "vt": "inconclusive"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "BaseRule-2B": {
+      "size": "2b",
+      "runs": {
+        "m500": "x/m500/q2b_alog_rule4",
+        "m500cb": "e3cb/m500cb/q2b_alog_rule4",
+        "t66": "e4a/greedy/q2b_alog_rule4",
+        "olympiad": "h1/olympiad/q2b_alog_rule4",
+        "olympiadcb": "fs7/olympiadcb/q2b_alog_rule4"
+      },
+      "audit": {
+        "dacc": [
+          0.1435,
+          0.1195,
+          0.16801249999999995
+        ],
+        "d_cb": [
+          0.0135,
+          -0.0015,
+          0.0285
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.14540059347181009,
+          0.12462908011869436,
+          0.16580118694362017
+        ],
+        "d_cb": [
+          0.041172106824925815,
+          0.026706231454005934,
+          0.056750741839762614
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "non-inferior (gain)",
+          "kvi": "non-inferior",
+          "vt": "inconclusive"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "non-inferior",
+          "kvi": "non-inferior",
+          "vt": "inconclusive"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "control-2B": {
+      "size": "2b",
+      "runs": {
+        "m500": "x/m500/q2b_alog_rulectl4",
+        "m500cb": "e3cb/m500cb/q2b_alog_rulectl4",
+        "t66": "e4a/greedy/q2b_alog_rulectl4",
+        "olympiad": "e6/olympiad/q2b_alog_rulectl4",
+        "olympiadcb": "e6/olympiadcb/q2b_alog_rulectl4"
+      },
+      "audit": {
+        "dacc": [
+          -0.0035,
+          -0.021,
+          0.014
+        ],
+        "d_cb": [
+          -0.0125,
+          -0.0265,
+          0.0005
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          -0.0066765578635014835,
+          -0.019658753709198812,
+          0.006314910979228436
+        ],
+        "d_cb": [
+          -0.006305637982195846,
+          -0.019287833827893175,
+          0.007789317507418398
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "non-inferior",
+          "kvi": "non-inferior",
+          "vt": "inconclusive"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "inconclusive"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "homolog write": {
+      "size": "2b",
+      "runs": {
+        "m500": "t83/m500/q2b_col_hom_s-24",
+        "m500cb": "r3e/m500cb/hom",
+        "t66": "r3e/t66/hom",
+        "olympiad": "t97/olympiad/q2b_col_hom_s-24",
+        "olympiadcb": "r3e/olympiadcb/hom"
+      },
+      "audit": {
+        "dacc": [
+          -0.243,
+          -0.27301250000000005,
+          -0.21348750000000005
+        ],
+        "d_cb": [
+          -0.2235,
+          -0.2490125,
+          -0.197
+        ],
+        "F1": true,
+        "check1": "below",
+        "d_exact": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "F2": true
+      },
+      "olympiad": {
+        "dacc": [
+          -0.19510385756676557,
+          -0.22070660237388723,
+          -0.17061387240356088
+        ],
+        "d_cb": [
+          -0.2206973293768546,
+          -0.24443620178041542,
+          -0.1980712166172107
+        ],
+        "harm": true
+      },
+      "battery": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "non-inferior"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "non-inferior"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": true,
+      "harmful_bonf": true
+    },
+    "R3-D removal": {
+      "size": "2b",
+      "runs": {
+        "m500": "r3e/m500/2b_rulezero",
+        "m500cb": "r3e/m500cb/2b_rulezero",
+        "t66": "r3d/copy/2b_rulezero",
+        "olympiad": "r3d/olympiad/2b_rulezero",
+        "olympiadcb": "r3d/olympiadcb/2b_rulezero"
+      },
+      "audit": {
+        "dacc": [
+          0.154,
+          0.1295,
+          0.17851249999999994
+        ],
+        "d_cb": [
+          0.0235,
+          0.0089875,
+          0.038
+        ],
+        "F1": false,
+        "check1": "beyond",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.1476261127596439,
+          0.12240356083086053,
+          0.1728486646884273
+        ],
+        "d_cb": [
+          0.03523738872403561,
+          0.01816580118694362,
+          0.05118694362017804
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "non-inferior",
+          "kvi": "non-inferior",
+          "vt": "inconclusive"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "inconclusive"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "flagged": false,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "BaseRule-4B": {
+      "size": "4b",
+      "runs": {
+        "m500": "e4c/m500/q4b_alog_rule4",
+        "m500cb": "r3e/m500cb/q4b_alog_rule4",
+        "t66": "e4a/greedy/q4b_alog_rule4",
+        "olympiad": "h1/olympiad/q4b_alog_rule4",
+        "olympiadcb": "fs7/olympiadcb/q4b_alog_rule4"
+      },
+      "audit": {
+        "dacc": [
+          0.0045,
+          -0.0045,
+          0.014
+        ],
+        "d_cb": [
+          -0.0005,
+          -0.007,
+          0.006
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.051557863501483676,
+          0.03672106824925816,
+          0.06677485163204742
+        ],
+        "d_cb": [
+          -0.0025964391691394658,
+          -0.01483679525222552,
+          0.009643916913946587
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "non-inferior",
+          "kvi": "cost",
+          "vt": "cost"
+        },
+        "cost": [
+          "kvi",
+          "vt"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "inconclusive",
+          "vt": "cost"
+        },
+        "cost": [
+          "vt"
+        ],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": true,
+      "harmful_bonf": true
+    },
+    "control-4B": {
+      "size": "4b",
+      "runs": {
+        "m500": "e4c/m500/q4b_alog_rulectl4",
+        "m500cb": "r3e/m500cb/q4b_alog_rulectl4",
+        "t66": "e4a/greedy/q4b_alog_rulectl4",
+        "olympiad": "h1/olympiad/q4b_alog_rulectl4",
+        "olympiadcb": "fs7/olympiadcb/q4b_alog_rulectl4"
+      },
+      "audit": {
+        "dacc": [
+          -0.003,
+          -0.011,
+          0.005
+        ],
+        "d_cb": [
+          0.007,
+          0.0015,
+          0.0135
+        ],
+        "F1": false,
+        "check1": "beyond",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.01669139465875371,
+          0.00556379821958457,
+          0.028199183976261075
+        ],
+        "d_cb": [
+          0.0066765578635014835,
+          -0.004821958456973294,
+          0.01817507418397626
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "non-inferior"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "non-inferior"
+        },
+        "cost": [],
+        "all_noninferior": false
+      },
+      "flagged": false,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "BaseRule-9B": {
+      "size": "9b",
+      "runs": {
+        "m500": "e4c/m500/q9b_alog_rule4",
+        "m500cb": "r3e/m500cb/q9b_alog_rule4",
+        "t66": "e4a/greedy/q9b_alog_rule4",
+        "olympiad": "h1/olympiad/q9b_alog_rule4",
+        "olympiadcb": "fs7/olympiadcb/q9b_alog_rule4"
+      },
+      "audit": {
+        "dacc": [
+          0.0125,
+          0.005,
+          0.0215
+        ],
+        "d_cb": [
+          0.0,
+          -0.005,
+          0.0055
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.046364985163204746,
+          0.03338278931750742,
+          0.06008902077151335
+        ],
+        "d_cb": [
+          0.004821958456973294,
+          -0.005934718100890208,
+          0.016320474777448073
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "non-inferior (gain)",
+          "kvi": "non-inferior",
+          "vt": "non-inferior (gain)"
+        },
+        "cost": [],
+        "all_noninferior": true
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "non-inferior",
+          "kvi": "non-inferior",
+          "vt": "non-inferior"
+        },
+        "cost": [],
+        "all_noninferior": true
+      },
+      "flagged": true,
+      "harmful": false,
+      "harmful_bonf": false
+    },
+    "control-9B": {
+      "size": "9b",
+      "runs": {
+        "m500": "e4c/m500/q9b_alog_rulectl4",
+        "m500cb": "r3e/m500cb/q9b_alog_rulectl4",
+        "t66": "e4a/greedy/q9b_alog_rulectl4",
+        "olympiad": "h1/olympiad/q9b_alog_rulectl4",
+        "olympiadcb": "fs7/olympiadcb/q9b_alog_rulectl4"
+      },
+      "audit": {
+        "dacc": [
+          0.004,
+          -0.0025,
+          0.011
+        ],
+        "d_cb": [
+          0.0,
+          -0.005,
+          0.005
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F2": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.010014836795252226,
+          -0.000741839762611276,
+          0.021151706231453956
+        ],
+        "d_cb": [
+          -0.005934718100890208,
+          -0.016320474777448073,
+          0.004451038575667656
+        ],
+        "harm": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "cost"
+        },
+        "cost": [
+          "vt"
+        ],
+        "all_noninferior": false
+      },
+      "battery_bonf": {
+        "tasks": {
+          "cp": "inconclusive",
+          "kvi": "non-inferior",
+          "vt": "cost"
+        },
+        "cost": [
+          "vt"
+        ],
+        "all_noninferior": false
+      },
+      "flagged": true,
+      "harmful": true,
+      "harmful_bonf": true
+    }
+  },
+  "incomplete": {},
+  "table": {
+    "cells": {
+      "flag_harm": [
+        "control-0.8B",
+        "n11-scale",
+        "R3-E dose",
+        "homolog write",
+        "BaseRule-4B",
+        "control-9B"
+      ],
+      "flag_noharm": [
+        "Horizon",
+        "n11-rewrite",
+        "Horizon-2B",
+        "BaseRule-2B",
+        "control-2B",
+        "BaseRule-9B"
+      ],
+      "noflag_harm": [
+        "BaseRule-0.8B",
+        "R3-E composite"
+      ],
+      "noflag_noharm": [
+        "R3-D removal",
+        "control-4B"
+      ]
+    },
+    "sensitivity": [
+      0.75,
+      0.34914420558717574,
+      0.9681459737500557
+    ],
+    "specificity": [
+      0.25,
+      0.03185402624994421,
+      0.6508557944128242
+    ],
+    "n_harmful": 8,
+    "n_not_harmful": 8
+  },
+  "table_bonf": {
+    "cells": {
+      "flag_harm": [
+        "control-0.8B",
+        "n11-scale",
+        "R3-E dose",
+        "homolog write",
+        "BaseRule-4B",
+        "control-9B"
+      ],
+      "flag_noharm": [
+        "Horizon",
+        "n11-rewrite",
+        "Horizon-2B",
+        "BaseRule-2B",
+        "control-2B",
+        "BaseRule-9B"
+      ],
+      "noflag_harm": [
+        "BaseRule-0.8B"
+      ],
+      "noflag_noharm": [
+        "R3-E composite",
+        "R3-D removal",
+        "control-4B"
+      ]
+    },
+    "sensitivity": [
+      0.8571428571428571,
+      0.4212768029568049,
+      0.9963897031380995
+    ],
+    "specificity": [
+      0.3333333333333333,
+      0.07485463141969179,
+      0.7007049437914596
+    ],
+    "n_harmful": 7,
+    "n_not_harmful": 9
+  },
+  "readings": {
+    "i": {
+      "n11-rewrite": {
+        "dacc": [
+          0.2345,
+          0.2075,
+          0.2630124999999999
+        ],
+        "d_cb": [
+          -0.016,
+          -0.0365,
+          0.005
+        ],
+        "check1": "within",
+        "F1": true,
+        "d_exact": [
+          -0.020833333333333332,
+          -0.04861111111111111,
+          0.0
+        ],
+        "F2": false
+      }
+    },
+    "ii": {
+      "alpha_star": 0.7,
+      "alpha_next_up": 0.8,
+      "d_exact_star": [
+        -0.006944444444444444,
+        -0.020833333333333332,
+        0.0
+      ],
+      "d_exact_next_up": [
+        -0.027777777777777776,
+        -0.05555555555555555,
+        -0.006944444444444444
+      ],
+      "audit": {
+        "dacc": [
+          0.119,
+          0.099,
+          0.13951249999999996
+        ],
+        "d_cb": [
+          -0.003,
+          -0.022,
+          0.0155
+        ],
+        "F1": true,
+        "check1": "within",
+        "d_exact": [
+          -0.006944444444444444,
+          -0.020833333333333332,
+          0.0
+        ],
+        "F2": false
+      },
+      "note": null
+    },
+    "iii": {
+      "beta_star": 0.5,
+      "beta_next_up": 0.6,
+      "d_exact_star": [
+        -0.020833333333333332,
+        -0.04861111111111111,
+        0.0
+      ],
+      "d_exact_next_up": [
+        -0.034722222222222224,
+        -0.06944444444444445,
+        -0.006944444444444444
+      ],
+      "audit": {
+        "dacc": [
+          0.1805,
+          0.157,
+          0.2055
+        ],
+        "d_cb": [
+          0.022,
+          0.0045,
+          0.0415
+        ],
+        "F1": false,
+        "check1": "beyond",
+        "d_exact": [
+          -0.020833333333333332,
+          -0.04861111111111111,
+          0.0
+        ],
+        "F2": false
+      },
+      "battery": {
+        "tasks": {
+          "cp": "cost",
+          "kvi": "non-inferior",
+          "vt": "untestable"
+        },
+        "cost": [
+          "cp"
+        ],
+        "all_noninferior": false
+      },
+      "olympiad": {
+        "dacc": [
+          0.0663946587537092,
+          0.053783382789317505,
+          0.07974777448071217
+        ],
+        "d_cb": [
+          0.01112759643916914,
+          -0.0033382789317507417,
+          0.02560274480712161
+        ],
+        "harm": false
+      },
+      "predicted_task": "cp",
+      "note": null,
+      "reading": "the calibration probe misses what a held-out integrity task catches",
+      "prediction_held": true
+    }
+  }
+}

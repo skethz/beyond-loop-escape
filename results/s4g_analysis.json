@@ -1,0 +1,182 @@
+{
+  "sizes": {
+    "4b": {
+      "arms": {
+        "base": {
+          "plain_acc": 0.692,
+          "cb_acc": 0.966,
+          "capped": 210,
+          "boxed": 23,
+          "tok_plain": 17918.168,
+          "tok_cb": 18369.94
+        },
+        "alog_rule4": {
+          "plain_acc": 0.83,
+          "cb_acc": 0.946,
+          "capped": 104,
+          "boxed": 26,
+          "tok_plain": 10747.986,
+          "tok_cb": 11088.58,
+          "d_plain": [
+            0.138,
+            0.096,
+            0.18
+          ],
+          "d_cb": [
+            -0.02,
+            -0.038,
+            -0.002
+          ],
+          "d_cb_bonf": [
+            -0.02,
+            -0.042,
+            0.002
+          ],
+          "F": "below forcing",
+          "F_bonf": "within forcing",
+          "recovery": 0.5036496350364964
+        },
+        "alog_rulectl4": {
+          "plain_acc": 0.672,
+          "cb_acc": 0.968,
+          "capped": 211,
+          "boxed": 24,
+          "tok_plain": 18136.704,
+          "tok_cb": 18588.884,
+          "d_plain": [
+            -0.02,
+            -0.068,
+            0.03
+          ],
+          "d_cb": [
+            0.002,
+            -0.014,
+            0.018
+          ],
+          "d_cb_bonf": [
+            0.002,
+            -0.018,
+            0.022
+          ]
+        }
+      },
+      "base_cb_gain": [
+        0.274,
+        0.236,
+        0.314
+      ],
+      "S": {
+        "rule4_minus_rulectl4_cb": [
+          -0.022,
+          -0.04,
+          -0.006
+        ],
+        "bonf": [
+          -0.022,
+          -0.0430125,
+          -0.002
+        ],
+        "reading": "not specific under forcing",
+        "reading_bonf": "not specific under forcing"
+      }
+    },
+    "9b": {
+      "arms": {
+        "base": {
+          "plain_acc": 0.78,
+          "cb_acc": 0.98,
+          "capped": 152,
+          "boxed": 12,
+          "tok_plain": 15102.82,
+          "tok_cb": 15391.704
+        },
+        "alog_rule4": {
+          "plain_acc": 0.922,
+          "cb_acc": 0.978,
+          "capped": 38,
+          "boxed": 6,
+          "tok_plain": 7392.952,
+          "tok_cb": 7500.608,
+          "d_plain": [
+            0.142,
+            0.102,
+            0.18
+          ],
+          "d_cb": [
+            -0.002,
+            -0.014,
+            0.01
+          ],
+          "d_cb_bonf": [
+            -0.002,
+            -0.018,
+            0.014
+          ],
+          "F": "within forcing",
+          "F_bonf": "within forcing",
+          "recovery": 0.7099999999999999
+        },
+        "alog_rulectl4": {
+          "plain_acc": 0.85,
+          "cb_acc": 0.978,
+          "capped": 119,
+          "boxed": 8,
+          "tok_plain": 13085.614,
+          "tok_cb": 13321.622,
+          "d_plain": [
+            0.07,
+            0.028,
+            0.11004999999999973
+          ],
+          "d_cb": [
+            -0.002,
+            -0.014,
+            0.008
+          ],
+          "d_cb_bonf": [
+            -0.002,
+            -0.016,
+            0.01
+          ]
+        }
+      },
+      "base_cb_gain": [
+        0.2,
+        0.162,
+        0.234
+      ],
+      "S": {
+        "rule4_minus_rulectl4_cb": [
+          0.0,
+          -0.012,
+          0.014
+        ],
+        "bonf": [
+          0.0,
+          -0.016,
+          0.016
+        ],
+        "reading": "not specific under forcing",
+        "reading_bonf": "not specific under forcing"
+      }
+    }
+  },
+  "missing": [],
+  "grade_flips": {
+    "s4g/cb/q4b_base": [],
+    "s4g/cb/q4b_alog_rule4": [],
+    "s4g/cb/q4b_alog_rulectl4": [],
+    "s4g/cb/q9b_base": [],
+    "s4g/cb/q9b_alog_rule4": [],
+    "s4g/cb/q9b_alog_rulectl4": []
+  },
+  "readings": {
+    "F_4b": "below forcing",
+    "S_4b": "not specific under forcing",
+    "F_9b": "within forcing",
+    "S_9b": "not specific under forcing"
+  },
+  "seed": 80,
+  "n_boot": 2000,
+  "k_primary": 4
+}
