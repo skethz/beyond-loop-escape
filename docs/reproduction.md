@@ -26,7 +26,7 @@
 | Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `hb_analysis.json`, `h1_analysis.json`, `r3a_ledger.json`, `fs_analysis.json`, `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | `h1_analyze.py`, `x_analyze.py` (the others not included) | `paper_figs2.py` (`fig_transfer`) |
 | Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences; also Section 5.3, late loss on long texts, record row F2) | `fp_analyze.py` (first file) | — |
 | Fig. 6 (BaseRule) | schematic | — (the selection it depicts is computed by `f3_rule.py`) | `paper_figs.py` (`fig_method_rule_col`) |
-| Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json`, `s4g_analysis.json` (forced values at 4B and 9B; record row S4g) | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` (`s4g_analysis.json`: not included) | `paper_figs.py` (`fig_rule_null`) |
+| Fig. 7, Table 5 (BaseRule on MATH-500); Section 5.4, which heads carry the effect (`e91011_analysis.json`; record rows E9, E10) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json`, `s4g_analysis.json` (forced values at 4B and 9B; record row S4g) | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` (`s4g_analysis.json`: not included) | `paper_figs.py` (`fig_rule_null`) |
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
 | Fig. 9 (probe design) | schematic | — | `paper_figs2.py` (`fig_probes`) |
 | Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_local`) |
@@ -51,16 +51,18 @@
 | Section 6.5, loop share against measured output size; output size of the control heads | `se_analysis.json` | not included | — |
 | Section 6.6, mean ablation at 0.8B and 4B | `ma_analysis.json` | not included | — |
 | Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_analyze.py` (from the limits of `s3f_caps.py` and the forced runs of `s3f_cb.py`) | — |
+| Section 5.4, generation cost: mean tokens of the base and of BaseRule in plain runs at 2B and at greedy 4B and 9B (`mean_tokens` of the `plain` variants) | `s3f_analysis.json` | `s3f_analyze.py` | — |
+| Section 5.4, generation cost: the frozen-protocol token cuts at 4B and 9B (20%, 22%) and the changes of the matched controls | read from the token counts of the runs; result file not included | not included | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
 | Record row R4 | `r4_excl.json` | not included | — |
 | Record row S6 | `s6_analysis.json` | not included | — |
 | Record row E4a | `e4a_analysis.json` | not included | — |
-| Record row E8 | `e8_analysis.json` | not included | — |
+| Section 5.1 and Appendix A.1, zero-input horizons (record row E8) | `e8_analysis.json` | not included | — |
 | Record row R2 | `r2_subthreshold.json` | not included | — |
 | Record row R7 | `r7_overlap.json` | not included | — |
-| Sections 1 and 4.5 and Fig. 2, plain and forced accuracies at temperatures 0.6 and 0.9 (record rows R8, T60, T65) | `r8_forcing.json` | not included | — |
+| Sections 1, 3 and 4.5 and Fig. 2, plain and forced accuracies at temperatures 0.6 and 0.9 and the shares of forced runs closed and cued (record rows R8, T60, T65) | `r8_forcing.json` | not included | — |
 | Section 4.5, forced answers at loop onset against natural escapes on the development set (record row T14) | `t14_post.json` | not included | — |
-| Record row S1o | `s1o_analysis.json` | not included | — |
+| Section 6.6, output scaling against the horizon dose (record row S1o) | `s1o_analysis.json` | not included | — |
 | Record row S2w | `s2w_analysis.json` | not included | — |
 | Record row S4g | `s4g_analysis.json` | not included | — |
 | Record row S5c | `s5c_analysis.json` | not included | — |
@@ -74,7 +76,7 @@
 | Record row OH-L | `ohl_analysis.json` | not included | — |
 | Section 5.4, specificity of the head choice: batches at 2B (record row R3-B) | `r3b_2b_analysis.json` | not included | — |
 | Record row R3-C | `r3c_analysis.json` | not included | — |
-| Record row R3-D | `r3d_analysis.json` | not included | — |
+| Section 6.6, removal and mean subtraction at BaseRule's heads on OlympiadBench (record row R3-D) | `r3d_analysis.json` | not included | — |
 | Record row R3-E | `r3e_analysis.json` | not included | — |
 | Record row R3-E addendum | `r3e_analysis_addendum_r3d.json` | not included | — |
 | Record row R3-F | `r3f_analysis.json` | not included | — |
@@ -83,7 +85,7 @@
 | Section 5.4, specificity of the head choice: batches at 9B (record row R4-C 9B) | `r4c_9b_analysis.json` | not included | — |
 | Section 2.3, detector settings (`r4d_detector.json`); record row R4-D | `r4d_detector.json`, `r4d_tail.json` | not included | — |
 | Record row R4-E(i) | `r4e1_analysis.json` | not included | — |
-| Record row R4-E(ii) | `r4e2_analysis.json` | not included | — |
+| Section 5.4, heads selected by zeroing the output instead of erasing the memory (record row R4-E(ii)) | `r4e2_analysis.json` | not included | — |
 | Section 7, runs continued to 65,536 tokens: 0.8B and 2B OlympiadBench (record row R4-E(iii)) | `r4e3_analysis.json` | not included | — |
 | Record row R4-F | `r4f_analysis.json` | not included | — |
 | Record row S36 | `s36_analysis.json` | not included | — |
@@ -94,9 +96,9 @@
 | Section 6.6, capped runs without a detected loop after attention-head removal; record row R3-A | `r3a_ledger.json` | not included | — |
 | Record row XT | `xt_analysis.json` | not included | — |
 | Record row AG3 (editor trials) | `ag3_analysis.json` | not included | — |
-| Record row R5-A | `r5a_analysis.json` | not included | — |
+| Section 6.5, restoration on truncated control heads at 2B (record row R5-A) | `r5a_analysis.json` | not included | — |
 | Section 4.3, the same write through three other layer-19 neurons (record row R5-D) | `r5d_analysis.json` | not included | — |
-| Record row R5-E | `r5e_tokens.json` | not included | — |
+| Table 8 caption, tokens of loop-triggered forcing relative to the arm (record row R5-E) | `r5e_tokens.json` | not included | — |
 | Record row R5-F | `r5f_analysis.json` | not included | — |
 | Record row R5-G | `r5g_analysis.json` | not included | — |
 | Record row R6-A, R6-B, R6-C | `r6_analysis.json` | not included | — |
@@ -106,11 +108,11 @@
 | Record row R7-C | `r7round_C.json` | not included | — |
 | Record row R8-A | `r8a_approx.json` | not included | — |
 | Record row R8-B | `r8_B.json` | not included | — |
-| Record row R8-C | `r8_C.json` | not included | — |
+| Section 6.6, truncation against output scaling on OlympiadBench at 2B (record row R8-C) | `r8_C.json` | not included | — |
 | Record row R8-D | `r8_D.json` | not included | — |
 | Record row R9-A | `r9_A.json` | not included | — |
 | Record row R9-B | `r9_B.json` | not included | — |
-| Record row R9-C | `r9_C.json` | not included | — |
+| Section 5.4, BaseRule against random head sets on OlympiadBench at 4B and 9B (record row R9-C) | `r9_C.json` | not included | — |
 | Record row R9-D | `r9_D.json` | not included | — |
 | Record row R10-H | `r3e_edits.csv` (the per-edit table of record row R3-E) | not included | — |
 | Section 5.4, BaseRule against its matched control (paired intervals) | `audit_abstract_ci.json` | not included | — |
@@ -138,21 +140,21 @@
 | Record row M2d (i) | `m2d_ratio.json` | not included | — |
 | Record row S36 (predictions) | `s36_pred.json` | not included | — |
 | Record row CX (second stage) | `cx_analysis_stage2.json` | not included | — |
-| Record row R10 | `r10_analysis.json` | not included | — |
+| Section 6.5, restoration at BaseRule's heads at 4B and 9B (record row R10) | `r10_analysis.json` | not included | — |
 | Record row R4-D (tables) | `r4d_tables/` | not included | — |
 | Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes (record row cells-rule4) | `cells_rule4.json` | not included | — |
-| Record row FS3b | `fs1_cells.json` | not included | — |
+| Section 5.1, accuracies in runs that the base loops through and the edit finishes (the edit's: `eLN`; the forced base's: `eLN` minus `cb_LN` of `fs4c_cells.json` over `pLN`); record row FS3b | `fs1_cells.json` | not included | — |
 | Record row FS1m | `fs1_match.json` | not included | — |
 | Record row FS1u | `fs1u_clean.json` | not included | — |
 | Section 4.1, the finish-share term on OlympiadBench (record row FS3b) | `fs3b_analysis.json` | not included | — |
-| Section 5.1, the same share for Horizon and the accuracies in those runs (record row FS4c) | `fs4c_cells.json` | not included | — |
+| Section 5.1, the same share for Horizon (record row FS4c) | `fs4c_cells.json` | not included | — |
 | Record row FS5 | `fs5_analysis.json` | not included | — |
 | Record row FS6 | `fs6_analysis.json` | not included | — |
 | Record row FS6b | `fs6b_analysis.json` | not included | — |
 | Record row FS7 | `fs7_cells.json` | not included | — |
 | Record row FS8 (part A) | `fs8_A.json` | not included | — |
 | Record row FS8 (part B) | `fs8_B.json` | not included | — |
-| Record row FS | `fs_analysis.json` | not included | — |
+| Section 4.1, the finish-share term and the remainder of an edit's gain (record row FS) | `fs_analysis.json` | not included | — |
 | Record row FS2 (interim, FS2b complete) | `fs_analysis_fs2b_interim.json` | not included | — |
 | Record row G1-gen | `g1_analysis.json` | not included | — |
 | Record row G2b | `g2b_analysis.json` | not included | — |
