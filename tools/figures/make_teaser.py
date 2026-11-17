@@ -9,12 +9,12 @@ Five numbered bands follow the Introduction, each one a picture or a chart:
   5 Results: escape, prevention, how truncation works, held-out (four measured charts).
 Colour by role: orange = prevention, dark = escape, light gray = base.
 
-Every number is printed in the paper (2026-11-11 13:59 UTC build):
+Every number is printed in the submitted paper or follows from printed values:
   1  author-reported MATH-500 7.9% -> 48.1% (Sec. 1, 2.1); GPT-6 Astra answering MATH-500 itself 97.9%, our
      measurement (Fig. 1 caption; conditions in the comment of the band-1 code).
   2  MATH-500, frozen protocol, 0.8B: base 8.6%, our replay of the published 50-pass edit 49.6%, base with
      cap-and-box forcing 55.4% (Sec. 3).
-  4  development panel, 0.8B (Sec. 4.1, Table 1): runs that form a loop: base 90.6%, sp_p25 87.7%, sp_p50 38.1%;
+  4  development panel, 0.8B (Sec. 4.1, Table 1): runs that form a loop: base 90.6%, sp_p25 87.7%, sp_p50 38.1% (Sec. 5.1: 90.6 minus 52.5);
      looped runs that finish: 1.3%, 46.8%, 28%. The forced row is the base with every capped run made to answer.
   5  n11 activation on a repeated random 32-token block (Sec. 4.2): +0.08, -0.74, -1.72, -2.04,
      -2.18; exact copying 95.1% -> 50.7% (n11-scale) and 95.1% -> 79.9% (Horizon; Sec. 4.4). Loop share against the

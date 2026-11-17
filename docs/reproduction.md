@@ -76,7 +76,7 @@
 | Record row M5-NP | `m5np_screen.json` | not included | — |
 | Section 4.7, a head rule on Olmo-Hybrid-Think-SFT-7B (record row OH-L) | `ohl_analysis.json` | not included | — |
 | Section 5.4, specificity of the head choice: batches at 2B (record row R3-B) | `r3b_2b_analysis.json` | not included | — |
-| Sections 5.3 and 9, the held-out battery: copying, key-value recall, variable tracking (record row R3-C) | `r3c_analysis.json` | not included | — |
+| Sections 5.3 and 9, the separate integrity battery (calibrated on the bases; not used by the checks): copying, retrieval, variable tracking (record row R3-C) | `r3c_analysis.json` | not included | — |
 | Section 6.6, removal and mean subtraction at BaseRule's heads on OlympiadBench (record row R3-D) | `r3d_analysis.json` | not included | — |
 | Section 9, the two checks against the battery labels of 15 edits (record row R3-E) | `r3e_analysis.json` | not included | — |
 | Record row R3-E addendum | `r3e_analysis_addendum_r3d.json` | not included | — |
@@ -124,7 +124,7 @@
 | Section 4.7, the 2B homolog column-scale series (record row S3c); Section 5.2, Horizon-2B against its matched control (record row S3b) | `s3bc_analysis.json` | not included | — |
 | Table 8, matched limits (record row S3f) | `s3f_caps.json` | `s3f_caps.py` | — |
 | Sections 4.7 and 5.4 and Table 4: the 4B homolog of neuron 11 (r = 0.87) and head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
-| Sections 4.4 and 4.7 and Fig. 3, the 2B homolog write; Section 5.2, same-index match of the GDN heads and the likelihood cost of Horizon-2B (record rows S2, S3) | `s_analysis.json` | not included | — |
+| Sections 4.4 and 4.7 and Fig. 3, the 2B homolog write; Section 5.2, same-index match of the GDN heads within their layer and the likelihood cost of Horizon-2B (record rows S2, S3) | `s_analysis.json` | not included | — |
 | Sections 5.2 and 5.4, A_log correlations between sizes (record row S4a) | `s4a_analysis.json` | not included | — |
 | Section 4.7, loop selectivity of the 2B homolog against n11 (0.41 is the ratio of the two values of S; record row T88) | `t88_analysis.json` | not included | — |
 | Section 4.4, detector AUCs | `t66_posthoc_roc.json` | not included | — |

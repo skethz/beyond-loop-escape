@@ -1,4 +1,4 @@
-"""Paired problem-level bootstrap, as used for every interval in the paper.
+"""Paired problem-level bootstrap, as used for the bracketed intervals of the paper.
 
 A condition is a dict problem id -> list of per-sample outcomes (0/1 or numbers). Samples are averaged within a problem;
 problems are resampled with replacement; arms are compared on the same resampled problems.
