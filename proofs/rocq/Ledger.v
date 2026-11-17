@@ -1,5 +1,5 @@
 (* Ledger.v -- a stratified mean is the share-weighted sum of the stratum means.
-   Mechanism study, 2026-11-10 (paper appendix A; used for the two-sided ledger of section 4.6).
+   Mechanism study, 2026-11-10 (paper appendix A; used for the two-sided ledger of section 4.7).
    Each stratum is (n, t): n problems and the sum t of their per-problem accuracy differences.  With N the total
    number of problems:  (sum t) / N = sum (n / N) (t / n),  provided N <> 0 and every n <> 0.
    Cross-check: ../lean/Ledger.lean. *)

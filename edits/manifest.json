@@ -206,7 +206,7 @@
       "paper_name": "Pub-50",
       "model": "Qwen3.5-0.8B",
       "made_by": "editor (original release)",
-      "change": "a loop direction removed from 64 columns of the layer-15 and layer-19 MLPs",
+      "change": "a loop direction removed from 64 columns each of the layer-15 and layer-19 MLPs",
       "reproducible_here": false,
       "note": "see pub-10"
     }

@@ -30,7 +30,7 @@
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
 | Fig. 9, Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_probes`, `fig_local`) |
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
-| Fig. 11, Table 6 (held-out OlympiadBench) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (they import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
+| Fig. 11, Table 6 (held-out OlympiadBench); Section 7, capped runs without a detected loop (`h1x_crosstab.json`) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (they import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
 | Fig. 12 (directions written into n11) | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
 | Section 4.2, match length against layout (record row T57) | `t57_analysis.json` | not included | — |
 | Section 4.2 and Fig. 1 panel 5, activation by repeat | values typed into the script; their result file is not included | not included | `make_teaser.py` |
@@ -43,7 +43,7 @@
 | Section 4.7, search for an escape site at 2B | `es_analysis.json` | not included | — |
 | Section 6.5, truncation with the output size restored | `p2b_analysis.json` | not included | — |
 | Record row P2b-f (the same hook on the base model) | `p2bf_analysis.json` | not included | — |
-| Section 5.4, the earlier batch selections; Appendix B, Minerva | `p2a_analysis.json` | not included | — |
+| Appendix B, Minerva (record row P2a) | `p2a_analysis.json` | not included | — |
 | Section 6.6, loop shares of Nemotron-3-Nano-4B and Qwen3-4B | `hy_analysis.json` | `hy_analyze.py` | — |
 | Record row P2c | `p2c_analysis.json` | not included | — |
 | Section 6.5, loop share against measured output size; output size of the control heads | `se_analysis.json` | not included | — |
@@ -69,15 +69,15 @@
 | Record row M5 | `m5_screen.json` | not included | — |
 | Record row M5-NP | `m5np_screen.json` | not included | — |
 | Record row OH-L | `ohl_analysis.json` | not included | — |
-| Record row R3-B | `r3b_2b_analysis.json` | not included | — |
+| Section 5.4, specificity of the head choice: batches at 2B (record row R3-B) | `r3b_2b_analysis.json` | not included | — |
 | Record row R3-C | `r3c_analysis.json` | not included | — |
 | Record row R3-D | `r3d_analysis.json` | not included | — |
 | Record row R3-E | `r3e_analysis.json` | not included | — |
 | Record row R3-E addendum | `r3e_analysis_addendum_r3d.json` | not included | — |
 | Record row R3-F | `r3f_analysis.json` | not included | — |
 | Record row R4-B | `r4b_battery.json`, `r4b_loops.json`, `r4b_readings.json` | not included | — |
-| Record row R4-C 4B | `r4c_4b_analysis.json` | not included | — |
-| Record row R4-C 9B | `r4c_9b_analysis.json` | not included | — |
+| Section 5.4, specificity of the head choice: batches at 4B (record row R4-C 4B) | `r4c_4b_analysis.json` | not included | — |
+| Section 5.4, specificity of the head choice: batches at 9B (record row R4-C 9B) | `r4c_9b_analysis.json` | not included | — |
 | Section 2.3, detector settings (`r4d_detector.json`); record row R4-D | `r4d_detector.json`, `r4d_tail.json` | not included | — |
 | Record row R4-E(i) | `r4e1_analysis.json` | not included | — |
 | Record row R4-E(ii) | `r4e2_analysis.json` | not included | — |
@@ -127,8 +127,8 @@
 | Record row R3 | `r3_detector.json` | not included | — |
 | Section 3, the grader fallback (record row R6) | `r6_grader.json` | not included | — |
 | Section 4.2, upstream heads of n11 (record rows T56, R5-F) | `t56_analysis.json` (single-head effects), `r5f_analysis.json` (pair removals and the gate-times-value reproduction) | not included | — |
-| Section 5.1, dose and single heads at 0.8B (record row T67) | `t67_analysis.json` | not included | — |
-| Section 5.1 and 6.6, removal against truncation at 0.8B (record row T67b) | `t67b_analysis.json` | not included | — |
+| Section 5.1, dose and single heads at 0.8B; Sections 5.1 and 6.6, removal of all four heads against truncation (record row T67) | `t67_analysis.json` | not included | — |
+| Sections 5.1 and 6.6, removal of L12H12 against truncating it at 0.8B (record row T67b) | `t67b_analysis.json` | not included | — |
 | Record row HJ stage 1 (copy calibration) | `copy_choice.json` | not included | — |
 | Record row M2d (i) | `m2d_ratio.json` | not included | — |
 | Record row S36 (predictions) | `s36_pred.json` | not included | — |

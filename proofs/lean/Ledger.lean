@@ -4,7 +4,7 @@ no Mathlib; rationals). A stratified mean is the share-weighted sum of the strat
 problems and summed per-problem difference t, and N the total number of problems,
   stratified_mean   (Σ t) / N = Σ (n / N) (t / n),   N ≠ 0, every n ≠ 0.
 (Lean's Rat sets x / 0 = 0, so the hypothesis N ≠ 0 is not needed here; it is kept to match the Rocq statement.)
-Mechanism study, 2026-11-10 (paper appendix A; the two-sided ledger of section 4.6). Exact algebra.
+Mechanism study, 2026-11-10 (paper appendix A; the two-sided ledger of section 4.7). Exact algebra.
 -/
 
 def tsum : List (Rat × Rat) → Rat
