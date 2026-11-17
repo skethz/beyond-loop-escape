@@ -94,7 +94,7 @@
 | Section 5.4, generation cost: a repetition penalty and no-repeat 32-grams on the base (record row X1) | `x1_analysis.json` | not included | — |
 | Record row X2b | `x2b_analysis.json` | not included | — |
 | Section 9, public edits by other editors (record row XA) | `xa_analysis.json` | not included | — |
-| Section 6.6, capped runs without a detected loop after attention-head removal; record row R3-A | `r3a_ledger.json` | not included | — |
+| Sections 4.1, 6.6 and 7: the mean error of the finish-share term, and capped runs without a detected loop after attention-head removal and at 4B and 9B on OlympiadBench (record row R3-A) | `r3a_ledger.json` | not included | — |
 | Section 5.4, generation cost: the base with thinking off (record row XT) | `xt_analysis.json` | not included | — |
 | Section 9, three further runs of our editor (record row AG3, editor trials) | `ag3_analysis.json` | not included | — |
 | Section 6.5, restoration on truncated control heads at 2B (record row R5-A) | `r5a_analysis.json` | not included | — |
@@ -144,6 +144,7 @@
 | Record row R10 (restoration at BaseRule's heads at 4B and 9B; its restored runs are the divisor-4096 arms of R11) | `r10_analysis.json` | not included | — |
 | Section 6.5, horizon dose at a fixed output size at BaseRule's heads at 2B, 4B and 9B on OlympiadBench (record row R11) | `r11_analysis.json` | not included | — |
 | Section 6.5, the same on MATH-500 (record row R12) | `r12_analysis.json` | not included | — |
+| Record row R13: the readout of BaseRule's heads split into its constant offset and its varying content at a fixed output size (not printed in the paper) | `r13_analysis.json` | not included | — |
 | Sections 2.3, 4.1 and 5.4, tables computed on existing runs (record row R4-D) | `r4d_tables/` | not included | — |
 | Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes, and BaseRule's accuracies in those runs (`eLN`, `cb_LN`, `pLN`; record row cells-rule4) | `cells_rule4.json` | not included | — |
 | Section 5.1, the same accuracies for the edit of Hu et al. | result file not included | not included | — |
