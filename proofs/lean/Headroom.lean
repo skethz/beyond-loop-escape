@@ -1,7 +1,7 @@
 /-
 Headroom.lean: independent Lean 4 cross-check of ../rocq/Headroom.v.
 Lean 4 core only (toolchain leanprover/lean4:v4.33.1, no Mathlib). Values are rationals.
-Paired four-cell accounting: base state × edit state ∈ {N (terminates), L (loops / cap)}; p = cell shares (sum 1),
+Paired four-cell accounting: base state × edit state ∈ {N (terminates before the cap), L (hits the cap)}; p = cell shares (sum 1),
 b / e = base / edit accuracy within a cell.
   gain_identity   accE − accB = Σ p (e − b)
   loop_rate_law   only the state changes, rescued and broken samples have finished accuracy a:

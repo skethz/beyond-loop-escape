@@ -1,7 +1,7 @@
-(* Headroom.v: why a termination edit cannot help a model that does not loop (the project log, limits line, G1).
+(* Headroom.v: why a termination edit cannot help a model whose runs end (the project log, limits line, G1).
    Mechanism study, 2026-11-09.
 
-   Paired four-cell accounting. A sample (problem, seed) is in state N (terminates normally) or L (loops or hits the
+   Paired four-cell accounting. A sample (problem, seed) is in state N (terminates before the cap) or L (hits the
    cap) under the base (first letter) and under the edit (second letter). p_xy >= 0 are the cell shares, summing to 1.
    b_xy / e_xy in [0, 1] are the base / edit accuracies within the cell.
      accB = sum p_xy b_xy,  accE = sum p_xy e_xy,  DB = p_LN + p_LL,  DE = p_NL + p_LL.
@@ -11,9 +11,9 @@
                    finished accuracy a (e_LN = a, b_NL = a, b_LN = e_NL = 0), then accE - accB = - a (DE - DB).
                    T63's slope -0.94 is this law with a = acc|fin.
    headroom        if finished-in-both answers improve by at most epsN (no capability channel beyond epsN), samples
-                   the edit leaves looping score at most epsL, and rescued samples score at most aR, then
+                   that hit the cap under the edit score at most epsL, and rescued samples score at most aR, then
                      accE - accB <= epsN + epsL + DB * aR.
-                   A model that rarely loops (small DB) has a small ceiling whatever the edit, unless epsN is large.
+                   A model whose runs rarely hit the cap (small DB) has a small ceiling whatever the edit, unless epsN is large.
    Assumptions are hypotheses of the theorems; whether they hold is an empirical question (measured separately). *)
 
 From Stdlib Require Import Reals Lra Psatz.

@@ -56,8 +56,8 @@
 | Section 5.4, generation cost: the frozen-protocol token cuts at 4B and 9B (20%, 22%) | read from the token counts of the runs; result file not included | not included | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
 | Appendix B, the gain without the problems that supplied the loops (record row R4) | `r4_excl.json` | not included | — |
-| Record row S6 | `s6_analysis.json` | not included | — |
-| Record row E4a | `e4a_analysis.json` | not included | — |
+| Section 4.4, copy cost of every edit (record row S6) | `s6_analysis.json` | not included | — |
+| Section 4.4, copying and likelihood cost of BaseRule at 2B, 4B and 9B (record row E4a) | `e4a_analysis.json` | not included | — |
 | Section 5.1 and Appendix A.1, zero-input horizons (record row E8) | `e8_analysis.json` | not included | — |
 | Record row R2 | `r2_subthreshold.json` | not included | — |
 | Section 7, the problem OlympiadBench shares with MATH-train (record row R7) | `r7_overlap.json` | not included | — |
@@ -65,14 +65,14 @@
 | Section 4.5, forced answers at loop onset against natural escapes on the development set (record row T14) | `t14_post.json` | not included | — |
 | Section 6.6, output scaling against the horizon dose (record row S1o) | `s1o_analysis.json` | not included | — |
 | Record row S2w | `s2w_analysis.json` | not included | — |
-| Record row S4g | `s4g_analysis.json` | not included | — |
+| Section 5.4, BaseRule under forced termination on MATH-500 at 4B and 9B (record row S4g) | `s4g_analysis.json` | not included | — |
 | Section 5.3, the earlier integrity battery (record row S5c) | `s5c_analysis.json` | not included | — |
 | Section 4.4, the layer-15 write's input as a loop detector (record row S7) | `s7_analysis.json` | not included | — |
 | Section 7, runs continued to 65,536 tokens: 0.8B and 2B MATH-500, 4B and 9B OlympiadBench (record row CX) | `cx_analysis_stage1.json` | not included | — |
 | Section 4.7, writes to a 9B neuron (record row HJ stage 2) | `hj_analysis.json` | not included | — |
 | Section 4.7, four edits on bases with less headroom (record row HS) | `hs_analysis.json` | not included | — |
 | Section 4.7 (record row HX) | `hx_analysis.json` | not included | — |
-| Record row M5 | `m5_screen.json` | not included | — |
+| Sections 4.7 and 7, base screen of five more models on OlympiadBench (record row M5) | `m5_screen.json` | not included | — |
 | Record row M5-NP | `m5np_screen.json` | not included | — |
 | Section 4.7, a head rule on Olmo-Hybrid-Think-SFT-7B (record row OH-L) | `ohl_analysis.json` | not included | — |
 | Section 5.4, specificity of the head choice: batches at 2B (record row R3-B) | `r3b_2b_analysis.json` | not included | — |
@@ -100,7 +100,7 @@
 | Section 6.5, restoration on truncated control heads at 2B (record row R5-A) | `r5a_analysis.json` | not included | — |
 | Section 4.3, the same write through three other layer-19 neurons (record row R5-D) | `r5d_analysis.json` | not included | — |
 | Table 8 caption, tokens of loop-triggered forcing relative to the arm (record row R5-E) | `r5e_tokens.json` | not included | — |
-| Record row R5-F | `r5f_analysis.json` | not included | — |
+| Section 4.2, the gate and value inputs of neuron 11 under head ablation (record row R5-F) | `r5f_analysis.json` | not included | — |
 | Section 7, greedy runs on OlympiadBench at 4B and 9B (record row R5-G; the 2B greedy runs are in `r6_analysis.json`) | `r5g_analysis.json` | not included | — |
 | Section 7, greedy runs on OlympiadBench: controls and the heads selected on 9B, with their gain over the base (record rows R6-A, R6-B, R6-C) | `r6_analysis.json` | not included | — |
 | Section 7, 2B greedy on OlympiadBench at equal token cost (record row R7-A) | `r7round_A.json`, `r7a_caps.json` | not included | — |
@@ -137,13 +137,14 @@
 | Section 4.2, upstream heads of n11 (record rows T56, R5-F) | `t56_analysis.json` (single-head effects), `r5f_analysis.json` (pair removals and the gate-times-value reproduction) | not included | — |
 | Section 5.1, dose and single heads at 0.8B; Sections 5.1 and 6.6, removal of all four heads against truncation (record row T67) | `t67_analysis.json` | not included | — |
 | Sections 5.1 and 6.6, removal of L12H12 against truncating it at 0.8B (record row T67b) | `t67b_analysis.json` | not included | — |
-| Record row HJ stage 1 (copy calibration) | `copy_choice.json` | not included | — |
+| Section 4.7, writes to a 9B neuron: copy calibration (record row HJ stage 1) | `copy_choice.json` | not included | — |
 | Record row M2d (i) | `m2d_ratio.json` | not included | — |
-| Record row S36 (predictions) | `s36_pred.json` | not included | — |
-| Record row CX (second stage) | `cx_analysis_stage2.json` | not included | — |
+| Section 4.7, Qwen3.6-27B: registered predictions (record row S36) | `s36_pred.json` | not included | — |
+| Section 7, runs continued to 65,536 tokens: second stage (record row CX) | `cx_analysis_stage2.json` | not included | — |
 | Record row R10 (restoration at BaseRule's heads at 4B and 9B; its restored runs are the divisor-4096 arms of R11) | `r10_analysis.json` | not included | — |
-| Section 6.5, horizon dose at a fixed output size at BaseRule's heads at 2B, 4B and 9B (record row R11) | `r11_analysis.json` | not included | — |
-| Record row R4-D (tables) | `r4d_tables/` | not included | — |
+| Section 6.5, horizon dose at a fixed output size at BaseRule's heads at 2B, 4B and 9B on OlympiadBench (record row R11) | `r11_analysis.json` | not included | — |
+| Section 6.5, the same on MATH-500 (record row R12) | `r12_analysis.json` | not included | — |
+| Sections 2.3, 4.1 and 5.4, tables computed on existing runs (record row R4-D) | `r4d_tables/` | not included | — |
 | Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes, and BaseRule's accuracies in those runs (`eLN`, `cb_LN`, `pLN`; record row cells-rule4) | `cells_rule4.json` | not included | — |
 | Section 5.1, the same accuracies for the edit of Hu et al. | result file not included | not included | — |
 | Section 5.1, accuracies in runs that the base loops through and the edit finishes (the edit's: `eLN`; the forced base's: `eLN` minus `cb_LN` of `fs4c_cells.json` over `pLN`); record row FS3b | `fs1_cells.json` | not included | — |
@@ -152,8 +153,8 @@
 | Section 4.1, the finish-share term on OlympiadBench (record row FS3b) | `fs3b_analysis.json` | not included | — |
 | Section 5.1, the same share for Horizon (record row FS4c) | `fs4c_cells.json` | not included | — |
 | Section 4.4, exact copying of 20 edits (record row FS5) | `fs5_analysis.json` | not included | — |
-| Record row FS6 | `fs6_analysis.json` | not included | — |
-| Record row FS6b | `fs6b_analysis.json` | not included | — |
+| Section 5.1, the forced advantage in rescued runs on OlympiadBench (record row FS6) | `fs6_analysis.json` | not included | — |
+| Section 5.1, the same on Minerva (record row FS6b) | `fs6b_analysis.json` | not included | — |
 | Section 7, runs that both models end unaided at 4B and 9B (record row FS7) | `fs7_cells.json` | not included | — |
 | Record row FS8 (part A) | `fs8_A.json` | not included | — |
 | Record row FS8 (part B) | `fs8_B.json` | not included | — |
@@ -164,7 +165,7 @@
 | Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `g3_analysis.json` | not included | — |
 | Section 4.7, gains against headroom over 17 settings (record row HB) | `hb_analysis.json` | not included | — |
 | Record row HF | `hf_analysis.json` | not included | — |
-| Record row HJ stage 1 | `hj_select.json` | not included | — |
+| Section 4.7, the loop-selective 9B neuron (record row HJ stage 1) | `hj_select.json` | not included | — |
 | Record row M1 | `m1_analysis.json` | not included | — |
 | Record row M1 | `m1_calib.json` | not included | — |
 | Section 4.7, the capped share of Falcon-H1-Tiny-R-90M (record row M1b) | `m1b_analysis.json` | not included | — |
@@ -172,11 +173,11 @@
 | Record row M2b | `m2b_analysis.json` | not included | — |
 | Record row M2c (stage 1) | `m2c_stage1.json` | not included | — |
 | Record row M2d (ii) | `m2d_analysis.json` | not included | — |
-| Record row M5 | `m5_nemotron_close_posthoc.json` | not included | — |
+| Sections 4.7 and 7, the same screen: post hoc check of one model (record row M5) | `m5_nemotron_close_posthoc.json` | not included | — |
 | Record row NSb | `ns_fs6b.json` | not included | — |
 | Section 4.7, Olmo-Hybrid-Think-SFT-7B base runs (record row OH) | `oh0_descriptive.json` | not included | — |
 | Record row R3-B (0.8B); Section 5.4 | `r3b_08b_analysis.json` | not included | — |
-| Record row R6-C | `r6c_caps.json` | not included | — |
+| Section 7, matched token cost under greedy decoding on OlympiadBench (record row R6-C) | `r6c_caps.json` | not included | — |
 | Section 4.7, Qwen3.5-27B (record row S27) | `s27_analysis.json` | not included | — |
 | Section 4.7, Qwen3.8-27B base runs (record row S38) | `s38_desc.json` | not included | — |
 | Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t66_analysis.json` | not included | — |

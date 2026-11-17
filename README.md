@@ -196,7 +196,8 @@ restored to its mean base size, and with the full-memory output scaled by 1/8.
 Restoring the output size undoes the whole loop reduction (share undone 1.10 [1.05, 1.14] at 0.8B, 2.83 [2.47, 3.31] at
 2B); at BaseRule's heads at 4B and 9B (greedy OlympiadBench, record row R10) it undoes 0.29 [−0.53, 0.87] and
 0.36 [0.20, 0.51] of it, and with the output held at its mean base size the divisor 4096 still removes 7.4 [3.3, 11.7] and
-13.6 [9.2, 18.0] points more loops than the divisor 1 (2B: −2.8 [−5.8, 0.1]; record row R11). The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
+13.6 [9.2, 18.0] points more loops than the divisor 1 (2B: −2.8 [−5.8, 0.1]; record row R11); on MATH-500 under greedy
+decoding 14.2 [8.8, 19.6] and 18.2 [13.8, 22.6] (2B: −4.0 [−7.6, −0.2]; record row R12). The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
 execution token for token (checked at BaseRule's heads at 2B, 4B and 9B). The other arms ran with graph execution; the two execution modes were compared at BaseRule's heads on greedy OlympiadBench at 2B, 4B and 9B, not for the MATH-500 runs of the table above (record rows R11 and R10: the same checkpoint run eagerly differs from its compiled run by +0.7 [−2.7, 4.0], +3.9 [0.0, 8.0] and −1.5 [−4.9, 1.9] points of loop share).
 
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
@@ -242,13 +243,13 @@ statements.
 BaseRule over batches of loops at 2B, 4B and 9B, the integrity battery and milder doses, truncation against removal on
 OlympiadBench, the two audit checks on labelled, public and audit-tuned edits, the 27B models, runs continued to a
 limit of 65,536 tokens, the detector settings, the copy cost of random neuron-11 directions, head selection by output
-zeroing, the ledger of capped runs and decoy injection (record rows R4-D, R4-E(i), R4-E(ii), R3-A, R3-F); then the restoration control on matched heads, the escape measure of the other-neuron writes,
+zeroing, the ledger of capped runs and decoy injection (record rows R4-D, R4-E(i), R4-E(ii), R3-A, R3-F), the head rule on Olmo-Hybrid-Think-SFT-7B and the base screen of five more models with and without the presence penalty (record rows OH-L, M5, M5-NP); then the restoration control on matched heads, the escape measure of the other-neuron writes,
 the token cost of loop-triggered forcing, the gate and value inputs of neuron 11 under head ablation, and BaseRule on
 OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G); then, on held-out OlympiadBench, BaseRule
 under greedy decoding at 2B and with the heads selected on 9B, matched token cost, a limit of 65,536 tokens and the two
 intermediate decodings (R6-A to R7-C); the capped runs without a detected loop, escape writes at 4B and 9B, truncation
 against output scaling and the mild dose at 4B (R8-A to R8-D); the 0.8B editor-made edits, random same-layer head sets
-a second sampling seed and the stages of forced termination (R9-A to R9-D); the two audit checks taken apart (R10-H), the output-size restoration at 4B and 9B (R10) and the horizon dose at a fixed output size at 2B, 4B and 9B (R11). The scripts of
+a second sampling seed and the stages of forced termination (R9-A to R9-D); the two audit checks taken apart (R10-H), the output-size restoration at 4B and 9B (R10) and the horizon dose at a fixed output size at 2B, 4B and 9B on OlympiadBench and on MATH-500 (R11, R12). The scripts of
 these later tests are not in `experiments/`. [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
 [`record/experiments_record.md`](record/experiments_record.md).
 

@@ -401,7 +401,7 @@ def title(px, py, a, b):
 # escape
 px = 0
 title(px, PY, "Escape: ", "a repetition detector neuron")
-text(px + 5.5, PY + 13.5, "its activation at each repeat of a passage", TINY)
+text(px + 5.5, PY + 13.5, "its activation at each occurrence of a passage", TINY)
 ea = inset(px + 20, PY + 17, 97, 20)
 act = [0.07, -0.74, -1.72, -2.04, -2.18]
 ea.axhline(0, color=GRAY, lw=0.5, zorder=1)

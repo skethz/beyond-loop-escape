@@ -44,8 +44,8 @@ def share_of(part, whole, n_boot=2000, seed=0, alpha=0.05):
 def headroom_bound(loop_share, rescued_accuracy, eps_normal=0.0, eps_loop=0.0):
     """Upper bound on the gain of an edit that acts only on loops (Headroom theorem of the paper).
 
-    loop_share is D_B of the theorem: the share of samples that loop or reach the token limit, not the detected
-    loop share alone."""
+    loop_share is D_B of the theorem: the share of samples that reach the token limit, with or without a
+    detected loop, not the detected loop share alone."""
     return eps_normal + eps_loop + loop_share * rescued_accuracy
 
 
