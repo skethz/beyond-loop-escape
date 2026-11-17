@@ -295,7 +295,7 @@ are not evidence about the models' behaviour.
 | `data/` | the ids of the 512 development-set problems, in run order |
 | `experiments/` | the scripts that produced part of `results/`, as run (see `docs/reproduction.md`) |
 | `results/` | analysis outputs behind the paper's tables and figures |
-| `record/` | every test with the predictions that held and the predictions that failed |
+| `record/` | the tests behind the paper's statements, and further tests, with the predictions that held and the predictions that failed |
 | `proofs/` | Lean 4 and Rocq files |
 | `figures/` | rendered figures |
 | `tests/` | CPU tests of the detector, the edit algebra, the statistics and the forcing rules |

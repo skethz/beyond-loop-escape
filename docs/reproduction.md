@@ -204,7 +204,7 @@ chosen from MATH-500 loops; `g075` … `g0` output scaling by 0.75 … 0.
 Rows that start with "Record row" name the test in `record/experiments_record.md` whose analysis wrote the file; that row
 states the question, the samples and the outcome. Paths inside the result files are relative to the run directory.
 
-`record/experiments_record.md` lists every test with the predictions that held and the predictions that failed.
+`record/experiments_record.md` lists the tests behind the paper's statements, and further tests that the paper does not print, with the predictions that held and the predictions that failed; its header states the scope.
 
 ## 3. What was checked for this repository
 
@@ -243,5 +243,6 @@ states the question, the samples and the outcome. Paths inside the result files 
 - Inputs that included scripts read and that no included script writes, other than weights, data and raw generations:
   the attention sums `attn.npz` read by `fp8_analyze.py` (written by `fp8_attn.py`), the list of the copy heads in
   `runs/fp7/rule/run.json` and the build of the checkpoints without those heads (`fp7_analyze.py`, `fp8_analyze.py`),
-  and the arm list `jobs/e3_arms.json` read by `e3_arm.py`; and the forcing scripts `cb2.py` and `cbg.py` that
-  docstrings name (`cb3.py`, which is included, extends `cb2.py`; `cbg.py` is the variant for greedy runs).
+  and the arm list `jobs/e3_arms.json` read by `e3_arm.py`; and the forcing scripts `cb.py`, `cb2.py` and `cbg.py`
+  that docstrings name (`cb3.py`, which is included, keeps the stages, texts and limits of `cb.py` and extends `cb2.py`;
+  `cbg.py` is the variant for greedy runs).
