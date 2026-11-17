@@ -96,7 +96,7 @@ python tools/select_heads.py --model /path/Qwen3.5-2B --generations runs/base_2b
 
 The rule truncates one head at a time and scores it by the change in the log-probability of the actual next token in
 the first 64 tokens after loop onset, minus the change in a control window before the loop, on the first 16 base
-generations that loop with onset between 2,048 and 8,192 tokens. The four most negative heads are selected. It uses no
+generations that loop with onset between 2,048 and 8,192 tokens (in the paper, the 4B and 9B selections read the bases' greedy runs, and the 27B selections use the window from 1,024 to 16,384 tokens). The four most negative heads are selected. It uses no
 edit, no editor output and no correctness label.
 
 <p align="center">
@@ -243,7 +243,7 @@ statements.
 BaseRule over batches of loops at 2B, 4B and 9B, the integrity battery and milder doses, truncation against removal on
 OlympiadBench, the two audit checks on labelled, public and audit-tuned edits, the 27B models, runs continued to a
 limit of 65,536 tokens, the detector settings, the copy cost of random neuron-11 directions, head selection by output
-zeroing, the ledger of capped runs and decoy injection (record rows R4-D, R4-E(i), R4-E(ii), R3-A, R3-F), the head rule on Olmo-Hybrid-Think-SFT-7B and the base screen of five more models with and without the presence penalty (record rows OH-L, M5, M5-NP); then the restoration control on matched heads, the escape measure of the other-neuron writes,
+zeroing, the ledger of capped runs and decoy injection (record rows R4-D, R4-E(i), R4-E(ii), R3-A, R3-F), the head rule on Olmo-Hybrid-Think-SFT-7B and the base screen of five more models with and without the presence penalty (record rows OH-L, M5, M5-NP); then the restoration control on matched heads, the intervals of the 9B greedy writes, the finish-share term under attention-head removal, the escape measure of the other-neuron writes,
 the token cost of loop-triggered forcing, the gate and value inputs of neuron 11 under head ablation, and BaseRule on
 OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G); then, on held-out OlympiadBench, BaseRule
 under greedy decoding at 2B and with the heads selected on 9B, matched token cost, a limit of 65,536 tokens and the two
