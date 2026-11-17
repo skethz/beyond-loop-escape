@@ -167,7 +167,7 @@
 | Record row HJ stage 1 | `hj_select.json` | not included | — |
 | Record row M1 | `m1_analysis.json` | not included | — |
 | Record row M1 | `m1_calib.json` | not included | — |
-| Section 4.7, models that end their runs (record row M1b) | `m1b_analysis.json` | not included | — |
+| Section 4.7, the capped share of Falcon-H1-Tiny-R-90M (record row M1b) | `m1b_analysis.json` | not included | — |
 | Section 4.7, Falcon-H1-Tiny-R-90M (record row M2) | `m2_analysis.json` | not included | — |
 | Record row M2b | `m2b_analysis.json` | not included | — |
 | Record row M2c (stage 1) | `m2c_stage1.json` | not included | — |

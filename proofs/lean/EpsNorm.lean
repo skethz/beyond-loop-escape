@@ -9,7 +9,8 @@ sqrt and division. Each statement is the cross-multiplied form of the one on the
   phi_lower    r * s <= r * (r + q)                   phi(r) >= r / (r + sqrt eps)
   phi_mono     0 <= r1 <= r2 -> r1 * s2 <= r2 * s1    phi is monotone: a smaller core output is passed on smaller
   phi_scale    0 <= c <= 1 -> c r * sc <= c r * s     phi(c r) >= c phi(r): shrinking o by c shrinks the output by
-                                                     at most c (with phi(c r) <= phi(r) from phi_mono)
+                                                     at most c (with phi(c r) <= phi(r) from phi_mono); c is the
+                                                     scale lambda of Theorem 8(iv), not the horizon divisor
 So when r is of the order of sqrt eps, a head whose state shrinks (e.g. a shorter memory) passes on a smaller output;
 when r >> sqrt eps the norm is scale-free.
 -/

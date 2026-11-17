@@ -7,6 +7,7 @@
      phi_lower    0 <= r -> r / (r + sqrt e) <= phi r
      phi_mono     0 <= r1 <= r2 -> phi r1 <= phi r2              (a smaller core output is passed on smaller)
      phi_scale    0 <= c <= 1 -> 0 <= r -> c * phi r <= phi (c * r) <= phi r
+                  (c is the scale lambda of Theorem 8(iv), not the horizon divisor)
    So when r is of the order of sqrt e, a head whose state shrinks passes on a smaller output; when r >> sqrt e the
    norm is scale-free. *)
 From Stdlib Require Import Reals Lra.

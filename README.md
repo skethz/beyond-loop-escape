@@ -197,7 +197,7 @@ Restoring the output size undoes the whole loop reduction (share undone 1.10 [1.
 2B); at BaseRule's heads at 4B and 9B (greedy OlympiadBench, record row R10) it undoes 0.29 [−0.53, 0.87] and
 0.36 [0.20, 0.51] of it, and with the output held at its mean base size the divisor 4096 still removes 7.4 [3.3, 11.7] and
 13.6 [9.2, 18.0] points more loops than the divisor 1 (2B: −2.8 [−5.8, 0.1]; record row R11). The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
-execution token for token. The other arms ran with graph execution, and the two execution modes were compared only at 4B and 9B (record row R10: the same checkpoint run eagerly differs from its compiled run by +3.9 [0.0, 8.0] and −1.5 [−4.9, 1.9] points of loop share).
+execution token for token. The other arms ran with graph execution, and the two execution modes were compared at 2B, 4B and 9B (record rows R11 and R10: the same checkpoint run eagerly differs from its compiled run by +0.7 [−2.7, 4.0], +3.9 [0.0, 8.0] and −1.5 [−4.9, 1.9] points of loop share).
 
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
 
@@ -247,7 +247,7 @@ OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G); the
 under greedy decoding at 2B and with the heads selected on 9B, matched token cost, a limit of 65,536 tokens and the two
 intermediate decodings (R6-A to R7-C); the capped runs without a detected loop, escape writes at 4B and 9B, truncation
 against output scaling and the mild dose at 4B (R8-A to R8-D); the 0.8B editor-made edits, random same-layer head sets
-a second sampling seed and the stages of forced termination (R9-A to R9-D); the two audit checks taken apart (R10-H), and the output-size restoration at 4B and 9B (R10). The scripts of
+a second sampling seed and the stages of forced termination (R9-A to R9-D); the two audit checks taken apart (R10-H), the output-size restoration at 4B and 9B (R10) and the horizon dose at a fixed output size at 2B, 4B and 9B (R11). The scripts of
 these later tests are not in `experiments/`. [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
 [`record/experiments_record.md`](record/experiments_record.md).
 

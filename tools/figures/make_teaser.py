@@ -386,7 +386,7 @@ ax.add_patch(Polygon([[xb - 1.7, ys[2] - 4.9], [xb + 1.7, ys[2] - 4.9], [xb, ys[
 
 # 5 Results ------------------------------------------------------------------------------------------------------------
 y = 187
-head(y, 5, "Results: ", "two mechanisms; one carries across sizes")
+head(y, 5, "Results: ", "two mechanisms; one carries from 0.8B to 9B")
 PW, P1, P2, PY = 124.0, 46.0, 59.0, y + 7
 QY = PY + P1 + 3
 for px, py, ph, bar in ((0, PY, P1, INK), (PW + 4, PY, P1, ORANGE), (0, QY, P2, ORANGE), (PW + 4, QY, P2, ORANGE)):
