@@ -23,4 +23,4 @@ record, not a library: use `loopedits/` and `tools/` for new runs.
 | `loopdetect.py` | loop detector |
 | `*_analyze.py`, `h1x_crosstab.py`, `r1_period.py`, `fp2_cont.py`, `fp3_cont.py` | analyses and local probes |
 | `e3_arm.py` | builds one head-set checkpoint and runs generation on it |
-| `t40_sampler_law.py` | model loading and the sampling law used by the probes |
+| `t40_sampler_law.py` | model loader imported by `f3_rule.py`; its sampling law (with the presence penalty of 1.5) belongs to an earlier teacher-forced test, and the local probes `fp2_cont.py` and `fp3_cont.py` sample without the penalty |
