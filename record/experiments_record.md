@@ -32,8 +32,8 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | S2, S3 | 2B homolog and transfer | all | — | §4.4, §4.7, §5.2, App. B |
 | S3c | 2B homolog dose series | P1; reading S3c-L "no escape" (no forecast) | — | §4.7 |
 | T83 | 2B homolog, MATH-500 (new runs) | P2, P3 | P1 | §4.7, App. B |
-| T88 | relative loop-excess write | P1, P3 | P2 | §4.7 |
-| T92, T92-S | R3 on MATH-500 (new runs) | all | — | §4.7 |
+| T88 | 0.8B and 2B: relative loop-excess write | P1, P3 | P2 | §4.7 |
+| T92, T92-S | 2B: R3 on MATH-500 (new runs) | all | — | §4.7 |
 | T98 | more selective 2B neuron | P1 | P2–P4 | §4.7 |
 | S4b | 4B functional homologs | P1–P4 | — | §4.7, §5.4, App. B |
 | G1 | Gemma headroom (exploratory) | P1–P5 | — | §4.7 |
@@ -56,9 +56,9 @@ their paths were made relative, analyst labels and device identifiers were neutr
 |---|---|---|---|---|
 | T67 | 0.8B dose and single heads | P67a | P67d (readings without a forecast: P67b "mixed", P67c "ablation stronger") | §5.1, §6.6 |
 | T67b | 0.8B memory vs output | P67f | P67e | §5.1, §6.6 |
-| B1 | neuron 11 and the timescales set in pre-training | P1–P3 | — | §4.2, §5.2 |
+| B1 | 0.8B and 2B: neuron 11 and the timescales set in pre-training | P1–P3 | — | §4.2, §5.2 |
 | S3b | sp4 on 2B MATH-500 | P1–P3 | — | §5.2 |
-| S4a | parameter lineages | P1, P2 | — | §5.2, §5.4 |
+| S4a | 0.8B to 9B: parameter lineages | P1, P2 | — | §5.2, §5.4 |
 | F1 | dose and lengthening | P2 | P1, P3, P4 | §5.3 |
 | F2 | long-range loss cost | — | P1–P4 | §5.3 |
 | F3 | base-only rule recovers sp heads | — | P1–P3 ("partial") | §5.4 |
@@ -71,7 +71,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | FP6 | baseline repetitiveness | — | P1–P4 | — |
 | FP7 | attention copy heads | P3, P4 | P1, P2 | §6.4, App. B |
 | FP8 | copy-head attention under sp4 | P2, P3 | P1 | §6.4, §6.5 |
-| H1 | held-out OlympiadBench | P2–P4 | P1 (its accuracy part held; its loop part failed) | §7, App. B |
+| H1 | 2B, 4B and 9B: held-out OlympiadBench | P2–P4 | P1 (its accuracy part held; its loop part failed) | §7, App. B |
 | HCB | held-out arms vs forced termination; registered question without a forecast: sp4 and rule4 read 'beyond forcing' at 2B, rule4 'within forcing' at 4B and 9B (controls 'within'), and rule4 against its control at 4B and 9B 'not specific under forcing'; results/hcb_analysis.json | P1–P3 | first analyst (expectation, not a test): 2B sp4 within forcing (read "beyond forcing") | §4.7, §5.2, §7, App. B |
 | E3 | rule vs 19 random same-layer head sets; registered question without a forecast: truncating the four longest-horizon heads (long4) on MATH-500 reads 'harmful' at 2B (−10.7 pp) and 'beneficial' at 4B and 9B (+8.2, +9.4; greedy); results/e3_analysis.json | P1, P2 | — | §5.4, App. B |
 | E2b | 2B BaseRule and Horizon-2B under forced termination on MATH-500 (forced arm - forced base: BaseRule +1.4 [0.0, 2.7], Horizon-2B +1.4 [-0.15, 2.9], control -1.3 [-2.6, 0.2]; all three read "within forcing"; e3_analysis.json) | first analyst (expectation, not a test): BaseRule "within forcing" | — | §5.2, §5.4, App. B |
@@ -80,17 +80,17 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | R2 | R3 removes repeats, not only loops | P1, P2 | — | — |
 | R7 | OlympiadBench overlap with development data | P1 | — | §7 |
 | R4 | 2B rule without the problems it saw | P1 | — | App. B |
-| R6 | gains under strict grading | P1 | — | §3 |
-| R3 | detector sensitivity (six settings) | P1 | P2 | — |
-| R8 | CB application rates (descriptive) | — | — | §3 |
+| R6 | 0.8B to 9B: gains under strict grading | P1 | — | §3 |
+| R3 | 0.8B to 9B: detector sensitivity (six settings) | P1 | P2 | — |
+| R8 | 0.8B to 9B: CB application rates (descriptive) | — | — | §3 |
 | E4c | rule cost at 4B, 9B (frozen protocol) | P1 | — | §5.4 |
 | E6 | 2B held-out control arms | P1–P3 | — | §7, App. B |
 | E7 | rule in the original 0.8B | P1, P2 | — | §5.4, App. B |
-| E8 | horizons on real text | P2, P3 | P1 | §5.1, App. A |
+| E8 | 0.8B to 9B: horizons on real text | P2, P3 | P1 | §5.1, App. A |
 | E9 | which of BaseRule's heads carry its effect at 4B (single heads and pairs; the four single-head shares sum to 0.25 [-0.52, 0.84]; L2H23 alone -0.71 [-1.10, -0.44]; the late pair 0.78 [0.61, 0.97]; e91011_analysis.json) | — (labels: L17H6, L21H7, L4H9 "part"; L2H23 and the early pair "reverse"; the late pair "part") | — | §5.4 |
 | E10 | the two longest-horizon heads of BaseRule at 0.8B and 2B (shares of the loop reduction 1.04 [0.95, 1.12] and 1.00 [0.88, 1.15]; the two short-horizon heads 0.22 [0.15, 0.28] and 0.00 [−0.15, 0.14]; the pair shares sum to 1.25 [1.14, 1.37] at 0.8B) | long pair "full" at both sizes | composite reading | §5.4 |
 | E11 | BaseRule on held-out OlympiadBench at 0.8B with its control, plain and forced (+11.8 [9.9, 13.6], control nothing; forced +5.0 [3.6, 6.6]); descriptive: Horizon (sp_p50) plain +20.0, forced +8.2 [6.5, 9.9] 'beyond forcing'; control forced −4.5 [−5.8, −3.2] 'below forcing' | E11-P1, P2, P3 | — | §4.5, §7, App. B |
-| HY | recurrence controls (A2 two-sided: removal suffices) | A1 | B1, C1 untestable (label "no headroom": the base loop share is below the registered gate of 0.10) | §6.6 |
+| HY | 2B, Qwen3-4B and Nemotron-3-Nano-4B: recurrence controls (A2 two-sided: removal suffices) | A1 | B1, C1 untestable (label "no headroom": the base loop share is below the registered gate of 0.10) | §6.6 |
 | S4g | 4B, 9B MATH-500 under forcing ("below", "within"; not specific) | — (no forecast was registered; readings as in the question) | — | §5.4, App. B |
 | S2w | memory size vs content ("size"; half a period suffices) | readings only (no prediction): R_mc "size", R_span "0.5 period", V "differs" | — | — |
 | S1o | output scaling vs horizon dose ("graded", "differs") | — (no forecast was registered; readings as in the question) | — | §6.6 |

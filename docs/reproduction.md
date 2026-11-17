@@ -230,3 +230,4 @@ states the question, the samples and the outcome. Paths inside the result files 
 - The synthetic copying items, the long-context tests and the scripts of the probes on Gemma.
 - Hub revisions and file hashes of the checkpoints, and pinned package versions.
 - The cluster's GPU launcher that several scripts in `experiments/` require at start.
+- The registrations and run logs of the tests, from which the record takes the set-up counts and settings it quotes.
