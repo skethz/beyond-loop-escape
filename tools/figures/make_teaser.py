@@ -20,7 +20,7 @@ Every number is printed in the paper (2026-11-11 13:59 UTC build):
      -2.18; exact copying 95.1% -> 50.7% (Sec. 4.4). Loop share against the horizon dose (Sec. 5.1): 90.6% minus
      5.5, 16.6, 35.2, 52.5 points; rule on MATH-500 +14.4, +13.8, +14.2 points at 2B, 4B, 9B (4B, 9B greedy; Sec. 5.4).
      Loops per 2,000 2B MATH-500 runs, base against sp4 (Sec. 6.1): period < 256: 338 -> 38; >= 1,024: 141 -> 164.
-     Rule on held-out OlympiadBench, plain / both forced (Table 4): 2B +14.5 [12.5, 16.6] / +4.3 [2.8, 5.7];
+     Rule on held-out OlympiadBench, plain / both forced (Table 6): 2B +14.5 [12.5, 16.6] / +4.3 [2.8, 5.7];
      4B +5.2 [3.6, 6.7] / -0.3 [-1.4, 0.9]; 9B (4B indices) +4.6 [3.4, 6.0] / +0.5 [-0.7, 1.6].
 Token strips and pictograms are schematic.
 Fonts: Times New Roman and STIX embedded as TrueType (Type 42).

@@ -194,7 +194,8 @@ restored to its mean base size, and with the full-memory output scaled by 1/8.
 | 2B | 0.302 / 67.3% | 0.143 / 83.5% | 0.595 / 41.1% | 0.147 / 82.5% |
 
 Restoring the output size undoes the whole loop reduction (share undone 1.10 [1.05, 1.14] at 0.8B, 2.83 [2.47, 3.31] at
-2B). The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
+2B); at BaseRule's heads at 4B and 9B (greedy OlympiadBench, record row R10) it undoes 0.29 [−0.53, 0.87] and
+0.36 [0.20, 0.51] of it. The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
 execution token for token. The other arms ran with graph execution, and the two execution modes were compared only at 4B and 9B (record row R10: the same checkpoint run eagerly differs from its compiled run by +3.9 [0.0, 8.0] and −1.5 [−4.9, 1.9] points of loop share).
 
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)

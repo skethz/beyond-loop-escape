@@ -24,7 +24,7 @@
 | Fig. 3 (copy tax) | values entered in the script, from `t66_analysis.json`, `s6_analysis.json`, `g3_analysis.json`, `e4a_analysis.json` and `s_analysis.json` | not included | `paper_figs2.py` (`fig_tax`) |
 | Fig. 4 (parts of Pub-50) | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
 | Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `hb_analysis.json`, `h1_analysis.json`, `r3a_ledger.json`, `fs_analysis.json`, `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | not included | `paper_figs2.py` (`fig_transfer`) |
-| Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods); the accuracy differences come from a result file that is not included | `fp_analyze.py` | — |
+| Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences) | `fp_analyze.py` (first file) | — |
 | Fig. 6 (BaseRule) | schematic | `f3_rule.py` | `paper_figs.py` (`fig_method_rule_col`) |
 | Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json` | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` | `paper_figs.py` (`fig_rule_null`) |
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
@@ -32,7 +32,8 @@
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
 | Fig. 11, Table 6 (held-out OlympiadBench) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `t98_analyze.py` | `paper_figs.py` (`fig_heldout`) |
 | Fig. 12 (directions written into n11) | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
-| Section 4.2 and Fig. 1 panel 5 (activation by repeat) | `t57_analysis.json` | not included | `paper_figs2.py` (`fig_detector`) |
+| Section 4.2, match length against layout (record row T57) | `t57_analysis.json` | not included | — |
+| Section 4.2 and Fig. 1 panel 5, activation by repeat | values typed into the script; their result file is not included | not included | `make_teaser.py` |
 | Table 5, row for the rule selected on 9B; comparison with the longest-horizon heads | `n9_analysis.json` | not included | — |
 | Table 7 (decoding and selection data) | `np_analysis.json`, `ds_analysis.json` | not included | — |
 | Section 6.6, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
@@ -41,7 +42,7 @@
 | Section 4.4 and 5.1, copying at 0.8B and the forced result of n998-rewrite | `p1b_analysis.json` | not included | — |
 | Section 4.7, search for an escape site at 2B | `es_analysis.json` | not included | — |
 | Section 6.5, truncation with the output size restored | `p2b_analysis.json` | not included | — |
-| Section 6.5, the same hook on the base model (constant output size) | `p2bf_analysis.json` | not included | — |
+| Record row P2b-f (the same hook on the base model) | `p2bf_analysis.json` | not included | — |
 | Section 5.4, the earlier batch selections; Appendix B, Minerva | `p2a_analysis.json` | not included | — |
 | Section 6.6, loop shares of Nemotron-3-Nano-4B and Qwen3-4B | `hy_analysis.json` | `hy_analyze.py` | — |
 | Record row P2c | `p2c_analysis.json` | not included | — |
@@ -89,7 +90,7 @@
 | Record row XA | `xa_analysis.json` | not included | — |
 | Record row R3-A | `r3a_ledger.json` | not included | — |
 | Record row XT | `xt_analysis.json` | not included | — |
-| Record row G3 (editor trials) | `ag3_analysis.json` | not included | — |
+| Record row AG3 (editor trials) | `ag3_analysis.json` | not included | — |
 | Record row R5-A | `r5a_analysis.json` | not included | — |
 | Record row R5-D | `r5d_analysis.json` | not included | — |
 | Record row R5-E | `r5e_tokens.json` | not included | — |
@@ -111,17 +112,17 @@
 | Record row R10-H | `r3e_edits.csv` (the per-edit table of record row R3-E) | not included | — |
 | Section 5.4, BaseRule against its matched control (paired intervals) | `audit_abstract_ci.json` | not included | — |
 | Section 6.5, the mild dose without the presence penalty (record row FP5) | `fp5_analysis.json` | not included | — |
-| Section 6.4, Copy-head attention under truncation (record row FP8) | `fp8_analysis.json` | not included | — |
+| Section 6.4, Copy-head attention under truncation (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |
 | Section 4.2, rank of n11 among MLP neurons (record row G2) | `g2_analysis.json` | not included | — |
 | Section 4.7, headroom by model size (record row S1, S1x) | `s1x_analysis.json` | not included | — |
 | Section 4.7, the 2B homolog dose series (record row S3c) | `s3bc_analysis.json` | not included | — |
-| Table 8, matched limits (record row S3f) | `s3f_caps.json` | not included | — |
+| Table 8, matched limits (record row S3f) | `s3f_caps.json` | `s3f_caps.py` | — |
 | Section 5.4, head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
 | Sections 4.4 and 4.7 and Fig. 3, the 2B homolog write (record rows S2, S3) | `s_analysis.json` | not included | — |
 | Section 4.4, detector AUCs | `t66_posthoc_roc.json` | not included | — |
 | Section 4.7, n867-random by base loop state (record row T92, T92-S) | `t92s_analysis.json` | not included | — |
 | Section 7, n867-random on OlympiadBench (record row T97) | `t97_analysis.json` | not included | — |
-| Section 4.7, a more loop-selective 2B neuron (record row T98) | `t98_analysis.json` | not included | — |
+| Section 4.7, a more loop-selective 2B neuron (record row T98) | `t98_analysis.json` | `t98_analyze.py` | — |
 | Section 6.5, normalised output size of the heads | `diag_s2w_eps.json` | not included | — |
 | Section 2.3, detector settings (record row R3) | `r3_detector.json` | not included | — |
 | Section 3, the grader fallback (record row R6) | `r6_grader.json` | not included | — |
@@ -198,8 +199,8 @@ states the question, the samples and the outcome. Paths inside the result files 
 - `tools/figures/`: three scripts that redraw every figure (Fig. 1, 2, 3 and 5 from values typed into the scripts, Fig. 6 and 9 are schematics, the others from `results/`).
 - `proofs/`: all 11 Lean files check with the toolchain in `lean-toolchain`; all 11 Rocq files compile with Rocq 9.3.0.
 - `tools/generate.py`, `tools/force.py`, `tools/select_heads.py` and `loopedits/rule.py` are rewrites of the scripts in
-  `experiments/` with explicit paths. They were not run on a GPU in this form. The numbers of the paper come from the
-  scripts in `experiments/`.
+  `experiments/` with explicit paths. They were not run on a GPU in this form. The numbers of the paper that have a script
+  (see the table above) come from the scripts in `experiments/`.
 - `loopedits/stats.py` draws its bootstrap resamples in one array; the scripts in `experiments/` draw them in a loop
   with their own seeds, so intervals agree in distribution, not digit for digit.
 

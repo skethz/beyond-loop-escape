@@ -6,7 +6,7 @@ than Fig. 1) and are cropped tight.
   fig_writes    Sec. 4    schematic
   fig_detector  Sec. 4.2  paper text (a); t57_analysis.json (b)
   fig_generic   Sec. 4.3  t52_analysis.json
-  fig_tax       Sec. 4.4  t68_analysis.json (a); paper text (b)
+  fig_tax       Sec. 4.4  values typed into the script (Fig. 3)
   fig_transfer  Sec. 4.7  paper text
   fig_dose08    Sec. 5.1  paper text
   fig_heads     Sec. 5.4  e91011_analysis.json
