@@ -64,7 +64,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | F1 | dose and lengthening | P2 | P1, P3, P4 | §5.3 |
 | F2 | 0.8B and 2B: long-range loss cost | — | P1–P4 ("no tax") | §5.3 |
 | F3 | 0.8B and 2B: base-only rule recovers sp heads | — | P1–P3 ("partial") | §5.4 |
-| X | rule across 2B, 4B, 9B on MATH-500 (2B frozen protocol and greedy; 4B and 9B greedy), and the 4B homolog write (L30 n47 × −12; X-P4); results/x_analysis.json c9901831 | P0–P4, P2b | — | §4.7, §5.4, App. B |
+| X | rule across 2B, 4B, 9B on MATH-500 (2B frozen protocol; 4B and 9B greedy; X-P0 is the greedy 2B anchor, Horizon-2B against its control), and the 4B homolog write (L30 n47 × −12; X-P4); results/x_analysis.json c9901831 | P0–P4, P2b | — | §4.7, §5.4, App. B |
 | FP | loop period vs dose | P2, P4 | P1 (reversed), P3 | §6.1 |
 | FP2 | entry and maintenance | P1–P3; first analyst (expectation, not a test): P1 holds | — | §6.2, App. B |
 | FP3 | self-reinforcement | P1, P3, P4 | P2 | §6.3, §6.5, App. A, App. B |

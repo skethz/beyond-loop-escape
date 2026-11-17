@@ -215,10 +215,9 @@ states the question and the outcome and, in most rows, the samples. Paths inside
 - `tools/generate.py`, `tools/force.py`, `tools/select_heads.py` and `loopedits/rule.py` are rewrites of the scripts in
   `experiments/` with explicit paths. They were not run on a GPU in this form. The numbers of the paper that have a script
   (see the table above) come from the scripts in `experiments/`.
-- `loopedits/stats.py` draws its bootstrap resamples in one array, as `e3_analyze.py`, `e467_analyze.py`,
-  `e91011_analyze.py`, `hcb_analyze.py`, `r1_period.py` and `s3f_analyze.py` do; the other scripts in `experiments/` draw
-  them in a loop. Each analysis has its own seed and order of problems, so an interval recomputed with
-  `loopedits/stats.py` agrees in distribution, not necessarily digit for digit.
+- `loopedits/stats.py` draws its bootstrap resamples in one array. The scripts in `experiments/` draw theirs in one
+  array or in a loop (`e3_analyze.py` does both, for different comparisons), each with its own seed, so an interval
+  recomputed with `loopedits/stats.py` agrees in distribution, not necessarily digit for digit.
 
 ## 4. Not included
 
