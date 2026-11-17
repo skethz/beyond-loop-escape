@@ -31,11 +31,11 @@
 | Fig. 9 (probe design) | schematic | — | `paper_figs2.py` (`fig_probes`) |
 | Fig. 13 (local probes); Sections 6.2 to 6.5 | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_local`) |
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
-| Fig. 11, Table 6 (held-out OlympiadBench); Section 4.5, Horizon under forced termination on OlympiadBench (`e91011_analysis.json`; record row E11); Section 5.2, Horizon-2B under forced termination on OlympiadBench (`hcb_analysis.json`; record row HCB); Section 7, capped runs without a detected loop (`h1x_crosstab.json`) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (all but `hcb_analyze.py` import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
+| Fig. 11, Table 6 (held-out OlympiadBench); Section 4.5, Horizon under forced termination on OlympiadBench (`e91011_analysis.json`; record row E11); Sections 4.7 and 5.2, n867-random and Horizon-2B under forced termination on OlympiadBench (`hcb_analysis.json`; record row HCB); Section 7, capped runs without a detected loop (`h1x_crosstab.json`) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (all but `hcb_analyze.py` import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
 | Fig. 12 (directions written into n11); Section 4.3 | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
 | Section 4.2, match length against layout (record row T57) | `t57_analysis.json` | not included | — |
 | Section 4.2 and Fig. 1 panel 5, activation by repeat | values typed into the script; their result file is not included | not included | `make_teaser.py` |
-| Sections 4.2 and 4.3: AUC of earlier occurrences, the rank and cosine in the pre-trained checkpoint, loop selectivities of layer-19 neurons, and the dead zone of the column scale (record row T5; `t68_analysis.json` repeats its values 0.012 and 0.657 as `escape_T5`) | result files not included | not included | — |
+| Sections 4.2 and 4.3: AUC of earlier occurrences, the rank and cosine in the pre-trained checkpoint (record row B1), loop selectivities of layer-19 neurons, and the dead zone of the column scale (record row T5; `t68_analysis.json` repeats its values 0.012 and 0.657 as `escape_T5`) | result files not included | not included | — |
 | Section 5.4, Result and Specificity (the rule selected on 9B against its matched control; comparison with the longest-horizon heads); Table 5, row for the rule selected on 9B; Section 7, the heads selected on 9B itself on OlympiadBench | `n9_analysis.json` | not included | — |
 | Table 7 (decoding and selection data); Section 5.4 | `np_analysis.json`, `ds_analysis.json` | not included | — |
 | Section 6.6, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
@@ -119,7 +119,7 @@
 | Section 9, per-edit table of the 15 labelled edits (the rows with source "registered"; the sixteenth row, "R3-D removal" with source "addendum", is not among them; record rows R3-E, R10-H) | `r3e_edits.csv` | not included | — |
 | Section 5.4, BaseRule against its matched control (paired intervals) | `audit_abstract_ci.json` | not included | — |
 | Section 6.5, short-loop onset under the divisor 32 with and without the presence penalty (record row FP5) | `fp5_analysis.json` | not included | — |
-| Section 6.4, Copy-head attention under truncation (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |
+| Sections 6.4 and 6.5, Copy-head attention under truncation and under the mild dose (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |
 | Section 4.2, rank of n11 among MLP neurons (record row G2) | `g2_analysis.json` | not included | — |
 | Section 4.7, headroom by model size (record row S1, S1x) | `s1x_analysis.json` | not included | — |
 | Section 4.7, the 2B homolog column-scale series (record row S3c); Section 5.2, Horizon-2B against its matched control (record row S3b) | `s3bc_analysis.json` | not included | — |
