@@ -5,7 +5,7 @@
     "2B": "Qwen3.5-2B",
     "4B": "Qwen3.5-4B",
     "9B": "Qwen3.5-9B",
-    "gemma": "Gemma 3 270M (escape analysis only; run under the Gemma protocol of the released evaluator: temperature 1.0, top-k 64, top-p 0.95, a limit of 8,192 tokens, and lenient grading, which without a boxed answer accepts a stated final answer or the last number)"
+    "gemma": "Gemma 3 270M (escape analysis only; run under the Gemma protocol of the released evaluator: temperature 1.0, top-k 64, top-p 0.95, a limit of 8,192 tokens, and lenient grading, which without a boxed answer accepts a stated final answer or the last number; both gradings are recorded: the paper's Gemma accuracies are dacc_lenient in results/g3_analysis.json, while acc in that file and the Gemma row of results/hb_analysis.json use the grader of the paper's Section 3)"
   },
   "gdn_heads": {
     "0.8B": {
