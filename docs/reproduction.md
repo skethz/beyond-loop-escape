@@ -231,3 +231,6 @@ states the question, the samples and the outcome. Paths inside the result files 
 - Hub revisions and file hashes of the checkpoints, and pinned package versions.
 - The cluster's GPU launcher that several scripts in `experiments/` require at start.
 - The registrations and run logs of the tests, from which the record takes the set-up counts and settings it quotes.
+- The greedy generation script used at 4B and 9B and one GPU model loader (`experiments/README.md`); the result files
+  of the rows of Section 2 whose second cell says so; the proof files of the finish-share identity (record row FS3b);
+  and the summary file of the editor model's own MATH-500 accuracy in Fig. 1 (`tools/figures/make_teaser.py`).

@@ -240,10 +240,10 @@ statements.
 ### Later tests
 
 `results/` also holds the analysis outputs of the tests run after the tables above were written: selection stability of
-BaseRule over batches of loops at 2B, 4B and 9B, the integrity battery and milder doses, truncation against removal on
+BaseRule over batches of loops at 0.8B, 2B, 4B and 9B, the integrity battery and milder doses, truncation against removal on
 OlympiadBench, the two audit checks on labelled, public and audit-tuned edits, the 27B models, runs continued to a
 limit of 65,536 tokens, the detector settings, the copy cost of random neuron-11 directions, head selection by output
-zeroing, the ledger of capped runs and decoy injection (record rows R4-D, R4-E(i), R4-E(ii), R3-A, R3-F), the head rule on Olmo-Hybrid-Think-SFT-7B and the base screen of five more models with and without the presence penalty (record rows OH-L, M5, M5-NP); then the restoration control on matched heads, the intervals of the 9B greedy writes, the finish-share term under attention-head removal, the escape measure of the other-neuron writes,
+zeroing, the ledger of capped runs and decoy injection (record rows R4-D, R4-E(i), R4-E(ii), R3-A, R3-F), the head rule on Olmo-Hybrid-Think-SFT-7B and the base screen of five more models, three of them also without the presence penalty (record rows OH-L, M5, M5-NP); then the restoration control on matched heads, the intervals of the 9B greedy writes, the finish-share term under attention-head removal, the escape measure of the other-neuron writes,
 the token cost of loop-triggered forcing, the gate and value inputs of neuron 11 under head ablation, and BaseRule on
 OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G); then, on held-out OlympiadBench, BaseRule
 under greedy decoding at 2B and with the heads selected on 9B, matched token cost, a limit of 65,536 tokens and the two
@@ -304,5 +304,6 @@ are not evidence about the models' behaviour.
 ## <a name="reproducibility"></a> Reproducibility
 
 [`docs/reproduction.md`](docs/reproduction.md) maps every table and figure of the paper to its result file and script,
-lists the steps from a base checkpoint to a table row, and states what this repository does not contain: model
-weights, edited tensors written by an editor, raw generations, and the benchmark data and grader of the original release.
+lists the steps from a base checkpoint to a table row, and states what this repository does not contain (its
+Section 4): among others, model weights, edited tensors written by an editor, raw generations, the benchmark data and
+grader of the original release, and the registrations and run logs of the tests.
