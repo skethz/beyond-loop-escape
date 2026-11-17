@@ -174,7 +174,7 @@ Gain of BaseRule over the base, with the base loop share in parentheses. The 9B 
 | 4B | +0.5 [−0.6, 1.4] (2.7%) | +4.9 [3.2, 6.5] (23.0%) | +13.8 [9.8, 18.2] (45.8%) |
 | 9B | +1.3 [0.5, 2.1] (2.2%) | +7.1 [5.6, 8.7] (16.6%) | +14.2 [10.4, 18.0] (32.8%) |
 
-Heads chosen from MATH-500 loops (as in the paper) or from OlympiadBench loops; one of four heads is shared at each size.
+Heads chosen from MATH-500 loops (as in the paper) or from OlympiadBench loops (frozen-protocol runs; the 4B MATH-500 loops are greedy); one of four heads is shared at each size.
 
 | Size | MATH-500 loops | OlympiadBench loops | Difference |
 |---|---:|---:|---:|
