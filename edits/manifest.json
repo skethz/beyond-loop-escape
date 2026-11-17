@@ -1,5 +1,5 @@
 {
-  "note": "Each entry states the exact change to the base checkpoint. No weights are distributed. Tensor names are those of the checkpoints' safetensors files.",
+  "note": "Each entry with reproducible_here true states the exact change to the base checkpoint; the others give the site of the change. No weights are distributed. Tensor names are those of the checkpoints' safetensors files.",
   "tensors": {
     "A_log": "model.language_model.layers.{L}.linear_attn.A_log",
     "out_proj": "model.language_model.layers.{L}.linear_attn.out_proj.weight",

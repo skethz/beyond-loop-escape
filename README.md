@@ -1,7 +1,7 @@
 # Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing
 
 Code, edit definitions, analysis outputs and machine-checked proofs for the paper. The repository lets a reader
-rebuild the edits that prevent reasoning loops in Qwen3.5 models, run them under the paper's decoding protocols with
+rebuild the horizon edits that prevent reasoning loops in Qwen3.5 models, run them under the paper's decoding protocols with
 and without forced termination, and recompute the reported comparisons.
 
 By **Seungki Hong** and **Taekwang Jang**<br>
@@ -52,7 +52,8 @@ tools. They are not redistributed here.
 
 ## <a name="edits"></a> Edits
 
-[`edits/manifest.json`](edits/manifest.json) states every edit as an exact change to the base checkpoint. No weights
+[`edits/manifest.json`](edits/manifest.json) states each edit that this repository builds as an exact change to the base
+checkpoint and gives the site of the others. No weights
 are distributed.
 
 | Name | Model | Change | Built by this repository |

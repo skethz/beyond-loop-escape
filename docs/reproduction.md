@@ -56,7 +56,7 @@
 | Section 5.4, generation cost: the frozen-protocol token cuts at 4B and 9B (20%, 22%) | read from the token counts of the runs; result file not included | not included | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
 | Appendix B, the gain without the problems that supplied the loops (record row R4) | `r4_excl.json` | not included | — |
-| Section 4.4, copy cost of every edit (record row S6) | `s6_analysis.json` | not included | — |
+| Section 4.4, copy cost of the editor-made edits of Table 1 and of the parts of Pub-50 (record row S6) | `s6_analysis.json` | not included | — |
 | Section 4.4, copying and likelihood cost of BaseRule at 2B, 4B and 9B (record row E4a) | `e4a_analysis.json` | not included | — |
 | Section 5.1, zero-input horizons and the heads' order and horizons on real text; Appendix A.1, zero-input horizons; Section 5.3, the 2B Horizon heads' horizons on real text against the median loop period (record row E8) | `e8_analysis.json` | not included | — |
 | Record row R2 | `r2_subthreshold.json` | not included | — |
@@ -202,7 +202,7 @@ presence penalty, under the frozen protocol and greedy; `ds` the rule chosen fro
 chosen from MATH-500 loops; `g075` … `g0` output scaling by 0.75 … 0.
 
 Rows that start with "Record row" name the test in `record/experiments_record.md` whose analysis wrote the file; that row
-states the question, the samples and the outcome. Paths inside the result files are relative to the run directory.
+states the question and the outcome and, in most rows, the samples. Paths inside the result files are relative to the run directory.
 
 `record/experiments_record.md` lists the tests behind the paper's statements, and further tests that the paper does not print, with the predictions that held and the predictions that failed; its header states the scope.
 
@@ -215,8 +215,10 @@ states the question, the samples and the outcome. Paths inside the result files 
 - `tools/generate.py`, `tools/force.py`, `tools/select_heads.py` and `loopedits/rule.py` are rewrites of the scripts in
   `experiments/` with explicit paths. They were not run on a GPU in this form. The numbers of the paper that have a script
   (see the table above) come from the scripts in `experiments/`.
-- `loopedits/stats.py` draws its bootstrap resamples in one array; the scripts in `experiments/` draw them in a loop
-  with their own seeds, so intervals agree in distribution, not digit for digit.
+- `loopedits/stats.py` draws its bootstrap resamples in one array, as `e3_analyze.py`, `e467_analyze.py`,
+  `e91011_analyze.py`, `hcb_analyze.py`, `r1_period.py` and `s3f_analyze.py` do; the other scripts in `experiments/` draw
+  them in a loop. Each analysis has its own seed and order of problems, so an interval recomputed with
+  `loopedits/stats.py` agrees in distribution, not necessarily digit for digit.
 
 ## 4. Not included
 
@@ -225,7 +227,8 @@ states the question, the samples and the outcome. Paths inside the result files 
   original release (Pub-10, Pub-25, Pub-50) are part of that release; the files of the public edits by other editors
   (record row XA) are not redistributed.
 - Raw generations (token ids and text) of the runs; they are several gigabytes per model.
-- The benchmark data (MATH-500, OlympiadBench, Minerva, the practice problems) and the grader `mathqa.py` of the original
+- The benchmark data (MATH-500, OlympiadBench, Minerva, the practice problems; also AMC23, which `cb3.py` and
+  `s3f_cb.py` load although the paper reports no result on it) and the grader `mathqa.py` of the original
   release. `tools/generate.py` and `tools/force.py` take their paths.
 - The script that selected the development set (pseudo-randomly, by a hash of the problem). The selected ids are in
   `data/development_set.json`, in the order of the runs, with the md5 of the two practice files they index.
@@ -233,7 +236,7 @@ states the question, the samples and the outcome. Paths inside the result files 
 - Hub revisions and file hashes of the checkpoints, and pinned package versions.
 - The cluster's GPU launcher that several scripts in `experiments/` require at start.
 - The registrations and run logs of the tests, from which the record takes the set-up counts and settings it quotes.
-- The greedy generation script used at 4B and 9B, one GPU model loader and the module `qwen_math_evaluate.py` that
+- The greedy generation script `x_gen.py`, one GPU model loader and the module `qwen_math_evaluate.py` that
   `math500.py`, `mathset.py` and `common.py` import (ours: it holds the frozen protocol's sampling settings and loads
   `mathqa.py`; `tools/generate.py` applies the same protocol through `loopedits/decoding.py` (`configs/frozen.json` lists the settings); see `experiments/README.md`);
   the scripts and the result files of the rows of Section 2 whose third or second cell says so (among the scripts, those of the later
@@ -245,4 +248,6 @@ states the question, the samples and the outcome. Paths inside the result files 
   `runs/fp7/rule/run.json` and the build of the checkpoints without those heads (`fp7_analyze.py`, `fp8_analyze.py`),
   and the arm list `jobs/e3_arms.json` read by `e3_arm.py`; and the forcing scripts `cb.py`, `cb2.py` and `cbg.py`
   that docstrings name (`cb3.py`, which is included, keeps the stages, texts and limits of `cb.py` and extends `cb2.py`;
-  `cbg.py` is the variant for greedy runs).
+  `cbg.py` is the variant for greedy runs). Docstrings and the record also name the generation scripts `gen.py`
+  (development set) and `nr_gen.py` (generation with the restore hook) and the probes `t89_probe.py` and `t98_probe.py`;
+  none of them is included.

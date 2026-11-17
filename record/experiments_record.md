@@ -32,7 +32,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | T68 | tax threshold law | P68b, c | P68a | §4.4 |
 | T72 | is the n11 write inside loops gated? (median absolute activation 2.30 in loops against 0.163 before; t72_analysis.json) | P1, P2, P3 | — | §4.3 |
 | S2, S3 | 2B homolog and transfer | all | — | §4.4, §4.7, §5.2, App. B |
-| S3c | 2B homolog dose series | P1; reading S3c-L "no escape" (no forecast) | — | §4.7 |
+| S3c | 2B homolog dose series (development set; the label is by the capped share) | P1; reading S3c-L "no escape" (no forecast) | — | §4.7 |
 | T83 | 2B homolog, MATH-500 (new runs) | P2, P3 | P1 | §4.7, App. B |
 | T88 | 0.8B and 2B: relative loop-excess write | P1, P3 | P2 | §4.7 |
 | T92, T92-S | 2B: R3 on MATH-500 (new runs) | all | — | §4.7 |
@@ -42,7 +42,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | G2 | does neuron 11 stand out among all MLP neurons as a repeat detector, and does Gemma 3 270M have such a neuron? (AUC of exact repeats with match length >= 8 against reshuffled words with match length <= 2, for every MLP neuron: Qwen3.5-0.8B L19 n11 AUC 0.003, rank 45 of 86,016; Gemma has 62 neurons with separation >= 0.9, 22 of them with abs(rho) >= 0.5 against match length; results/g2_analysis.json adc670d9, 2026-11-09T20:04Z) | G2-P1, G2-P2 | — | §4.2 |
 | G3 | Gemma detector write | P1, P2 (labels without a forecast: L10 n213 "escape transfers", L16 n375 "more loops") | — | §4.4, §4.7, App. B |
 | G4 | Gemma tax gating | — | P1, P2 | — |
-| S1, S1x | 0.8B to 9B: headroom by size | S1-P1, P2; S1x-P1 | S1x-P2 | §4.7 |
+| S1, S1x | 0.8B to 9B: headroom by size on MATH-500 (frozen protocol) | S1-P1, P2; S1x-P1 | S1x-P2 | §4.7 |
 | T97 | R3 and D (the 2B homolog's −24 write) on OlympiadBench (P4 is a question without a forecast; its reading is 'split') | P2, P3 | P1 (R3 misses plain transport by 0.049) | §7 |
 | E12 | published edit split by write | — (labels without a forecast, shares of the published edit's effect: layer-15 write, loop reduction "part" and escape "full"; layer-19 write, both "part"; n11's column alone, escape "part"; escape lost without n11's column "reverse") | composite | §4.6 |
 | E13 | site or direction at layer 15 | — | site, direction ("mixed") | §4.6 |
@@ -64,7 +64,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | F1 | dose and lengthening | P2 | P1, P3, P4 | §5.3 |
 | F2 | 0.8B and 2B: long-range loss cost | — | P1–P4 ("no tax") | §5.3 |
 | F3 | 0.8B and 2B: base-only rule recovers sp heads | — | P1–P3 ("partial") | §5.4 |
-| X | rule across 2B, 4B, 9B, and the 4B homolog write (L30 n47 × −12; X-P4); results/x_analysis.json c9901831 | P0–P4, P2b | — | §4.7, §5.4, App. B |
+| X | rule across 2B, 4B, 9B on MATH-500 (2B frozen protocol and greedy; 4B and 9B greedy), and the 4B homolog write (L30 n47 × −12; X-P4); results/x_analysis.json c9901831 | P0–P4, P2b | — | §4.7, §5.4, App. B |
 | FP | loop period vs dose | P2, P4 | P1 (reversed), P3 | §6.1 |
 | FP2 | entry and maintenance | P1–P3; first analyst (expectation, not a test): P1 holds | — | §6.2, App. B |
 | FP3 | self-reinforcement | P1, P3, P4 | P2 | §6.3, §6.5, App. A, App. B |
@@ -73,7 +73,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | FP6 | baseline repetitiveness | — | P1–P4 | — |
 | FP7 | attention copy heads | P3, P4 | P1, P2 | §6.4, App. B |
 | FP8 | copy-head attention under sp4 | P2, P3 | P1 | §6.4, §6.5 |
-| H1 | 2B, 4B and 9B: held-out OlympiadBench | P2–P4 | P1 (its accuracy part held; its loop part failed) | §7, App. B |
+| H1 | 2B, 4B and 9B: held-out OlympiadBench, frozen protocol | P2–P4 | P1 (its accuracy part held; its loop part failed) | §7, App. B |
 | HCB | held-out arms vs forced termination; registered question without a forecast: sp4 and rule4 read 'beyond forcing' at 2B, rule4 'within forcing' at 4B and 9B (controls 'within'), and rule4 against its control at 4B and 9B 'not specific under forcing'; results/hcb_analysis.json | P1–P3 | first analyst (expectation, not a test): 2B sp4 within forcing (read "beyond forcing") | §4.7, §5.2, §7, App. B |
 | E3 | rule vs 19 random same-layer head sets; registered question without a forecast: truncating the four longest-horizon heads (long4) on MATH-500 reads 'harmful' at 2B (−10.7 pp) and 'beneficial' at 4B and 9B (+8.2, +9.4; greedy); results/e3_analysis.json | P1, P2 | — | §5.4, App. B |
 | E2b | 2B BaseRule and Horizon-2B under forced termination on MATH-500 (forced arm - forced base: BaseRule +1.4 [0.0, 2.7], Horizon-2B +1.4 [-0.15, 2.9], control -1.3 [-2.6, 0.2]; all three read "within forcing"; e3_analysis.json) | first analyst (expectation, not a test): BaseRule "within forcing" | — | §5.2, §5.4, App. B |
@@ -105,7 +105,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | P1a | 0.8B: conditional escape of the 21 n11 directions on the development panel ("all escape": every direction raises the share of looped runs that finish, +23.9 to +88.2 pp vs base 1.3%, Bonferroni; loop share not distinguishable from base in 9 of 21 (95% intervals; 11 of 21 with the Bonferroni intervals); results/p1a_analysis.json fb5ea7b7, 2026-11-12T03:25Z) | readings only (no prediction) | — | §4.3 |
 | P1c | BaseRule selection cost (2B 4,624 forward passes, 29 M tokens, 577 s on one B200; 9B 12,304, 73 M, 3,085 s) and the §4.4 norm convention at 0.8B (n11's column; 2.2 vs 3.6 are norms of the change; edited columns 2.0 vs 3.3); results/p1c_measure.json be07eb6e, 2026-11-12T03:26Z | measurement | — | §4.4, §5.4 |
 | MA | TS addendum, mean ablation of the heads' output at 0.8B (sp_p50 heads, frozen) and 4B (BaseRule heads, greedy) ("constant part matters" at both; 0.8B mean −6.7 pp loops vs removal −46.2, truncation −38.4; 4B mean −14.4 vs removal −21.6, equal accuracy gain +13.2; all Bonferroni; results/ma_analysis.json d4c8a041, 2026-11-12T03:34Z) | MA-P1–P3 (both sizes) | — | §6.6 |
-| ES | causal search over all 2B MLP gates for the best escape site (teacher-forced closing at loop onsets) ("no escape": pick L12n740, not n867 (rank 7 of 33); held-out Q vs n867 +0.83 [−0.51, +2.18]; in generation loops +31.9 pp, acc −27.9, forced −19.1, exact copy 0%; results/es_analysis.json 978ec142, 2026-11-12T03:45Z) | P3, P4, P5 | P1, P2; first analyst (expectation, not a test): P1–P5 hold and the reading "same limit" (read "no escape") | §4.7 |
+| ES | causal search over all 2B MLP gates for the best escape site (teacher-forced closing at loop onsets) ("no escape": pick L12n740, not n867 (rank 7 of 33); Q on loops outside the search vs n867 +0.83 [−0.51, +2.18] nats; in generation loops +31.9 pp, acc −27.9, forced −19.1, exact copy 0%; results/es_analysis.json 978ec142, 2026-11-12T03:45Z) | P3, P4, P5 | P1, P2; first analyst (expectation, not a test): P1–P5 hold and the reading "same limit" (read "no escape") | §4.7 |
 | P1b | copy probe and forcing at 0.8B (copy: BaseRule "no detectable cost" in exact copying, +3.5 [0.0, 6.9] pp, with a likelihood cost of 2.6e-4 nats per token [2.0e-4, 3.3e-4], matched control "cost" exact −2.8 [−5.6, −0.7], n998-rewrite "no detectable cost"; forcing: n998-rewrite on MATH-500 loops −36.8, acc +34.4, forced acc 55.4 → 61.6% "above" +6.2 [4.2, 8.4]; results/p1b_analysis.json 4f7b8d6f, 2026-11-12T05:09Z) | first analyst (expectation, not a test): BaseRule "no detectable cost" | first analyst (expectation, not a test): matched control "no detectable cost" (read "cost"); n998-rewrite forced "not distinguishable" (read "above", +6.2 [4.2, 8.4] pp) | §4.4, §5.1 |
 | P2b | norm-restored truncation in generation, sp_p50 heads at 0.8B and 2B ("output size" for loops and accuracy at both: R_L 1.10 [1.05, 1.14] and 2.83 [2.47, 3.31]; restored arm overshoots the base at 2B, L 0.302 → 0.595, acc 67.3 → 41.1%; a ×0.125 output gain matches truncation's loop share (+0.5 [−1.9, +2.8] pp at 0.8B, +0.4 [−1.2, +2.1] at 2B; accuracy −2.4 [−4.3, −0.4] at 0.8B, −1.0 [−2.5, +0.5] at 2B); results/p2b_analysis.json 9a99988d, 2026-11-12T05:09Z) | first analyst (expectation, not a test): "output size" for loops at 0.8B; readings without a forecast: "output size" for accuracy at 0.8B and for loops and accuracy at 2B | — | §6.5 |
 | P2b-f | constant-size control for P2b's overshoot: P2b's restore hook on the base checkpoints at 0.8B and 2B ("truncated content" at both: flattening adds no loops, −0.05 [−1.4, 1.35] and −2.3 [−4.15, −0.35] pp; restored − flattened L +3.7 and +31.6 pp; results/p2bf_analysis.json c23e29c0, 2026-11-12T12:05Z) | first analyst (expectation, not a test): "truncated content" at 2B; reading without a forecast: "truncated content" at 0.8B | — | — |
