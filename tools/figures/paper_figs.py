@@ -6,7 +6,7 @@ tight so the caption sits close, and only the two main results span both columns
   fig_heldout.pdf           two columns  Sec. 7     h1, hcb, e467 (E6), e91011 (E11)
   fig_rule_null.pdf         two columns  Sec. 5.4   e3_analysis.json
   fig_published.pdf         one column   Sec. 4.6   e12, e13, e14 analysis files
-  fig_specific.pdf          one column   Sec. 6.7   hy_analysis.json
+  fig_specific.pdf          one column   Sec. 6.6   hy_analysis.json
   fig_method_rule_col.pdf   one column   Sec. 5.4   schematic
 Written into out/.
 """
@@ -140,7 +140,7 @@ def fig_published():
     a.set_yticklabels([r[0] for r in rows][::-1])
     a.set_ylim(-0.6, len(rows) - 0.4)
     a.set_xlim(-0.12, 1.22)
-    a.plot([], [], ls="none", marker="o", mfc=INK, mec=INK, label="looped runs that finish")
+    a.plot([], [], ls="none", marker="o", mfc=INK, mec=INK, label="looped runs that close")
     a.plot([], [], ls="none", marker="o", mfc="white", mec=INK, mew=0.7, label="loop reduction")
     a.legend(loc="upper center", bbox_to_anchor=(0.36, -0.42), ncol=2, fontsize=T, handletextpad=0.2, columnspacing=1.0)
     a.set_xlabel("share of the full edit's effect")

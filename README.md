@@ -12,8 +12,8 @@ ETH AI Center, ETH Zurich
 </p>
 
 *The paper at a glance. An agent edits the weights of a small reasoning model; the score alone does not show what the
-edit did. Escape edits end loops through a repetition-detector neuron; prevention edits change the decay parameter of
-four recurrent heads.*
+edit did. Escape edits end loops through a repetition-detector neuron; the prevention edit Horizon changes the decay parameter
+of four recurrent heads.*
 
 ## Contents
 
@@ -60,7 +60,7 @@ are distributed.
 | Horizon | 0.8B | `A_log` + ln 4096 at L12H12, L13H4, L14H7, L14H9 (four scalars) | yes |
 | Horizon-2B | 2B | the same change at the same indices | yes |
 | BaseRule | 0.8B / 2B / 4B / 9B | `A_log` + ln 4096 at four heads chosen from the base model | yes |
-| n11-scale | 0.8B | column 11 of the layer-19 MLP down-projection × (−12) | yes |
+| n11-scale | 0.8B | column 11 of the layer-19 MLP down-projection × (−12); the reported runs used the editor's tensor, −11.997 × the base column (2% residual) | yes |
 | n867-random | 2B | a random direction of matching size written at column 867 of layer 19 | yes |
 | n11-rewrite, n998-rewrite, GLM | 0.8B | columns or tensors written by an editor | no (tensors not included) |
 | Pub-10, Pub-25, Pub-50 | 0.8B | the edits of the original release | no (see that release) |
@@ -138,7 +138,7 @@ paired differences with 95% problem-bootstrap intervals. The intervals of the pa
 
 ## <a name="results"></a> Results
 
-All numbers are those of the paper. Changes are in percentage points from the base of the same model; brackets are
+All numbers are those of the paper or of its result files. Changes are in percentage points from the base of the same model; brackets are
 95% problem-bootstrap intervals.
 
 ### Qwen3.5-0.8B on MATH-500 (frozen protocol, 2,000 samples)
@@ -163,7 +163,7 @@ All numbers are those of the paper. Changes are in percentage points from the ba
 | 9B | greedy, selected on 9B | −23.6 | +15.8 [11.8, 19.2] | +6.2 | 0.0 [−1.2, 1.2] |
 
 Under the frozen protocol the 4B and 9B models reach the token limit on 2–3% of MATH-500 samples, and BaseRule changes
-accuracy by +0.4 [−0.4, 1.4] and +1.2 [0.5, 2.1] there.
+accuracy by +0.5 [−0.6, 1.4] and +1.3 [0.5, 2.1] there.
 
 ### Decoding and selection data for BaseRule on MATH-500
 
@@ -181,7 +181,7 @@ Heads chosen from MATH-500 loops (as in the paper) or from OlympiadBench loops; 
 | 2B (frozen) | +14.4 [12.1, 16.8] | +9.4 [7.3, 11.7] | −5.0 [−6.7, −3.2] |
 | 4B (greedy) | +13.8 [9.6, 18.2] | +7.8 [3.2, 12.4] | −6.0 [−10.0, −2.2] |
 
-Each analysis draws its own bootstrap, so the interval of a gain that appears in two tables can differ in its last digit.
+Each analysis draws its own bootstrap, so the interval of a gain that appears in two tables can differ by up to 0.4 points.
 
 ### What truncation acts through (MATH-500, frozen protocol)
 
@@ -259,7 +259,7 @@ these later tests are not in `experiments/`. [`docs/reproduction.md`](docs/repro
 |---|---|
 | <img src="figures/period.png" width="420" alt="Loop period under truncation"> | <img src="figures/transfer.png" width="420" alt="Transfer tests of the escape benefit"> |
 
-Every figure of the paper is redrawn from `results/` by the scripts in [`tools/figures/`](tools/figures/):
+Every figure of the paper is redrawn by the scripts in [`tools/figures/`](tools/figures/) (Fig. 1, 3 and 5 from values typed into the scripts, the others from `results/`):
 
 ```bash
 cd tools/figures

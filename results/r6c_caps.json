@@ -1,0 +1,52 @@
+{
+  "settings": {
+    "olyg_4b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 2328.3586698337294,
+      "n_rows": 674,
+      "n_base_capped": 421,
+      "base_cb_tokens": 26102.066765578635,
+      "fixed_cap_expected_tokens": {
+        "4096": 6281.108590539705,
+        "8192": 9627.718805725966,
+        "16384": 15523.918073401563
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 20959.458456973294,
+          "matched_cap": 24630,
+          "note": "matched",
+          "expected_base_tokens": 20959.820087117758
+        }
+      }
+    },
+    "olyg_9b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 2278.915309446254,
+      "n_rows": 674,
+      "n_base_capped": 307,
+      "base_cb_tokens": 22658.61869436202,
+      "fixed_cap_expected_tokens": {
+        "4096": 6165.784842304731,
+        "8192": 9363.694932291966,
+        "16384": 14546.311529204717
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 16322.461424332345,
+          "matched_cap": 19603,
+          "note": "matched",
+          "expected_base_tokens": 16322.930146241417
+        }
+      }
+    }
+  },
+  "fixed_caps": [
+    4096,
+    8192,
+    16384
+  ],
+  "src_cap": 32768
+}

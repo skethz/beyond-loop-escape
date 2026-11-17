@@ -199,7 +199,7 @@ def fig_tax():
 def fig_transfer():
     fig, (a, b) = sub((2, 1), h=162, gridspec_kw={"height_ratios": [1, 1.2]})
     x = np.arange(4)
-    m500, oly = [46.8, 21.8, 1.8, 1.8], [22.3, 11.2, 9.6]
+    m500, oly = [46.8, 21.8, 1.8, 1.8], [22.3, 11.3, 9.6]
     a.bar(x - 0.19, m500, width=0.36, color=GRAY, linewidth=0, zorder=2, label="MATH-500")
     a.bar(x[1:] + 0.19, oly, width=0.36, color=G35, linewidth=0, zorder=2, label="OlympiadBench")
     for xi, v in zip(x, m500):

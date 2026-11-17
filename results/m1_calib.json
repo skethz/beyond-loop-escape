@@ -1,0 +1,63 @@
+{
+  "script": "m1_calib.py",
+  "post_hoc": true,
+  "cap": 8192,
+  "runs": {
+    "q35_0.8b": {
+      "run": "m500/original",
+      "n_problems": 500,
+      "L": [
+        0.652,
+        0.619,
+        0.685
+      ],
+      "acc_within_cap": 0.06,
+      "cut": 0.94,
+      "closed": 0.061,
+      "looped_and_cut_share_of_looped": 0.9984662576687117,
+      "reading": "loops"
+    },
+    "q35_2b": {
+      "run": "s1/m500/q2b_base",
+      "n_problems": 500,
+      "L": [
+        0.055,
+        0.039,
+        0.071
+      ],
+      "acc_within_cap": 0.402,
+      "cut": 0.596,
+      "closed": 0.424,
+      "looped_and_cut_share_of_looped": 0.9636363636363636,
+      "reading": "floor"
+    },
+    "q35_4b": {
+      "run": "s1/m500/q4b_base",
+      "n_problems": 500,
+      "L": [
+        0.006,
+        0.002,
+        0.011
+      ],
+      "acc_within_cap": 0.662,
+      "cut": 0.337,
+      "closed": 0.696,
+      "looped_and_cut_share_of_looped": 1.0,
+      "reading": "floor"
+    },
+    "q35_9b": {
+      "run": "s1/m500/q9b_base",
+      "n_problems": 500,
+      "L": [
+        0.011,
+        0.005,
+        0.018
+      ],
+      "acc_within_cap": 0.695,
+      "cut": 0.305,
+      "closed": 0.734,
+      "looped_and_cut_share_of_looped": 0.8181818181818182,
+      "reading": "floor"
+    }
+  }
+}

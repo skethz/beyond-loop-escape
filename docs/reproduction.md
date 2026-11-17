@@ -8,8 +8,8 @@
 3. Generate under the frozen protocol or its greedy variant: `tools/generate.py` (GPU, vLLM), once for the base and
    once for each arm.
 4. Apply forced termination to every run: `tools/force.py`. For the equal-cost comparison, force the base at earlier
-   limits (`--cap 4096`, `8192`, `16384`) and at the first detected loop (`--at-loop`); the matched limit is the one at
-   which the base's mean tokens equal the arm's.
+   limits (`--cap 4096`, `8192`, `16384`) and at the first detected loop (`--at-loop`); the matched limit is computed per arm as
+   in `experiments/s3f_caps.py` (the limit at which the base's mean tokens equal the arm's) and passed with `--cap`.
 5. Compare: `tools/analyze.py` gives loop share, accuracy and tokens with paired problem-bootstrap intervals.
 6. For BaseRule on a new model: `tools/select_heads.py` on the base model's own plain generations, then step 2 with
    the selected heads and with `--edit matched-control`.
@@ -20,13 +20,13 @@
 |---|---|---|---|
 | Fig. 1 (overview) | values of the items below | — | `tools/figures/make_teaser.py` |
 | Fig. 2 (detector, forced termination) | schematic; three accuracies from the 0.8B MATH-500 runs | — | `paper_figs2.py` (`fig_measure`) |
-| Table 1 (names) | — | — | — |
-| Fig. 3 (copy tax) | values entered in the script, from the copying probe | not included | `paper_figs2.py` (`fig_tax`) |
+| Table 1 (names; runs that loop and loops that end) | `posthoc_ci_panel.json` (`classes`) | not included | — |
+| Fig. 3 (copy tax) | values entered in the script, from `t66_analysis.json` and `t68_analysis.json` | not included | `paper_figs2.py` (`fig_tax`) |
 | Fig. 4 (parts of Pub-50) | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
-| Fig. 5, Table 4 (transfer of escape) | values entered in the script | not included | `paper_figs2.py` (`fig_transfer`) |
+| Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | not included | `paper_figs2.py` (`fig_transfer`) |
 | Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods); the accuracy differences come from a result file that is not included | `fp_analyze.py` | — |
 | Fig. 6 (BaseRule) | schematic | `f3_rule.py` | `paper_figs.py` (`fig_method_rule_col`) |
-| Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `e467_analysis.json`, `e91011_analysis.json` | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` | `paper_figs.py` (`fig_rule_null`) |
+| Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json` | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` | `paper_figs.py` (`fig_rule_null`) |
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
 | Fig. 9, Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_probes`, `fig_local`) |
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
@@ -35,17 +35,18 @@
 | Detector activation by repeat | `t57_analysis.json` | not included | `paper_figs2.py` (`fig_detector`) |
 | Table 5, row for the rule selected on 9B; comparison with the longest-horizon heads | `n9_analysis.json` | not included | — |
 | Table 7 (decoding and selection data) | `np_analysis.json`, `ds_analysis.json` | not included | — |
-| Section 6.7, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
+| Section 6.6, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
 | Section 4.3, the 21 directions: share of looped runs that finish | `p1a_analysis.json` | not included | — |
 | Section 4.4, write norms; Section 5.4, cost of one selection | `p1c_measure.json` | not included | — |
 | Section 4.4 and 5.1, copying at 0.8B and the forced result of n998-rewrite | `p1b_analysis.json` | not included | — |
 | Section 4.7, search for an escape site at 2B | `es_analysis.json` | not included | — |
 | Section 6.5, truncation with the output size restored | `p2b_analysis.json` | not included | — |
 | Section 6.5, the same hook on the base model (constant output size) | `p2bf_analysis.json` | not included | — |
-| Section 5.4, BaseRule over five batches of loops; Section 7 and Appendix B, Minerva | `p2a_analysis.json` | not included | — |
-| Section 9, loop shares of Nemotron-3-Nano-4B and Qwen3-4B | `p2c_analysis.json` | not included | — |
+| Section 5.4, the earlier batch selections; Appendix B, Minerva | `p2a_analysis.json` | not included | — |
+| Section 6.6, loop shares of Nemotron-3-Nano-4B and Qwen3-4B | `hy_analysis.json` | `hy_analyze.py` | — |
+| Record row P2c | `p2c_analysis.json` | not included | — |
 | Section 6.5, loop share against measured output size; output size of the control heads | `se_analysis.json` | not included | — |
-| Section 6.7, mean ablation at 0.8B and 4B | `ma_analysis.json` | not included | — |
+| Section 6.6, mean ablation at 0.8B and 4B | `ma_analysis.json` | not included | — |
 | Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
 | Record row R4 | `r4_excl.json` | not included | — |
@@ -107,6 +108,49 @@
 | Record row R9-C | `r9_C.json` | not included | — |
 | Record row R9-D | `r9_D.json` | not included | — |
 | Record row R10-H | `r3e_edits.csv` (the per-edit table of record row R3-E) | not included | — |
+| Record row cells-rule4 | `cells_rule4.json` | not included | — |
+| Record row FS3b | `fs1_cells.json` | not included | — |
+| Record row FS1m | `fs1_match.json` | not included | — |
+| Record row FS1u | `fs1u_clean.json` | not included | — |
+| Record row FS3b | `fs3b_analysis.json` | not included | — |
+| Record row FS4c | `fs4c_cells.json` | not included | — |
+| Record row FS5 | `fs5_analysis.json` | not included | — |
+| Record row FS6 | `fs6_analysis.json` | not included | — |
+| Record row FS6b | `fs6b_analysis.json` | not included | — |
+| Record row FS7 | `fs7_cells.json` | not included | — |
+| Record row FS8 (part A) | `fs8_A.json` | not included | — |
+| Record row FS8 (part B) | `fs8_B.json` | not included | — |
+| Record row FS | `fs_analysis.json` | not included | — |
+| Record row FS2 (interim, FS2b complete) | `fs_analysis_fs2b_interim.json` | not included | — |
+| Record row G1-gen | `g1_analysis.json` | not included | — |
+| Record row G2b | `g2b_analysis.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `g3_analysis.json` | not included | — |
+| Record row HB | `hb_analysis.json` | not included | — |
+| Record row HF | `hf_analysis.json` | not included | — |
+| Record row HJ stage 1 | `hj_select.json` | not included | — |
+| Record row M1 | `m1_analysis.json` | not included | — |
+| Record row M1 | `m1_calib.json` | not included | — |
+| Record row M1b | `m1b_analysis.json` | not included | — |
+| Record row M2 | `m2_analysis.json` | not included | — |
+| Record row M2b | `m2b_analysis.json` | not included | — |
+| Record row M2c (stage 1) | `m2c_stage1.json` | not included | — |
+| Record row M2d (ii) | `m2d_analysis.json` | not included | — |
+| Record row M5 | `m5_nemotron_close_posthoc.json` | not included | — |
+| Record row NSb | `ns_fs6b.json` | not included | — |
+| Record row OH | `oh0_descriptive.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `r3b_08b_analysis.json` | not included | — |
+| Record row R6-C | `r6c_caps.json` | not included | — |
+| Record row S27 | `s27_analysis.json` | not included | — |
+| Record row S38 | `s38_desc.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t66_analysis.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t68_analysis.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t72_analysis.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t83_analysis.json` | not included | — |
+| Record row X2-lite | `x2_stability.json` | not included | — |
+| Record row X3 | `x3_analysis.json` | not included | — |
+| Record row X4 | `x4_audit.json` | not included | — |
+| Record row X6 | `x6_onset_exit.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `x_analysis.json` | not included | — |
 | Intervals added after the first analysis for statements of Sections 4 to 7 | `posthoc_ci_equiv.json`, `posthoc_ci_heldout.json`, `posthoc_ci_mech.json`, `posthoc_ci_panel.json` | not included | — |
 
 Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its matched control, `sp4` Horizon-2B,
@@ -125,7 +169,7 @@ states the question, the samples and the outcome. Paths inside the result files 
 
 - `tests/`: 15 CPU tests pass (detector, edit algebra on synthetic tensors, statistics, forcing rules).
 - `tools/apply_edit.py`: run end to end on a synthetic checkpoint for every operation.
-- `tools/figures/`: all three scripts run from `results/` and redraw every figure.
+- `tools/figures/`: three scripts that redraw every figure (Fig. 1, 3 and 5 from values typed into the scripts, the others from `results/`).
 - `proofs/`: all 11 Lean files check with the toolchain in `lean-toolchain`; all 11 Rocq files compile with Rocq 9.3.0.
 - `tools/generate.py`, `tools/force.py`, `tools/select_heads.py` and `loopedits/rule.py` are rewrites of the scripts in
   `experiments/` with explicit paths. They were not run on a GPU in this form. The numbers of the paper come from the

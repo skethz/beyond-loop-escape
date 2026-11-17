@@ -120,7 +120,7 @@ def tag(x, y, w, s, fill, h=6.6):
     text(x + w / 2, y + 0.15, s, TINY, ha="center", color="white")
 
 
-# /opt/homebrew/lib/node_modules/openclaw/docs/assets/sponsors/openai.svg (1,347 bytes); nothing was downloaded. The
+# Path data of the public OpenAI logo mark (SVG, 1,347 bytes), typed in here; nothing was downloaded. The
 # mark is OpenAI's trademark, used here only to name the editor.
 GPT_D = ("M22.282 9.821a5.985 5.985 0 0 0-.516-4.91 6.046 6.046 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a5.985 5.985 "
          "0 0 0-3.998 2.9 6.046 6.046 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.051 6.051 0 0 0 6.515 2.9A5.985 5.985 "

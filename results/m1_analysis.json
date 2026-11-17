@@ -1,0 +1,143 @@
+{
+  "runs": {
+    "fh1r_90m": {
+      "run": "m1/m500/fh1r_90m",
+      "model_dir": "falcon-h1-tiny-r-90m",
+      "kind": "hybrid",
+      "params_m": 91.1,
+      "n_problems": 500,
+      "n_samples": 1000,
+      "L": [
+        0.05,
+        0.036975,
+        0.064
+      ],
+      "acc": 0.495,
+      "cut": 0.337,
+      "closed": 0.668,
+      "looped_and_cut_share_of_looped": 0.94,
+      "scores_run_json": {
+        "accuracy": 0.495,
+        "cut_share": 0.337,
+        "correct": 495,
+        "total": 1000,
+        "cut": 337
+      },
+      "close_id_run": 132
+    },
+    "fh1r_0.6b": {
+      "run": "m1/m500/fh1r_0.6b",
+      "model_dir": "falcon-h1-tiny-r-0.6b",
+      "kind": "hybrid",
+      "params_m": 622.3,
+      "n_problems": 500,
+      "n_samples": 1000,
+      "L": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "acc": 0.893,
+      "cut": 0.075,
+      "closed": 0.936,
+      "looped_and_cut_share_of_looped": null,
+      "scores_run_json": {
+        "accuracy": 0.893,
+        "cut_share": 0.075,
+        "correct": 893,
+        "total": 1000,
+        "cut": 75
+      },
+      "close_id_run": 132
+    },
+    "q3_0.6b": {
+      "run": "m1/m500/q3_0.6b",
+      "model_dir": "qwen3-0.6b",
+      "kind": "attention",
+      "params_m": 751.6,
+      "n_problems": 500,
+      "n_samples": 1000,
+      "L": [
+        0.018,
+        0.009,
+        0.028
+      ],
+      "acc": 0.688,
+      "cut": 0.205,
+      "closed": 0.808,
+      "looped_and_cut_share_of_looped": 0.6111111111111112,
+      "scores_run_json": {
+        "accuracy": 0.688,
+        "cut_share": 0.205,
+        "correct": 688,
+        "total": 1000,
+        "cut": 205
+      },
+      "close_id_run": 151668
+    },
+    "r1d_1.5b": {
+      "run": "m1/m500/r1d_1.5b",
+      "model_dir": "r1d-qwen-1.5b",
+      "kind": "attention",
+      "params_m": 1777.1,
+      "n_problems": 500,
+      "n_samples": 1000,
+      "L": [
+        0.01,
+        0.004,
+        0.017
+      ],
+      "acc": 0.797,
+      "cut": 0.148,
+      "closed": 0.863,
+      "looped_and_cut_share_of_looped": 0.9,
+      "scores_run_json": {
+        "accuracy": 0.797,
+        "cut_share": 0.148,
+        "correct": 797,
+        "total": 1000,
+        "cut": 148
+      },
+      "close_id_run": 151649
+    },
+    "q3_1.7b": {
+      "run": "m1/m500/q3_1.7b",
+      "model_dir": "qwen3-1.7b",
+      "kind": "attention",
+      "params_m": 2031.7,
+      "n_problems": 500,
+      "n_samples": 1000,
+      "L": [
+        0.012,
+        0.005,
+        0.02
+      ],
+      "acc": 0.792,
+      "cut": 0.189,
+      "closed": 0.845,
+      "looped_and_cut_share_of_looped": 0.6666666666666666,
+      "scores_run_json": {
+        "accuracy": 0.792,
+        "cut_share": 0.189,
+        "correct": 792,
+        "total": 1000,
+        "cut": 189
+      },
+      "close_id_run": 151668
+    }
+  },
+  "reading": {
+    "fh1r_90m": "floor",
+    "fh1r_0.6b": "floor",
+    "q3_0.6b": "floor",
+    "r1d_1.5b": "floor",
+    "q3_1.7b": "floor"
+  },
+  "seed": 151,
+  "n_boot": 2000,
+  "continue_with": {
+    "hybrid": [],
+    "attention": []
+  },
+  "complete": true
+}

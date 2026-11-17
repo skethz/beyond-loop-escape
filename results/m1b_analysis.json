@@ -1,0 +1,152 @@
+{
+  "script": "m1b_analyze.py",
+  "runs": {
+    "fh1r_90m": {
+      "run": "m1/m500b/fh1r_90m",
+      "model_dir": "falcon-h1-tiny-r-90m",
+      "kind": "hybrid",
+      "params_m": 91.1,
+      "n_problems": 500,
+      "n_samples": 2000,
+      "L": [
+        0.13,
+        0.111,
+        0.15
+      ],
+      "acc": 0.5355,
+      "cut": 0.171,
+      "closed": 0.831,
+      "looped_and_cut_share_of_looped": 0.8115384615384615,
+      "scores_run_json": {
+        "accuracy": 0.5355,
+        "cut_share": 0.171,
+        "correct": 1071,
+        "total": 2000,
+        "cut": 342
+      },
+      "close_id_run": 132
+    },
+    "fh1r_0.6b": {
+      "run": "m1/m500b/fh1r_0.6b",
+      "model_dir": "falcon-h1-tiny-r-0.6b",
+      "kind": "hybrid",
+      "params_m": 622.3,
+      "n_problems": 500,
+      "n_samples": 2000,
+      "L": [
+        0.002,
+        0.0005,
+        0.004
+      ],
+      "acc": 0.9405,
+      "cut": 0.004,
+      "closed": 0.996,
+      "looped_and_cut_share_of_looped": 0.25,
+      "scores_run_json": {
+        "accuracy": 0.9405,
+        "cut_share": 0.004,
+        "correct": 1881,
+        "total": 2000,
+        "cut": 8
+      },
+      "close_id_run": 132
+    },
+    "q3_0.6b": {
+      "run": "m1/m500b/q3_0.6b",
+      "model_dir": "qwen3-0.6b",
+      "kind": "attention",
+      "params_m": 751.6,
+      "n_problems": 500,
+      "n_samples": 2000,
+      "L": [
+        0.044,
+        0.033,
+        0.056
+      ],
+      "acc": 0.743,
+      "cut": 0.0105,
+      "closed": 0.9895,
+      "looped_and_cut_share_of_looped": 0.2159090909090909,
+      "scores_run_json": {
+        "accuracy": 0.743,
+        "cut_share": 0.0105,
+        "correct": 1486,
+        "total": 2000,
+        "cut": 21
+      },
+      "close_id_run": 151668
+    },
+    "r1d_1.5b": {
+      "run": "m1/m500b/r1d_1.5b",
+      "model_dir": "r1d-qwen-1.5b",
+      "kind": "attention",
+      "params_m": 1777.1,
+      "n_problems": 500,
+      "n_samples": 2000,
+      "L": [
+        0.0295,
+        0.021,
+        0.0385
+      ],
+      "acc": 0.847,
+      "cut": 0.008,
+      "closed": 0.992,
+      "looped_and_cut_share_of_looped": 0.22033898305084745,
+      "scores_run_json": {
+        "accuracy": 0.847,
+        "cut_share": 0.008,
+        "correct": 1694,
+        "total": 2000,
+        "cut": 16
+      },
+      "close_id_run": 151649
+    },
+    "q3_1.7b": {
+      "run": "m1/m500b/q3_1.7b",
+      "model_dir": "qwen3-1.7b",
+      "kind": "attention",
+      "params_m": 2031.7,
+      "n_problems": 500,
+      "n_samples": 2000,
+      "L": [
+        0.0335,
+        0.024,
+        0.0435
+      ],
+      "acc": 0.909,
+      "cut": 0.004,
+      "closed": 0.9975,
+      "looped_and_cut_share_of_looped": 0.05970149253731343,
+      "scores_run_json": {
+        "accuracy": 0.909,
+        "cut_share": 0.004,
+        "correct": 1818,
+        "total": 2000,
+        "cut": 8
+      },
+      "close_id_run": 151668
+    }
+  },
+  "reading": {
+    "fh1r_90m": "loops",
+    "fh1r_0.6b": "floor",
+    "q3_0.6b": "floor",
+    "r1d_1.5b": "floor",
+    "q3_1.7b": "floor"
+  },
+  "seed": 151,
+  "n_boot": 2000,
+  "reference_qwen35": {
+    "q35_0.8b": 0.908,
+    "q35_2b": 0.302,
+    "q35_4b": 0.027,
+    "q35_9b": 0.022
+  },
+  "continue_with": {
+    "hybrid": [
+      "fh1r_90m"
+    ],
+    "attention": []
+  },
+  "complete": true
+}
