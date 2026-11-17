@@ -30,7 +30,7 @@
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
 | Fig. 9, Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_probes`, `fig_local`) |
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
-| Fig. 11, Table 6 (held-out OlympiadBench) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `t98_analyze.py` | `paper_figs.py` (`fig_heldout`) |
+| Fig. 11, Table 6 (held-out OlympiadBench) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (they import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
 | Fig. 12 (directions written into n11) | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
 | Section 4.2, match length against layout (record row T57) | `t57_analysis.json` | not included | — |
 | Section 4.2 and Fig. 1 panel 5, activation by repeat | values typed into the script; their result file is not included | not included | `make_teaser.py` |
@@ -126,7 +126,7 @@
 | Section 6.5, normalised output size of the heads | `diag_s2w_eps.json` | not included | — |
 | Section 2.3, detector settings (record row R3) | `r3_detector.json` | not included | — |
 | Section 3, the grader fallback (record row R6) | `r6_grader.json` | not included | — |
-| Section 4.2, upstream heads of n11 (record row T56) | `t56_analysis.json` | not included | — |
+| Section 4.2, upstream heads of n11 (record rows T56, R5-F) | `t56_analysis.json` (single-head effects), `r5f_analysis.json` (pair removals and the gate-times-value reproduction) | not included | — |
 | Section 5.1, dose and single heads at 0.8B (record row T67) | `t67_analysis.json` | not included | — |
 | Section 5.1 and 6.6, removal against truncation at 0.8B (record row T67b) | `t67b_analysis.json` | not included | — |
 | Record row HJ stage 1 (copy calibration) | `copy_choice.json` | not included | — |

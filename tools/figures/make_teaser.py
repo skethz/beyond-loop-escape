@@ -11,14 +11,14 @@ Colour by role: orange = prevention, dark = escape, light gray = base.
 
 Every number is printed in the paper (2026-11-11 13:59 UTC build):
   1  author-reported MATH-500 7.9% -> 48.1% (Sec. 1, 2.1); GPT-6 Astra answering MATH-500 itself 97.9%, our
-     measurement (Fig. 1 caption; source in the band-1 code).
+     measurement (Fig. 1 caption; conditions in the comment of the band-1 code).
   2  MATH-500, frozen protocol, 0.8B: base 8.6%, our replay of the published 50-pass edit 49.6%, base with
      cap-and-box forcing 55.4% (Sec. 3).
   4  development panel, 0.8B (Sec. 4.1, Table 1): runs that form a loop: base 90.6%, sp_p25 87.7%, sp_p50 38.1%;
      looped runs that finish: 1.3%, 46.8%, 28%. The forced row is the base with every capped run made to answer.
   5  n11 activation on a repeated random 32-token block (Sec. 4.2): +0.07 (0.04 to 0.09), -0.74, -1.72, -2.04,
-     -2.18; exact copying 95.1% -> 50.7% (Sec. 4.4). Loop share against the horizon dose (Sec. 5.1): 90.6% minus
-     5.5, 16.6, 35.2, 52.5 points; rule on MATH-500 +14.4, +13.8, +14.2 points at 2B, 4B, 9B (4B, 9B greedy; Sec. 5.4).
+     -2.18; exact copying 95.1% -> 50.7% (n11-scale) and 95.1% -> 79.9% (Horizon; Sec. 4.4). Loop share against the
+     horizon dose (Sec. 5.1): 90.6% minus 5.5, 16.6, 35.2, 52.5 points.
      Loops per 2,000 2B MATH-500 runs, base against sp4 (Sec. 6.1): period < 256: 338 -> 38; >= 1,024: 141 -> 164.
      Rule on held-out OlympiadBench, plain / both forced (Table 6): 2B +14.5 [12.5, 16.6] / +4.3 [2.8, 5.7];
      4B +5.2 [3.6, 6.7] / -0.3 [-1.4, 0.9]; 9B (4B indices) +4.6 [3.4, 6.0] / +0.5 [-0.7, 1.6].
@@ -227,8 +227,9 @@ g0 = a1 + AL + GAP
 a2 = g0 + GW + GAP
 CL = a2 + AL2 + GAP                     # left edge of the chart's tick labels
 # MATH-500 accuracy. Qwen before and after the published edit: author-reported (Sec. 1, 2.1). GPT-6 Astra answering
-# answer, provider-managed sampling, the open models' grader), measured in this project's five-way evaluation
-# author-reported, so its bar is drawn open.
+# MATH-500 itself: 97.9% (1,958 of 2,000 answers, 500 problems x 4; gpt-6-astra at max effort, one tool-free session per
+# answer, provider-managed sampling, the open models' grader), measured in this project's five-way evaluation (its
+# summary file is not in this repository); not author-reported, so its bar is drawn open.
 text(CL, y + 9.5, "MATH-500 accuracy (%): Qwen reported, Astra ours", TINY)
 RX1 = 240.0
 rb = inset(CL + 10, y + 12.5, RX1 - CL - 10, 16)
