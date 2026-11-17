@@ -1,0 +1,83 @@
+{
+ "script": "r4d_more.py --part tokens",
+ "seed": 432,
+ "n_boot": 2000,
+ "statement": "cuts mean generated tokens in plain runs by 26%, 40% and 51% (2B, 4B, 9B); matched controls change them by -13 to +1% (sections/horizon.tex, Generation cost)",
+ "rows": {
+  "2B": {
+   "decoding": "frozen sampling, n = 4",
+   "runs": {
+    "base": "s1/m500/q2b_base",
+    "rule4": "x/m500/q2b_alog_rule4",
+    "rulectl4": "x/m500/q2b_alog_rulectl4"
+   },
+   "n_rows": 2000,
+   "mean": {
+    "base": 16938.025,
+    "rule4": 12498.2785,
+    "rulectl4": 16921.8555
+   },
+   "change_rule4": [
+    -0.2621171299487396,
+    -0.28775166863082924,
+    -0.238507380509175
+   ],
+   "change_rulectl4": [
+    -0.0009546272366465214,
+    -0.019782126749116082,
+    0.01845816861713117
+   ],
+   "kind": "plain run (no forcing); length = all generated tokens"
+  },
+  "4B": {
+   "decoding": "greedy, n = 1",
+   "runs": {
+    "base": "x/g/q4b_base",
+    "rule4": "x/g/q4b_alog_rule4",
+    "rulectl4": "x/g/q4b_alog_rulectl4"
+   },
+   "n_rows": 500,
+   "mean": {
+    "base": 17918.168,
+    "rule4": 10747.986,
+    "rulectl4": 18136.704
+   },
+   "change_rule4": [
+    -0.4001626728803972,
+    -0.45722921634860547,
+    -0.3375806938425882
+   ],
+   "change_rulectl4": [
+    0.012196336143293296,
+    -0.05901228724060901,
+    0.08516692579228351
+   ],
+   "kind": "plain run (no forcing); length = all generated tokens"
+  },
+  "9B": {
+   "decoding": "greedy, n = 1",
+   "runs": {
+    "base": "x/g/q9b_base",
+    "rule4": "x/g/q9b_alog_rule4",
+    "rulectl4": "x/g/q9b_alog_rulectl4"
+   },
+   "n_rows": 500,
+   "mean": {
+    "base": 15102.82,
+    "rule4": 7392.952,
+    "rulectl4": 13085.614
+   },
+   "change_rule4": [
+    -0.5104919478613927,
+    -0.5570683469141352,
+    -0.45888607539921067
+   ],
+   "change_rulectl4": [
+    -0.13356485742397783,
+    -0.20536391614628902,
+    -0.05732599097978384
+   ],
+   "kind": "plain run (no forcing); length = all generated tokens"
+  }
+ }
+}

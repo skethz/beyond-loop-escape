@@ -1,6 +1,6 @@
 # Experiment scripts as run
 
-These are the scripts that produced the files in `results/`, kept in the form in which they were run. They are a
+These are the scripts that produced part of the files in `results/` (see `docs/reproduction.md`), kept in the form in which they were run. They are a
 record, not a library: use `loopedits/` and `tools/` for new runs.
 
 - Paths are placeholders set in `common.py` (environment variables `LOOPEDITS_MAIN` and `LOOPEDITS_RUNS`).

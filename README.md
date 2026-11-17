@@ -133,7 +133,7 @@ python tools/analyze.py --base runs/base_2b --arm runs/rule_2b_plain \
 ```
 
 The tool reports the loop share (64-token window seen a third time, checked every 32 tokens), accuracy and tokens, and
-paired differences with 95% problem-bootstrap intervals. The intervals of the paper were computed by the scripts in
+paired differences with 95% problem-bootstrap intervals. Many intervals of the paper were computed by the scripts in
 [`experiments/`](experiments/); their outputs are in [`results/`](results/).
 
 ## <a name="results"></a> Results
@@ -195,7 +195,7 @@ restored to its mean base size, and with the full-memory output scaled by 1/8.
 
 Restoring the output size undoes the whole loop reduction (share undone 1.10 [1.05, 1.14] at 0.8B, 2.83 [2.47, 3.31] at
 2B). The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
-execution token for token. The other arms ran with graph execution, and the two execution modes were not compared.
+execution token for token. The other arms ran with graph execution, and the two execution modes were compared only at 4B and 9B (record row R10: the same checkpoint run eagerly differs from its compiled run by +3.9 [0.0, 8.0] and −1.5 [−4.9, 1.9] points of loop share).
 
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
 
@@ -245,7 +245,7 @@ OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G); the
 under greedy decoding at 2B and with the heads selected on 9B, matched token cost, a limit of 65,536 tokens and the two
 intermediate decodings (R6-A to R7-C); the capped runs without a detected loop, escape writes at 4B and 9B, truncation
 against output scaling and the mild dose at 4B (R8-A to R8-D); the 0.8B editor-made edits, random same-layer head sets
-a second sampling seed and the stages of forced termination (R9-A to R9-D); and the two audit checks taken apart (R10-H). The scripts of
+a second sampling seed and the stages of forced termination (R9-A to R9-D); the two audit checks taken apart (R10-H), and the output-size restoration at 4B and 9B (R10). The scripts of
 these later tests are not in `experiments/`. [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
 [`record/experiments_record.md`](record/experiments_record.md).
 
@@ -259,7 +259,7 @@ these later tests are not in `experiments/`. [`docs/reproduction.md`](docs/repro
 |---|---|
 | <img src="figures/period.png" width="420" alt="Loop period under truncation"> | <img src="figures/transfer.png" width="420" alt="Transfer tests of the escape benefit"> |
 
-Every figure of the paper is redrawn by the scripts in [`tools/figures/`](tools/figures/) (Fig. 1, 3 and 5 from values typed into the scripts, the others from `results/`):
+Every figure of the paper is redrawn by the scripts in [`tools/figures/`](tools/figures/) (Fig. 1, 2, 3 and 5 from values typed into the scripts, Fig. 6 and 9 are schematics, the others from `results/`):
 
 ```bash
 cd tools/figures
@@ -289,7 +289,7 @@ are not evidence about the models' behaviour.
 | `configs/` | decoding protocols, forced termination, detector settings, model list |
 | `edits/` | the manifest of edits |
 | `data/` | the ids of the 512 development-set problems, in run order |
-| `experiments/` | the scripts that produced `results/`, as run |
+| `experiments/` | the scripts that produced part of `results/`, as run (see `docs/reproduction.md`) |
 | `results/` | analysis outputs behind the paper's tables and figures |
 | `record/` | every test with the predictions that held and the predictions that failed |
 | `proofs/` | Lean 4 and Rocq files |

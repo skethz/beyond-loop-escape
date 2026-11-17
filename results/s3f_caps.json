@@ -1,0 +1,169 @@
+{
+  "settings": {
+    "oly_9b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 2964.515887850467,
+      "n_rows": 2696,
+      "n_base_capped": 535,
+      "base_cb_tokens": 17221.952522255193,
+      "fixed_cap_expected_tokens": {
+        "4096": 6510.447904129544,
+        "8192": 8981.185907817584,
+        "16384": 12777.58026914201
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 14690.930637982196,
+          "matched_cap": 22009,
+          "note": "matched",
+          "expected_base_tokens": 14691.002925067103
+        }
+      }
+    },
+    "oly_4b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 2872.8170542635658,
+      "n_rows": 2696,
+      "n_base_capped": 645,
+      "base_cb_tokens": 18187.48887240356,
+      "fixed_cap_expected_tokens": {
+        "4096": 6421.555165275266,
+        "8192": 9042.42774883288,
+        "16384": 13069.612326041632
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 15631.356083086053,
+          "matched_cap": 23390,
+          "note": "matched",
+          "expected_base_tokens": 15631.534181561114
+        }
+      }
+    },
+    "oly_2b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 3512.324876237624,
+      "n_rows": 2696,
+      "n_base_capped": 1616,
+      "base_cb_tokens": 27403.31268545994,
+      "fixed_cap_expected_tokens": {
+        "4096": 7424.778164662754,
+        "8192": 10867.28771791546,
+        "16384": 16977.484664665695
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 23229.320103857568,
+          "matched_cap": 25851,
+          "note": "matched",
+          "expected_base_tokens": 23229.35077360557
+        }
+      }
+    },
+    "m500_2b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 2861.1708860759495,
+      "n_rows": 2000,
+      "n_base_capped": 632,
+      "base_cb_tokens": 17843.334,
+      "fixed_cap_expected_tokens": {
+        "4096": 6000.454069620114,
+        "8192": 8294.188601265607,
+        "16384": 12097.888104430383
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 13008.1385,
+          "matched_cap": 18634,
+          "note": "matched",
+          "expected_base_tokens": 13008.28924683547
+        },
+        "sp4": {
+          "arm_cb_tokens": 12161.6615,
+          "matched_cap": 16536,
+          "note": "matched",
+          "expected_base_tokens": 12161.889348101271
+        }
+      }
+    },
+    "m500_08": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 3100.172993492408,
+      "n_rows": 2000,
+      "n_base_capped": 1844,
+      "base_cb_tokens": 33491.874,
+      "fixed_cap_expected_tokens": {
+        "4096": 7017.0250737526485,
+        "8192": 10821.480575921847,
+        "16384": 18384.946172993732
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 24439.8395,
+          "matched_cap": 22949,
+          "note": "matched",
+          "expected_base_tokens": 24439.96208649776
+        },
+        "sp_p50": {
+          "arm_cb_tokens": 22338.7555,
+          "matched_cap": 20672,
+          "note": "matched",
+          "expected_base_tokens": 22339.429586497532
+        }
+      }
+    },
+    "m500g_9b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 947.2763157894736,
+      "n_rows": 500,
+      "n_base_capped": 152,
+      "base_cb_tokens": 15391.704,
+      "fixed_cap_expected_tokens": {
+        "4096": 4269.649421052616,
+        "8192": 6684.855342105294,
+        "16384": 10221.336578947406
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 7500.608,
+          "matched_cap": 9833,
+          "note": "matched",
+          "expected_base_tokens": 7500.848973684245
+        }
+      }
+    },
+    "m500g_4b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 1072.5238095238096,
+      "n_rows": 500,
+      "n_base_capped": 210,
+      "base_cb_tokens": 18369.94,
+      "fixed_cap_expected_tokens": {
+        "4096": 4469.6978095237955,
+        "8192": 7107.864666666655,
+        "16384": 11288.762952381
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 11088.58,
+          "matched_cap": 15953,
+          "note": "matched",
+          "expected_base_tokens": 11089.00904761909
+        }
+      }
+    }
+  },
+  "fixed_caps": [
+    4096,
+    8192,
+    16384
+  ],
+  "src_cap": 32768
+}

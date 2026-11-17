@@ -1,0 +1,62 @@
+{
+  "sizes": {
+    "0.8B": {
+      "n": 2000,
+      "plain": 0.086,
+      "cb": 0.554,
+      "D": 0.922,
+      "aR": 0.5162689804772235,
+      "loop_share_of_capped": 0.9793926247288504,
+      "acc_finished": 1.0,
+      "ceiling": 0.4680000000000001,
+      "label": "headroom persists"
+    },
+    "2B": {
+      "n": 2000,
+      "plain": 0.673,
+      "cb": 0.8905,
+      "D": 0.322,
+      "aR": 0.6785714285714286,
+      "loop_share_of_capped": 0.8183229813664596,
+      "acc_finished": 0.9911504424778761,
+      "ceiling": 0.21749999999999992,
+      "label": "shrinks"
+    },
+    "4B": {
+      "n": 2000,
+      "plain": 0.9635,
+      "cb": 0.981,
+      "D": 0.031,
+      "aR": 0.5645161290322581,
+      "loop_share_of_capped": 0.2903225806451613,
+      "acc_finished": 0.9943240454076367,
+      "ceiling": 0.01749999999999996,
+      "label": "gone"
+    },
+    "9B": {
+      "n": 2000,
+      "plain": 0.971,
+      "cb": 0.989,
+      "D": 0.023,
+      "aR": 0.782608695652174,
+      "loop_share_of_capped": 0.2608695652173913,
+      "acc_finished": 0.9938587512794268,
+      "ceiling": 0.018000000000000016,
+      "label": "gone"
+    }
+  },
+  "D_9B_minus_0.8B": [
+    -0.899,
+    0.009989874633366563
+  ],
+  "ceiling_9B_minus_0.8B": [
+    -0.45,
+    0.018673440893139624
+  ],
+  "predictions": {
+    "S1x-P1": "holds",
+    "S1x-P1_monotone": true,
+    "S1x-P2": "fails",
+    "S1x-P2_monotone": false
+  }
+}

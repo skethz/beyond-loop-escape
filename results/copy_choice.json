@@ -1,0 +1,17 @@
+{
+  "family": "t66cat",
+  "m": 4,
+  "flag": "out_of_range",
+  "calib_exact": {
+    "digits_m16": 1.0,
+    "digits_m32": 1.0,
+    "digits_m64": 1.0,
+    "digits_m128": 1.0,
+    "digits_m256": 1.0,
+    "t66cat_m4": 1.0,
+    "t66cat_m8": 1.0,
+    "t66cat_m16": 1.0,
+    "t66cat_m32": 1.0,
+    "t66cat_m64": 1.0
+  }
+}

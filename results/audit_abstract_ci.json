@@ -1,0 +1,56 @@
+{
+  "2b": {
+    "n_problems": 500,
+    "runs": {
+      "base": "s1/m500/q2b_base",
+      "rule": "x/m500/q2b_alog_rule4",
+      "ctl": "x/m500/q2b_alog_rulectl4"
+    },
+    "rule_minus_ctl_acc": [
+      0.147,
+      0.1225,
+      0.1725
+    ],
+    "rule_minus_ctl_L": [
+      -0.136,
+      -0.1590125,
+      -0.113
+    ]
+  },
+  "4b": {
+    "n_problems": 500,
+    "runs": {
+      "base": "x/g/q4b_base",
+      "rule": "x/g/q4b_alog_rule4",
+      "ctl": "x/g/q4b_alog_rulectl4"
+    },
+    "rule_minus_ctl_acc": [
+      0.158,
+      0.116,
+      0.202
+    ],
+    "rule_minus_ctl_L": [
+      -0.23,
+      -0.276,
+      -0.182
+    ]
+  },
+  "9b": {
+    "n_problems": 500,
+    "runs": {
+      "base": "x/g/q9b_base",
+      "rule": "x/g/q9b_alog_rule4",
+      "ctl": "x/g/q9b_alog_rulectl4"
+    },
+    "rule_minus_ctl_acc": [
+      0.072,
+      0.036,
+      0.11
+    ],
+    "rule_minus_ctl_L": [
+      -0.154,
+      -0.196,
+      -0.112
+    ]
+  }
+}

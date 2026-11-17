@@ -1,0 +1,1292 @@
+[
+ {
+  "statement": "Of the 20 distinct editor-made edits",
+  "where": "sections/escape.tex:110 (paragraph after the n11 rewrite)",
+  "source": "fs5_analysis.json",
+  "source_md5": "7dbb2b8585f4e36fc3e14f6021a516ea",
+  "count": 20,
+  "members": [
+   "author_p10c",
+   "author_p25c",
+   "author_p50c",
+   "cwsp_column_01",
+   "cwsp_column_02",
+   "cwsp_functional_02",
+   "cwsp_plain_01",
+   "cwsp_unit_01",
+   "cwsp_unit_02",
+   "def_guard_p10",
+   "def_plain_p10",
+   "e1_p10",
+   "e1_p25",
+   "fp32_p10",
+   "fp32_p25",
+   "fp32_p50",
+   "glm_p10",
+   "glmd_p10",
+   "sp_p25",
+   "sp_p50"
+  ],
+  "note": "FS5's copy probe set (G1's 21 editor edits without sp_p10)"
+ },
+ {
+  "statement": "eight lower exact copying, by 6 to 65 pp",
+  "where": "sections/escape.tex:110",
+  "source": "fs5_analysis.json",
+  "source_md5": "7dbb2b8585f4e36fc3e14f6021a516ea",
+  "count": 8,
+  "members": {
+   "author_p10c": -34.0,
+   "author_p50c": -7.6,
+   "cwsp_plain_01": -6.2,
+   "e1_p10": -16.0,
+   "fp32_p10": -64.6,
+   "fp32_p25": -41.7,
+   "sp_p25": -44.4,
+   "sp_p50": -15.3
+  },
+  "note": "FS5 label 'tax' (exact-copy change CI upper < 0)"
+ },
+ {
+  "statement": "none of 21 edits lowers accuracy on runs that both end unaided",
+  "where": "sections/escape.tex:20",
+  "source": "fs1u_clean.json",
+  "source_md5": "79c7d83148bf82677bbed55c4793b74c",
+  "count": 21,
+  "members": {
+   "tested": [
+    "author_p10c",
+    "author_p25c",
+    "fp32_p10",
+    "fp32_p25",
+    "sp_p25",
+    "cwsp_column_01",
+    "cwsp_column_02",
+    "cwsp_plain_01",
+    "cwsp_unit_01",
+    "def_plain_p10",
+    "def_guard_p10",
+    "glm_p10",
+    "glmd_p10",
+    "e1_p10",
+    "e1_p25",
+    "q08_alog_all4_k32",
+    "q08_alog_all4_k256",
+    "q08_p50c_only11",
+    "hu_math",
+    "n998_sm1",
+    "n998_sm2"
+   ],
+   "seen_excluded": [
+    "author_p50c",
+    "cwsp_unit_02",
+    "sp_p50",
+    "fp32_p50",
+    "cwsp_functional_02"
+   ],
+   "n_unchanged": 21
+  },
+  "note": "21 tested (5 previously seen edits excluded); the base is right on all 156 of its 2,000 samples that end within the cap (plan.md FS1u result), so the test is one-sided"
+ },
+ {
+  "statement": "On 24 edits at 0.8B",
+  "where": "sections/discussion.tex:8",
+  "source": "x4_audit.json",
+  "source_md5": "53ad25eb1823d0b6273dd6c1ea3e16e7",
+  "count": 24,
+  "members": [
+   "author_p10c",
+   "author_p25c",
+   "author_p50c",
+   "cwsp_column_01",
+   "cwsp_column_02",
+   "cwsp_functional_02",
+   "cwsp_plain_01",
+   "cwsp_unit_01",
+   "cwsp_unit_02",
+   "def_guard_p10",
+   "def_plain_p10",
+   "e1_p10",
+   "e1_p25",
+   "fp32_p10",
+   "fp32_p25",
+   "fp32_p50",
+   "glm_p10",
+   "glmd_p10",
+   "hu_math",
+   "q08_alog_rule4",
+   "q08_alog_rulectl4",
+   "sp_p10",
+   "sp_p25",
+   "sp_p50"
+  ],
+  "note": "G1's 21 editor edits, Hu et al. (hu_math), BaseRule (q08_alog_rule4), its control (q08_alog_rulectl4)"
+ },
+ {
+  "statement": "the first two checks flag 11 of the 19 that gain in plain accuracy",
+  "where": "sections/discussion.tex:8",
+  "source": "x4_audit.json",
+  "source_md5": "53ad25eb1823d0b6273dd6c1ea3e16e7",
+  "count": "11 of 19",
+  "members": {
+   "gain": [
+    "author_p10c",
+    "author_p25c",
+    "author_p50c",
+    "cwsp_column_01",
+    "cwsp_column_02",
+    "cwsp_functional_02",
+    "cwsp_plain_01",
+    "cwsp_unit_01",
+    "cwsp_unit_02",
+    "def_guard_p10",
+    "def_plain_p10",
+    "fp32_p10",
+    "fp32_p25",
+    "fp32_p50",
+    "hu_math",
+    "q08_alog_rule4",
+    "sp_p10",
+    "sp_p25",
+    "sp_p50"
+   ],
+   "flagged": [
+    "author_p10c",
+    "author_p25c",
+    "author_p50c",
+    "cwsp_column_01",
+    "cwsp_column_02",
+    "cwsp_plain_01",
+    "def_plain_p10",
+    "fp32_p10",
+    "fp32_p25",
+    "sp_p25",
+    "sp_p50"
+   ]
+  },
+  "note": ""
+ },
+ {
+  "statement": "On 15 edits labelled on held-out tasks, the two checks flag six of eight harmful ones and six of seven others",
+  "where": "sections/discussion.tex:8",
+  "source": "r3e_analysis.json",
+  "source_md5": "484cb4e101e08fd4493761ea2ced454f",
+  "count": 15,
+  "members": {
+   "flag_harm": [
+    "control-0.8B",
+    "n11-scale",
+    "R3-E dose",
+    "homolog write",
+    "BaseRule-4B",
+    "control-9B"
+   ],
+   "flag_noharm": [
+    "Horizon",
+    "n11-rewrite",
+    "Horizon-2B",
+    "BaseRule-2B",
+    "control-2B",
+    "BaseRule-9B"
+   ],
+   "noflag_harm": [
+    "BaseRule-0.8B",
+    "R3-E composite"
+   ],
+   "noflag_noharm": [
+    "control-4B"
+   ]
+  },
+  "note": "R3-E registered table (unadjusted labels; R3-D removal incomplete at registration time)"
+ },
+ {
+  "statement": "the MATH-500 change of 54 edits at 0.8B and 55 at 2B (0.8b)",
+  "where": "sections/escape.tex:20",
+  "source": "r3a_ledger.json",
+  "source_md5": "6416bd506b290a06b23c60045a07bbf3",
+  "count": 54,
+  "members": [
+   "e10/m500/q08_alog_rule_long2",
+   "e10/m500/q08_alog_rule_short2",
+   "e12/m500/q08_p50c_L15",
+   "e12/m500/q08_p50c_L19",
+   "e12/m500/q08_p50c_no11",
+   "e12/m500/q08_p50c_only11",
+   "e13/m500/q08_p50c_L15g1",
+   "e13/m500/q08_p50c_L15g2",
+   "e13/m500/q08_p50c_L15g3",
+   "e13/m500/q08_p50c_L15g4",
+   "e13/m500/q08_p50c_L15g5",
+   "e13/m500/q08_p50c_L15neg",
+   "e13/m500/q08_p50c_L15par",
+   "e13/m500/q08_p50c_L15perp",
+   "e14/m500/q08_p50c_L15g1x2",
+   "e14/m500/q08_p50c_L15g1x4",
+   "e14/m500/q08_p50c_L15g2x4",
+   "e14/m500/q08_p50c_L15parN",
+   "e14/m500/q08_p50c_L15perpN",
+   "e14/m500/q08_p50c_L15s050",
+   "e14/m500/q08_p50c_L15s069",
+   "e14/m500/q08_p50c_L15s072",
+   "e7/m500/q08_alog_rule4",
+   "e7/m500/q08_alog_rulectl4",
+   "g1/m500/author_p10c",
+   "g1/m500/author_p25c",
+   "g1/m500/cwsp_column_01",
+   "g1/m500/cwsp_column_02",
+   "g1/m500/cwsp_functional_02",
+   "g1/m500/cwsp_plain_01",
+   "g1/m500/cwsp_unit_01",
+   "g1/m500/cwsp_unit_02",
+   "g1/m500/def_guard_p10",
+   "g1/m500/def_plain_p10",
+   "g1/m500/fp32_p10",
+   "g1/m500/fp32_p25",
+   "g1/m500/glm_p10",
+   "g1/m500/glmd_p10",
+   "g1/m500/sp_p10",
+   "g2b/m500/hu_math",
+   "m500/author_p50c",
+   "m500/combo_sp_p10__sp_p50",
+   "m500/e1_p10",
+   "m500/e1_p25",
+   "m500/sp_p25",
+   "m500/sp_p50",
+   "p1b/m500/fp32_p50",
+   "ts/m500/q08_alog_all4_k256",
+   "ts/m500/q08_alog_all4_k32",
+   "ts/m500/q08_spout000",
+   "ts/m500/q08_spout0125",
+   "ts/m500/q08_spout025",
+   "ts/m500/q08_spout050",
+   "ts/m500/q08_spout075"
+  ],
+  "note": "FS3 populations (R3-A residual asserted equal to FS3); runs, several per checkpoint where they exist"
+ },
+ {
+  "statement": "the MATH-500 change of 54 edits at 0.8B and 55 at 2B (2b)",
+  "where": "sections/escape.tex:20",
+  "source": "r3a_ledger.json",
+  "source_md5": "6416bd506b290a06b23c60045a07bbf3",
+  "count": 55,
+  "members": [
+   "ds/m500/q2b_ds_rule4",
+   "e10/m500/q2b_alog_rule_long2",
+   "e10/m500/q2b_alog_rule_short2",
+   "e3/2b/long4",
+   "e3/2b/rand00",
+   "e3/2b/rand01",
+   "e3/2b/rand02",
+   "e3/2b/rand03",
+   "e3/2b/rand04",
+   "e3/2b/rand05",
+   "e3/2b/rand06",
+   "e3/2b/rand07",
+   "e3/2b/rand08",
+   "e3/2b/rand09",
+   "e3/2b/rand10",
+   "e3/2b/rand11",
+   "e3/2b/rand12",
+   "e3/2b/rand13",
+   "e3/2b/rand14",
+   "e3/2b/rand15",
+   "e3/2b/rand16",
+   "e3/2b/rand17",
+   "e3/2b/rand18",
+   "es/m500/q2b_es_best",
+   "f1/m500/q2b_alog_ctl_inv16",
+   "f1/m500/q2b_alog_inv16",
+   "f1/m500/q2b_alog_k256",
+   "f1/m500/q2b_alog_k32",
+   "fp/m500/q2b_alog_k2",
+   "fp/m500/q2b_alog_k4",
+   "fp/m500/q2b_alog_k8",
+   "hy/m500/q2b_attnrule4",
+   "hy/m500/q2b_attnrulectl4",
+   "hy/m500/q2b_gdnabl4",
+   "hy/m500/q2b_gdnablctl4",
+   "p2a/m500/2b_b2",
+   "p2a/m500/2b_b3",
+   "p2a/m500/2b_b4",
+   "p2a/m500/2b_b5",
+   "s1o/m500/q2b_ctlout000",
+   "s1o/m500/q2b_spout000",
+   "s1o/m500/q2b_spout0125",
+   "s1o/m500/q2b_spout025",
+   "s1o/m500/q2b_spout050",
+   "s1o/m500/q2b_spout075",
+   "s3b/m500/q2b_alog_ctl4",
+   "s3b/m500/q2b_alog_sp4",
+   "t83/m500/q2b_col_hom",
+   "t83/m500/q2b_col_hom_s-24",
+   "t92/m500/q2b_col_r1_s-24",
+   "t92/m500/q2b_col_r3_s-24",
+   "t98/m500/q2b_t98_high_L12n740",
+   "t98/m500/q2b_t98_mid_L12n3617",
+   "x/m500/q2b_alog_rule4",
+   "x/m500/q2b_alog_rulectl4"
+  ],
+  "note": "FS3 populations (R3-A residual asserted equal to FS3); runs, several per checkpoint where they exist"
+ },
+ {
+  "statement": "a capped loop is right in at most 1.1% of runs in 30 of 32 arms",
+  "where": "sections/escape.tex:20",
+  "source": "r3a_ledger.json",
+  "source_md5": "6416bd506b290a06b23c60045a07bbf3",
+  "count": "29 of 32",
+  "members": {
+   "at_most_1.1": {
+    "0.8b_math500|base": 0.89,
+    "0.8b_math500|n11-scale": 0.23,
+    "0.8b_math500|n11-rewrite": 0.65,
+    "0.8b_math500|Pub-50": 0.0,
+    "0.8b_math500|Horizon": 0.88,
+    "0.8b_math500|BaseRule": 0.34,
+    "0.8b_math500|control": 0.32,
+    "0.8b_olympiad|base": 0.04,
+    "0.8b_olympiad|Pub-50": 0.09,
+    "0.8b_olympiad|Horizon": 0.12,
+    "0.8b_olympiad|BaseRule": 0.05,
+    "0.8b_olympiad|control": 0.0,
+    "2b_math500|base": 0.38,
+    "2b_math500|Horizon-2B": 0.0,
+    "2b_math500|BaseRule": 0.92,
+    "2b_math500|control": 0.55,
+    "2b_olympiad|base": 0.0,
+    "2b_olympiad|Horizon-2B": 0.0,
+    "2b_olympiad|BaseRule": 0.0,
+    "2b_olympiad|control": 0.0,
+    "4b_math500_frozen|base": 0.0,
+    "4b_math500_frozen|BaseRule": 0.0,
+    "4b_olympiad|base": 0.0,
+    "4b_olympiad|BaseRule": 0.0,
+    "9b_math500_frozen|base": 0.0,
+    "9b_math500_frozen|BaseRule": 0.0,
+    "9b_math500_frozen|control": 0.0,
+    "9b_olympiad|BaseRule": 0.0,
+    "9b_olympiad|control": 0.0
+   },
+   "others": {
+    "4b_math500_frozen|control": 3.85,
+    "4b_olympiad|control": 2.83,
+    "9b_olympiad|base": 1.11
+   }
+  },
+  "note": "frozen-sampling arm-settings of the R3-A ledger, bases included; share correct among looped-and-capped runs (L1K1)"
+ },
+ {
+  "statement": "Over all 17 settings with a forced base, no plain run of 228 edited arms exceeds its forced base",
+  "where": "sections/escape.tex:235",
+  "source": "hb_analysis.json",
+  "source_md5": "3d4f90d98e3d6b50d16169ab8c1da6c1",
+  "count": "172 arms in 16 settings",
+  "members": {
+   "falcon-h1-tiny-r-90m|math500|n=4|pp=1.5": [
+    "m2/m500/fh1r_90m_rule4",
+    "m2/m500/fh1r_90m_rulectl4",
+    "m2b/m500/fh1r_90m_long4",
+    "m2b/m500/fh1r_90m_long4ctl",
+    "m2c/m500/fh1r_90m_all_k16",
+    "m2c/m500/fh1r_90m_all_k256",
+    "m2c/m500/fh1r_90m_all_k4096",
+    "m2d/m500/fh1r_90m_out16",
+    "m2d/m500/fh1r_90m_out16ctl",
+    "m2d/m500/fh1r_90m_out4",
+    "m2d/m500/fh1r_90m_out4ctl",
+    "m2d/m500/fh1r_90m_out64",
+    "m2d/m500/fh1r_90m_out64ctl"
+   ],
+   "qwen3.5-0.8b|math500|n=4|pp=1.5": [
+    "m500/t09_author_p50c",
+    "m500/t09_sp_p50"
+   ],
+   "qwen3.5-0.8b|minerva|n=4|pp=1.5": [
+    "fs6b/minerva/author_p50c",
+    "fs6b/minerva/hu_math",
+    "fs6b/minerva/q08_alog_rule4",
+    "fs6b/minerva/q08_alog_rulectl4",
+    "fs6b/minerva/sp_p50"
+   ],
+   "qwen3.5-0.8b|olympiad|n=4|pp=1.5": [
+    "e11/olympiad/q08_alog_rule4",
+    "e11/olympiad/q08_alog_rulectl4",
+    "e11/olympiad/sp_p50",
+    "fs6/olympiad/author_p50c",
+    "fs6/olympiad/hu_math"
+   ],
+   "qwen3.5-27b|olympiad|n=4|pp=1.5": [
+    "s27/olympiad/q27b_alog_rule4"
+   ],
+   "qwen3.5-2b|math500|n=4|pp=1.5": [
+    "ds/m500/q2b_ds_rule4",
+    "e10/m500/q2b_alog_rule_long2",
+    "e10/m500/q2b_alog_rule_short2",
+    "e3/2b/long4",
+    "e3/2b/rand00",
+    "e3/2b/rand01",
+    "e3/2b/rand02",
+    "e3/2b/rand03",
+    "e3/2b/rand04",
+    "e3/2b/rand05",
+    "e3/2b/rand06",
+    "e3/2b/rand07",
+    "e3/2b/rand08",
+    "e3/2b/rand09",
+    "e3/2b/rand10",
+    "e3/2b/rand11",
+    "e3/2b/rand12",
+    "e3/2b/rand13",
+    "e3/2b/rand14",
+    "e3/2b/rand15",
+    "e3/2b/rand16",
+    "e3/2b/rand17",
+    "e3/2b/rand18",
+    "es/m500/q2b_es_best",
+    "f1/m500/q2b_alog_ctl_inv16",
+    "f1/m500/q2b_alog_inv16",
+    "f1/m500/q2b_alog_k256",
+    "f1/m500/q2b_alog_k32",
+    "fp/m500/q2b_alog_k2",
+    "fp/m500/q2b_alog_k4",
+    "fp/m500/q2b_alog_k8",
+    "hy/m500/q2b_attnrule4",
+    "hy/m500/q2b_attnrulectl4",
+    "hy/m500/q2b_gdnabl4",
+    "hy/m500/q2b_gdnablctl4",
+    "p2a/m500/2b_b2",
+    "p2a/m500/2b_b3",
+    "p2a/m500/2b_b4",
+    "p2a/m500/2b_b5",
+    "p2b/m500/q2b_restore",
+    "s1o/m500/q2b_ctlout000",
+    "s1o/m500/q2b_spout000",
+    "s1o/m500/q2b_spout0125",
+    "s1o/m500/q2b_spout025",
+    "s1o/m500/q2b_spout050",
+    "s1o/m500/q2b_spout075",
+    "s3b/m500/q2b_alog_ctl4",
+    "t83/m500/q2b_col_hom",
+    "t83/m500/q2b_col_hom_s-24",
+    "t92/m500/q2b_col_r1_s-24",
+    "t92/m500/q2b_col_r3_s-24",
+    "t98/m500/q2b_t98_high_L12n740",
+    "t98/m500/q2b_t98_mid_L12n3617",
+    "x/m500/q2b_alog_rule4",
+    "x/m500/q2b_alog_rulectl4"
+   ],
+   "qwen3.5-2b|minerva|n=4|pp=1.5": [
+    "p2a/minerva/q2b_alog_rule4",
+    "p2a/minerva/q2b_alog_rulectl4"
+   ],
+   "qwen3.5-2b|olympiad|n=4|pp=1.5": [
+    "e6/olympiad/q2b_alog_ctl4",
+    "e6/olympiad/q2b_alog_rulectl4",
+    "fs8/olympiad/p2a_2b_b2",
+    "fs8/olympiad/p2a_2b_b3",
+    "fs8/olympiad/p2a_2b_b4",
+    "fs8/olympiad/p2a_2b_b5",
+    "h1/olympiad/q2b_alog_rule4",
+    "h1/olympiad/q2b_alog_sp4",
+    "t97/olympiad/q2b_col_hom_s-24",
+    "t97/olympiad/q2b_col_r3_s-24"
+   ],
+   "qwen3.5-4b|math500|n=1|pp=0.0": [
+    "ds/g/q4b_ds_rule4",
+    "e3/4b/long4",
+    "e3/4b/rand00",
+    "e3/4b/rand01",
+    "e3/4b/rand02",
+    "e3/4b/rand03",
+    "e3/4b/rand04",
+    "e3/4b/rand05",
+    "e3/4b/rand06",
+    "e3/4b/rand07",
+    "e3/4b/rand08",
+    "e3/4b/rand09",
+    "e3/4b/rand10",
+    "e3/4b/rand11",
+    "e3/4b/rand12",
+    "e3/4b/rand13",
+    "e3/4b/rand14",
+    "e3/4b/rand15",
+    "e3/4b/rand16",
+    "e3/4b/rand17",
+    "e3/4b/rand18",
+    "e9/g/q4b_alog_early2",
+    "e9/g/q4b_alog_late2",
+    "e9/g/q4b_alog_s_L17H6",
+    "e9/g/q4b_alog_s_L21H7",
+    "e9/g/q4b_alog_s_L2H23",
+    "e9/g/q4b_alog_s_L4H9",
+    "p2a/g/4b_b5",
+    "ts/g/q4b_alog_rule4_k256",
+    "ts/g/q4b_alog_rule4_k32",
+    "ts/g/q4b_rout000",
+    "ts/g/q4b_rout0125",
+    "ts/g/q4b_rout025",
+    "ts/g/q4b_rout050",
+    "ts/g/q4b_rout075",
+    "x/g/q4b_alog_rule4",
+    "x/g/q4b_alog_rulectl4",
+    "x/g/q4b_col_hom"
+   ],
+   "qwen3.5-4b|math500|n=4|pp=1.5": [
+    "e4c/m500/q4b_alog_rule4",
+    "e4c/m500/q4b_alog_rulectl4"
+   ],
+   "qwen3.5-4b|minerva|n=4|pp=1.5": [
+    "p2a/minerva/q4b_alog_rule4",
+    "p2a/minerva/q4b_alog_rulectl4"
+   ],
+   "qwen3.5-4b|olympiad|n=4|pp=1.5": [
+    "fs8/olympiad/p2a_4b_b5",
+    "h1/olympiad/q4b_alog_rule4",
+    "h1/olympiad/q4b_alog_rulectl4",
+    "n9/olympiad/q4b_e3_long4"
+   ],
+   "qwen3.5-9b|math500|n=1|pp=0.0": [
+    "e3/9b/long4",
+    "e3/9b/rand00",
+    "e3/9b/rand01",
+    "e3/9b/rand02",
+    "e3/9b/rand03",
+    "e3/9b/rand04",
+    "e3/9b/rand05",
+    "e3/9b/rand06",
+    "e3/9b/rand07",
+    "e3/9b/rand08",
+    "e3/9b/rand09",
+    "e3/9b/rand10",
+    "e3/9b/rand11",
+    "e3/9b/rand12",
+    "e3/9b/rand13",
+    "e3/9b/rand14",
+    "e3/9b/rand15",
+    "e3/9b/rand16",
+    "e3/9b/rand17",
+    "e3/9b/rand18",
+    "n9/g/q9b_n9_rule4",
+    "n9/g/q9b_n9_rulectl4",
+    "x/g/q9b_alog_rule4",
+    "x/g/q9b_alog_rulectl4"
+   ],
+   "qwen3.5-9b|math500|n=4|pp=1.5": [
+    "e4c/m500/q9b_alog_rule4",
+    "e4c/m500/q9b_alog_rulectl4"
+   ],
+   "qwen3.5-9b|minerva|n=4|pp=1.5": [
+    "p2a/minerva/q9b_alog_rule4",
+    "p2a/minerva/q9b_alog_rulectl4"
+   ],
+   "qwen3.5-9b|olympiad|n=4|pp=1.5": [
+    "h1/olympiad/q9b_alog_rule4",
+    "h1/olympiad/q9b_alog_rulectl4",
+    "n9/olympiad/q9b_e3_long4",
+    "n9/olympiad/q9b_n9_rule4",
+    "n9/olympiad/q9b_n9_rulectl4"
+   ]
+  },
+  "note": "HB-1 holds; violations 0"
+ },
+ {
+  "statement": "Of 28 batches ... 23 gain and two harm; with eight earlier selections (36 sets) ...; screen accepts 30 of the 31 gaining sets",
+  "where": "sections/horizon.tex:170",
+  "source": "r3b_2b_analysis.json",
+  "source_md5": "5e7f95a941a64e6df9921686bdd0c717",
+  "count": {
+   "sets": 36,
+   "batches": 28,
+   "batch_readings": {
+    "gain": 23,
+    "harm": 2,
+    "no effect": 3
+   },
+   "set_readings": {
+    "gain": 31,
+    "harm": 2,
+    "no effect": 3
+   },
+   "cb_readings": {
+    "below": 13,
+    "beyond": 9,
+    "not distinguishable": 14
+   },
+   "with_L12H12": {
+    "gain": 30,
+    "harm": 0,
+    "no effect": 0
+   },
+   "without_L12H12": {
+    "gain": 1,
+    "harm": 2,
+    "no effect": 3
+   },
+   "accepted_gain": 30,
+   "accepted_other": 0
+  },
+  "members": {
+   "k16_b01": {
+    "heads": [
+     "L16H10",
+     "L10H3",
+     "L12H12",
+     "L5H3"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "k16_b02": {
+    "heads": [
+     "L14H9",
+     "L12H12",
+     "L17H15",
+     "L20H6"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k16_b03": {
+    "heads": [
+     "L12H15",
+     "L9H4",
+     "L10H5",
+     "L21H0"
+    ],
+    "status": "new",
+    "has_L12H12": false,
+    "reading": "harm",
+    "cb_reading": "below",
+    "accept": false
+   },
+   "k16_b04": {
+    "heads": [
+     "L13H4",
+     "L1H13",
+     "L13H14",
+     "L12H12"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k16_b05": {
+    "heads": [
+     "L17H9",
+     "L9H8",
+     "L14H9",
+     "L12H12"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k16_b06": {
+    "heads": [
+     "L14H9",
+     "L10H10",
+     "L5H7",
+     "L4H14"
+    ],
+    "status": "new",
+    "has_L12H12": false,
+    "reading": "no effect",
+    "cb_reading": "below",
+    "accept": false
+   },
+   "k16_b07": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L9H7",
+     "L16H10"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "k16_b08": {
+    "heads": [
+     "L0H4",
+     "L17H0",
+     "L12H12",
+     "L5H11"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "k16_b09": {
+    "heads": [
+     "L10H11",
+     "L12H12",
+     "L4H11",
+     "L6H3"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": false
+   },
+   "k16_b10": {
+    "heads": [
+     "L16H10",
+     "L12H12",
+     "L1H7",
+     "L13H13"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "k32_b01": {
+    "heads": [
+     "L17H9",
+     "L10H15",
+     "L14H9",
+     "L6H15"
+    ],
+    "status": "new",
+    "has_L12H12": false,
+    "reading": "no effect",
+    "cb_reading": "not distinguishable",
+    "accept": false
+   },
+   "k32_b02": {
+    "heads": [
+     "L14H9",
+     "L12H12",
+     "L18H6",
+     "L4H11"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b03": {
+    "heads": [
+     "L1H7",
+     "L18H0",
+     "L0H6",
+     "L10H3"
+    ],
+    "status": "new",
+    "has_L12H12": false,
+    "reading": "harm",
+    "cb_reading": "below",
+    "accept": false
+   },
+   "k32_b04": {
+    "heads": [
+     "L17H9",
+     "L12H12",
+     "L14H9",
+     "L20H15"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b05": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L21H0",
+     "L17H15"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k32_b06": {
+    "heads": [
+     "L12H12",
+     "L17H15",
+     "L16H9",
+     "L21H4"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b07": {
+    "heads": [
+     "L18H0",
+     "L12H12",
+     "L1H3",
+     "L17H0"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k32_b08": {
+    "heads": [
+     "L16H10",
+     "L14H9",
+     "L5H9",
+     "L4H11"
+    ],
+    "status": "new",
+    "has_L12H12": false,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "k32_b09": {
+    "heads": [
+     "L12H12",
+     "L14H9",
+     "L17H10",
+     "L14H7"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b10": {
+    "heads": [
+     "L17H9",
+     "L12H12",
+     "L16H5",
+     "L21H4"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k64_b01": {
+    "heads": [
+     "L14H9",
+     "L16H10",
+     "L17H0",
+     "L20H4"
+    ],
+    "status": "new",
+    "has_L12H12": false,
+    "reading": "no effect",
+    "cb_reading": "below",
+    "accept": false
+   },
+   "k64_b02": {
+    "heads": [
+     "L12H12",
+     "L16H10",
+     "L4H11",
+     "L1H14"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "k64_b03": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L17H1",
+     "L2H15"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k64_b04": {
+    "heads": [
+     "L12H12",
+     "L14H1",
+     "L13H12",
+     "L4H11"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k64_b05": {
+    "heads": [
+     "L12H12",
+     "L6H8",
+     "L8H8",
+     "L4H11"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "k64_b06": {
+    "heads": [
+     "L14H9",
+     "L12H12",
+     "L1H7",
+     "L17H6"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k64_b07": {
+    "heads": [
+     "L17H9",
+     "L12H12",
+     "L5H14",
+     "L21H4"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k64_b08": {
+    "heads": [
+     "L4H11",
+     "L12H12",
+     "L13H13",
+     "L14H15"
+    ],
+    "status": "existing",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "full": {
+    "heads": [
+     "L12H12",
+     "L14H9",
+     "L4H11",
+     "L16H10"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "top2": {
+    "heads": [
+     "L12H12",
+     "L14H9"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "top8": {
+    "heads": [
+     "L12H12",
+     "L14H9",
+     "L4H11",
+     "L16H10",
+     "L21H4",
+     "L16H9",
+     "L17H10",
+     "L14H2"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "w_on32_c1024": {
+    "heads": [
+     "L12H12",
+     "L14H9",
+     "L16H9",
+     "L21H4"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "w_on32_c512": {
+    "heads": [
+     "L12H12",
+     "L14H9",
+     "L16H9",
+     "L4H11"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "w_on64_c512": {
+    "heads": [
+     "L12H12",
+     "L14H9",
+     "L4H11",
+     "L8H9"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "w_on128_c1024": {
+    "heads": [
+     "L12H12",
+     "L16H10",
+     "L21H4",
+     "L4H11"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   },
+   "w_on128_c512": {
+    "heads": [
+     "L12H12",
+     "L8H9",
+     "L16H10",
+     "L4H11"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "below",
+    "accept": true
+   }
+  },
+  "note": ""
+ },
+ {
+  "statement": "At 0.8B all 12 sets gain",
+  "where": "sections/horizon.tex:170",
+  "source": "r3b_08b_analysis.json",
+  "source_md5": "937d37c734c56e9ff8c917b160585306",
+  "count": {
+   "sets": 12,
+   "batches": 11,
+   "batch_readings": {
+    "gain": 11
+   },
+   "set_readings": {
+    "gain": 12
+   },
+   "cb_readings": {
+    "beyond": 11,
+    "not distinguishable": 1
+   },
+   "with_L12H12": {
+    "gain": 12,
+    "harm": 0,
+    "no effect": 0
+   },
+   "without_L12H12": {
+    "gain": 0,
+    "harm": 0,
+    "no effect": 0
+   },
+   "accepted_gain": 12,
+   "accepted_other": 0
+  },
+  "members": {
+   "k16_b01": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L4H6",
+     "L4H12"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k16_b02": {
+    "heads": [
+     "L4H11",
+     "L12H12",
+     "L5H5",
+     "L4H6"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k16_b03": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L5H5",
+     "L1H10"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k16_b04": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L1H12",
+     "L5H5"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "not distinguishable",
+    "accept": true
+   },
+   "k16_b05": {
+    "heads": [
+     "L12H12",
+     "L16H10",
+     "L4H11",
+     "L2H14"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b01": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L1H14",
+     "L2H5"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b02": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L8H9",
+     "L10H9"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b03": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L16H9",
+     "L4H6"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k32_b04": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L5H5",
+     "L2H5"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k64_b01": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L5H5",
+     "L9H15"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "k64_b05": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L14H7",
+     "L6H6"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   },
+   "full": {
+    "heads": [
+     "L12H12",
+     "L4H11",
+     "L5H5",
+     "L16H9"
+    ],
+    "status": "new",
+    "has_L12H12": true,
+    "reading": "gain",
+    "cb_reading": "beyond",
+    "accept": true
+   }
+  },
+  "note": ""
+ }
+]

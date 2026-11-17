@@ -148,8 +148,8 @@ def fig_published():
     clean(a, "x"); bare_y(a)
 
     rows = [("editor's direction × 0.5", [e14["s050"]], INK),
-            ("part in marker span, full size", [e14["parN"]], GRAY),
-            ("part outside the span, full size", [e14["perpN"]], GRAY),
+            ("part in Pub-10 directions", [e14["parN"]], GRAY),
+            ("the remainder", [e14["perpN"]], GRAY),
             ("reversed", [e13["neg"]], GRAY),
             ("random (5 directions)", [e13[f"g{i}"] for i in range(1, 6)], G50),
             ("random × 4 (2 directions)", [e14["g1x4"], e14["g2x4"]], G50)]
