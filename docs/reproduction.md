@@ -22,12 +22,12 @@
 | Fig. 2 (detector, forced termination) | schematic; three accuracies from `r8_forcing.json` (0.8B MATH-500) | — | `paper_figs2.py` (`fig_measure`) |
 | Table 1 (names; runs that loop and loops that end); Section 4.1, accuracy where the edit finishes and the forced base answers (`classes/*/both_fin`) | `posthoc_ci_panel.json` (`classes`) | not included | — |
 | Fig. 3 (copy tax) | values entered in the script, from `t66_analysis.json`, `s6_analysis.json`, `g3_analysis.json`, `e4a_analysis.json` and `s_analysis.json` | not included | `paper_figs2.py` (`fig_tax`) |
-| Fig. 4 (parts of Pub-50) | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
+| Fig. 4 (parts of Pub-50); Section 4.6 | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
 | Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `hb_analysis.json`, `h1_analysis.json`, `r3a_ledger.json`, `fs_analysis.json`, `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | `h1_analyze.py`, `x_analyze.py` (the others not included) | `paper_figs2.py` (`fig_transfer`) |
 | Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences; also Section 5.3, late loss on long texts, record row F2; and Section 5.4, the four heads BaseRule selects at 0.8B and 2B, key `F3`, record row F3) | `fp_analyze.py` (first file); `f_analysis.json`: not included (the head scores behind its key `F3` are computed by `f3_rule.py`) | — |
 | Fig. 6 (BaseRule) | schematic | — (the selection it depicts is computed by `f3_rule.py`) | `paper_figs.py` (`fig_method_rule_col`) |
 | Section 5.2, the forced result of Horizon-2B on MATH-500 (`e3_analysis.json`; record row E2b); Fig. 7, Table 5 (BaseRule on MATH-500) and Section 5.4, Result; Section 5.4, which heads carry the effect (`e91011_analysis.json`; record rows E9, E10) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json`, `s4g_analysis.json` (forced values at 4B and 9B; record row S4g) | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` (`s4g_analysis.json`: not included) | `paper_figs.py` (`fig_rule_null`) |
-| Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
+| Fig. 8 (loop period); Section 6.1 | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
 | Fig. 9 (probe design) | schematic | — | `paper_figs2.py` (`fig_probes`) |
 | Fig. 13 (local probes); Sections 6.2 to 6.5 | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_local`) |
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
@@ -235,8 +235,13 @@ states the question, the samples and the outcome. Paths inside the result files 
 - The registrations and run logs of the tests, from which the record takes the set-up counts and settings it quotes.
 - The greedy generation script used at 4B and 9B, one GPU model loader and the module `qwen_math_evaluate.py` that
   `math500.py`, `mathset.py` and `common.py` import (ours: it holds the frozen protocol's sampling settings and loads
-  `mathqa.py`; `tools/generate.py` with `configs/frozen.json` applies the same protocol; see `experiments/README.md`);
+  `mathqa.py`; `tools/generate.py` applies the same protocol through `loopedits/decoding.py` (`configs/frozen.json` lists the settings); see `experiments/README.md`);
   the scripts and the result files of the rows of Section 2 whose third or second cell says so (among the scripts, those of the later
   tests listed in the README); the proof files of the four-cell split of FS1 (record row FS3b; the finish-share
   identity itself is proved in `proofs/`, file LoopMediation); and the summary file of the editor model's own MATH-500
   accuracy in Fig. 1 (`tools/figures/make_teaser.py`).
+- Inputs that included scripts read and that no included script writes, other than weights, data and raw generations:
+  the attention sums `attn.npz` read by `fp8_analyze.py` (written by `fp8_attn.py`), the list of the copy heads in
+  `runs/fp7/rule/run.json` and the build of the checkpoints without those heads (`fp7_analyze.py`, `fp8_analyze.py`),
+  and the arm list `jobs/e3_arms.json` read by `e3_arm.py`; and the forcing scripts `cb2.py` and `cbg.py` that
+  docstrings name (`cb3.py`, which is included, extends `cb2.py`; `cbg.py` is the variant for greedy runs).
