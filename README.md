@@ -195,7 +195,8 @@ restored to its mean base size, and with the full-memory output scaled by 1/8.
 
 Restoring the output size undoes the whole loop reduction (share undone 1.10 [1.05, 1.14] at 0.8B, 2.83 [2.47, 3.31] at
 2B); at BaseRule's heads at 4B and 9B (greedy OlympiadBench, record row R10) it undoes 0.29 [−0.53, 0.87] and
-0.36 [0.20, 0.51] of it. The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
+0.36 [0.20, 0.51] of it, and with the output held at its mean base size the divisor 4096 still removes 7.4 [3.3, 11.7] and
+13.6 [9.2, 18.0] points more loops than the divisor 1 (2B: −2.8 [−5.8, 0.1]; record row R11). The restored runs use eager execution with a forward hook; a hook that changes nothing reproduces unhooked eager
 execution token for token. The other arms ran with graph execution, and the two execution modes were compared only at 4B and 9B (record row R10: the same checkpoint run eagerly differs from its compiled run by +3.9 [0.0, 8.0] and −1.5 [−4.9, 1.9] points of loop share).
 
 ### Held-out OlympiadBench (frozen protocol, 2,696 samples per arm)
@@ -287,7 +288,7 @@ are not evidence about the models' behaviour.
 |---|---|
 | `loopedits/` | loop detector, edit operations, BaseRule, decoding and forced termination, statistics |
 | `tools/` | command-line tools: apply an edit, select heads, generate, force, analyse; figure scripts |
-| `configs/` | decoding protocols, forced termination, detector settings, model list |
+| `configs/` | decoding protocols, forced termination, detector settings, list of the Qwen3.5 and Gemma models (the models of the limit tests of Section 4.7 are named in record rows S27, S36, S38, M2, OH) |
 | `edits/` | the manifest of edits |
 | `data/` | the ids of the 512 development-set problems, in run order |
 | `experiments/` | the scripts that produced part of `results/`, as run (see `docs/reproduction.md`) |
