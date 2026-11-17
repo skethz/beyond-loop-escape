@@ -67,7 +67,7 @@
 | Record row S2w | `s2w_analysis.json` | not included | — |
 | Record row S4g | `s4g_analysis.json` | not included | — |
 | Section 5.3, the earlier integrity battery (record row S5c) | `s5c_analysis.json` | not included | — |
-| Record row S7 | `s7_analysis.json` | not included | — |
+| Section 4.4, the layer-15 write's input as a loop detector (record row S7) | `s7_analysis.json` | not included | — |
 | Section 7, runs continued to 65,536 tokens: 0.8B and 2B MATH-500, 4B and 9B OlympiadBench (record row CX) | `cx_analysis_stage1.json` | not included | — |
 | Section 4.7, writes to a 9B neuron (record row HJ stage 2) | `hj_analysis.json` | not included | — |
 | Section 4.7, four edits on bases with less headroom (record row HS) | `hs_analysis.json` | not included | — |
@@ -85,17 +85,17 @@
 | Section 5.4, specificity of the head choice: batches at 4B (record row R4-C 4B) | `r4c_4b_analysis.json` | not included | — |
 | Section 5.4, specificity of the head choice: batches at 9B (record row R4-C 9B) | `r4c_9b_analysis.json` | not included | — |
 | Section 2.3, detector settings (`r4d_detector.json`); record row R4-D | `r4d_detector.json`, `r4d_tail.json` | not included | — |
-| Record row R4-E(i) | `r4e1_analysis.json` | not included | — |
+| Section 4.4, copy cost of the random directions written to neuron 11 (record row R4-E(i)) | `r4e1_analysis.json` | not included | — |
 | Section 5.4, heads selected by zeroing the output instead of erasing the memory (record row R4-E(ii)) | `r4e2_analysis.json` | not included | — |
 | Section 7, runs continued to 65,536 tokens: 0.8B and 2B OlympiadBench (record row R4-E(iii)) | `r4e3_analysis.json` | not included | — |
 | Section 9, four edits dosed by an editor who knows the checks (record row R4-F) | `r4f_analysis.json` | not included | — |
 | Section 4.7, Qwen3.6-27B (record row S36) | `s36_analysis.json` | not included | — |
 | Section 4.7, further Qwen3.6-27B runs (record row S36C) | `s36c_minerva.json`, `s36c_olympiad_s1.json`, `s36cx_analysis.json`, `s36c_uuflip_olympiad_s1.json`, `s36c_uuflip_minerva.json` | not included | — |
-| Record row X1 | `x1_analysis.json` | not included | — |
+| Section 5.4, generation cost: a repetition penalty and no-repeat 32-grams on the base (record row X1) | `x1_analysis.json` | not included | — |
 | Record row X2b | `x2b_analysis.json` | not included | — |
 | Section 9, public edits by other editors (record row XA) | `xa_analysis.json` | not included | — |
 | Section 6.6, capped runs without a detected loop after attention-head removal; record row R3-A | `r3a_ledger.json` | not included | — |
-| Record row XT | `xt_analysis.json` | not included | — |
+| Section 5.4, generation cost: the base with thinking off (record row XT) | `xt_analysis.json` | not included | — |
 | Section 9, three further runs of our editor (record row AG3, editor trials) | `ag3_analysis.json` | not included | — |
 | Section 6.5, restoration on truncated control heads at 2B (record row R5-A) | `r5a_analysis.json` | not included | — |
 | Section 4.3, the same write through three other layer-19 neurons (record row R5-D) | `r5d_analysis.json` | not included | — |
@@ -111,17 +111,17 @@
 | Section 4.7 and Appendix B (record row R8-B) | `r8_B.json` | not included | — |
 | Section 6.6, truncation against output scaling on OlympiadBench at 2B (record row R8-C) | `r8_C.json` | not included | — |
 | Section 5.3, the divisor 32 on OlympiadBench at 4B, frozen protocol and greedy (record row R8-D) | `r8_D.json` | not included | — |
-| Record row R9-A | `r9_A.json` | not included | — |
+| Section 4.5, the 0.8B editor-made edits under forced termination on OlympiadBench (record row R9-A) | `r9_A.json` | not included | — |
 | Section 7, second seed of the forced comparison at 2B (record row R9-B) | `r9_B.json` | not included | — |
 | Section 5.4, BaseRule against random head sets on OlympiadBench at 4B and 9B (record row R9-C) | `r9_C.json` | not included | — |
-| Record row R9-D | `r9_D.json` | not included | — |
+| Section 5.1, forced termination without the boxed cue (record row R9-D) | `r9_D.json` | not included | — |
 | Section 9, per-edit table of the 15 labelled edits (record rows R3-E, R10-H) | `r3e_edits.csv` | not included | — |
 | Section 5.4, BaseRule against its matched control (paired intervals) | `audit_abstract_ci.json` | not included | — |
 | Section 6.5, short-loop onset under the divisor 32 with and without the presence penalty (record row FP5) | `fp5_analysis.json` | not included | — |
 | Section 6.4, Copy-head attention under truncation (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |
 | Section 4.2, rank of n11 among MLP neurons (record row G2) | `g2_analysis.json` | not included | — |
 | Section 4.7, headroom by model size (record row S1, S1x) | `s1x_analysis.json` | not included | — |
-| Section 4.7, the 2B homolog dose series (record row S3c); Section 5.2, Horizon-2B against its matched control (record row S3b) | `s3bc_analysis.json` | not included | — |
+| Section 4.7, the 2B homolog column-scale series (record row S3c); Section 5.2, Horizon-2B against its matched control (record row S3b) | `s3bc_analysis.json` | not included | — |
 | Table 8, matched limits (record row S3f) | `s3f_caps.json` | `s3f_caps.py` | — |
 | Section 5.4, head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
 | Sections 4.4 and 4.7 and Fig. 3, the 2B homolog write; Section 5.2, same-index match of the GDN heads and the likelihood cost of Horizon-2B (record rows S2, S3) | `s_analysis.json` | not included | — |
@@ -147,11 +147,11 @@
 | Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes, and BaseRule's accuracies in those runs (`eLN`, `cb_LN`, `pLN`; record row cells-rule4) | `cells_rule4.json` | not included | — |
 | Section 5.1, the same accuracies for the edit of Hu et al. | result file not included | not included | — |
 | Section 5.1, accuracies in runs that the base loops through and the edit finishes (the edit's: `eLN`; the forced base's: `eLN` minus `cb_LN` of `fs4c_cells.json` over `pLN`); record row FS3b | `fs1_cells.json` | not included | — |
-| Record row FS1m | `fs1_match.json` | not included | — |
+| Section 4.4, accuracy on runs that two edits both finish (record row FS1m) | `fs1_match.json` | not included | — |
 | Section 4.1, runs that both models end unaided (record row FS1u) | `fs1u_clean.json` | not included | — |
 | Section 4.1, the finish-share term on OlympiadBench (record row FS3b) | `fs3b_analysis.json` | not included | — |
 | Section 5.1, the same share for Horizon (record row FS4c) | `fs4c_cells.json` | not included | — |
-| Record row FS5 | `fs5_analysis.json` | not included | — |
+| Section 4.4, exact copying of 20 edits (record row FS5) | `fs5_analysis.json` | not included | — |
 | Record row FS6 | `fs6_analysis.json` | not included | — |
 | Record row FS6b | `fs6b_analysis.json` | not included | — |
 | Section 7, runs that both models end unaided at 4B and 9B (record row FS7) | `fs7_cells.json` | not included | — |
