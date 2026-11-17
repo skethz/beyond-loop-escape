@@ -52,8 +52,9 @@ tools. They are not redistributed here.
 
 ## <a name="edits"></a> Edits
 
-[`edits/manifest.json`](edits/manifest.json) lists the named edits: six as an exact change to the base checkpoint, which
-`tools/apply_edit.py --name` builds, and the other six by the site of the change. Changes that `tools/apply_edit.py`
+[`edits/manifest.json`](edits/manifest.json) lists the named edits: six as an exact change to the base checkpoint (the five
+marked "yes" below and Horizon at other divisors, `horizon-dose`), which `tools/apply_edit.py --name` builds (`baserule`
+with `--size`, `horizon-dose` with `--factor`), and the other six by the site of the change. Changes that `tools/apply_edit.py`
 builds with `--edit` alone (head removal, matched controls, other column writes) have no entry. No weights are
 distributed.
 
