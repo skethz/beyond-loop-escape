@@ -145,6 +145,7 @@
 | Section 6.5, horizon dose at a fixed output size at BaseRule's heads at 2B, 4B and 9B on OlympiadBench (record row R11) | `r11_analysis.json` | not included | — |
 | Section 6.5, the same on MATH-500 (record row R12) | `r12_analysis.json` | not included | — |
 | Record row R13: the readout of BaseRule's heads split into its constant offset and its varying content at a fixed output size (not printed in the paper) | `r13_analysis.json` | not included | — |
+| Record row R15: second sampling seed of the 0.8B comparison under forced termination (not printed in the paper) | `r15_analysis.json` | not included | — |
 | Sections 2.3, 4.1 and 5.4, tables computed on existing runs (record row R4-D) | `r4d_tables/` | not included | — |
 | Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes, and BaseRule's accuracies in those runs (`eLN`, `cb_LN`, `pLN`; record row cells-rule4) | `cells_rule4.json` | not included | — |
 | Section 5.1, the same accuracies for the edit of Hu et al. | result file not included | not included | — |
