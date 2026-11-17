@@ -19,12 +19,12 @@
 | Paper item | Result files | Script that wrote them | Figure script |
 |---|---|---|---|
 | Fig. 1 (overview) | values of the items below | — | `tools/figures/make_teaser.py` |
-| Fig. 2 (detector, forced termination) | schematic; three accuracies from the 0.8B MATH-500 runs | — | `paper_figs2.py` (`fig_measure`) |
+| Fig. 2 (detector, forced termination) | schematic; three accuracies from `r8_forcing.json` (0.8B MATH-500) | — | `paper_figs2.py` (`fig_measure`) |
 | Table 1 (names; runs that loop and loops that end) | `posthoc_ci_panel.json` (`classes`) | not included | — |
 | Fig. 3 (copy tax) | values entered in the script, from `t66_analysis.json`, `s6_analysis.json`, `g3_analysis.json`, `e4a_analysis.json` and `s_analysis.json` | not included | `paper_figs2.py` (`fig_tax`) |
 | Fig. 4 (parts of Pub-50) | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
 | Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `hb_analysis.json`, `h1_analysis.json`, `r3a_ledger.json`, `fs_analysis.json`, `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | `h1_analyze.py`, `x_analyze.py` (the others not included) | `paper_figs2.py` (`fig_transfer`) |
-| Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences) | `fp_analyze.py` (first file) | — |
+| Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences; also Section 5.3, late loss on long texts, record row F2) | `fp_analyze.py` (first file) | — |
 | Fig. 6 (BaseRule) | schematic | — (the selection it depicts is computed by `f3_rule.py`) | `paper_figs.py` (`fig_method_rule_col`) |
 | Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json`, `s4g_analysis.json` (forced values at 4B and 9B; record row S4g) | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` (`s4g_analysis.json`: not included) | `paper_figs.py` (`fig_rule_null`) |
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
@@ -58,13 +58,14 @@
 | Record row E8 | `e8_analysis.json` | not included | — |
 | Record row R2 | `r2_subthreshold.json` | not included | — |
 | Record row R7 | `r7_overlap.json` | not included | — |
-| Record row R8 | `r8_forcing.json` | not included | — |
+| Sections 1 and 4.5 and Fig. 2, plain and forced accuracies at temperatures 0.6 and 0.9 (record rows R8, T60, T65) | `r8_forcing.json` | not included | — |
+| Section 4.5, forced answers at loop onset against natural escapes on the development set (record row T14) | `t14_post.json` | not included | — |
 | Record row S1o | `s1o_analysis.json` | not included | — |
 | Record row S2w | `s2w_analysis.json` | not included | — |
 | Record row S4g | `s4g_analysis.json` | not included | — |
 | Record row S5c | `s5c_analysis.json` | not included | — |
 | Record row S7 | `s7_analysis.json` | not included | — |
-| Record row CX | `cx_analysis_stage1.json` | not included | — |
+| Section 7, runs continued to 65,536 tokens: 0.8B and 2B MATH-500, 4B and 9B OlympiadBench (record row CX) | `cx_analysis_stage1.json` | not included | — |
 | Record row HJ stage 2 | `hj_analysis.json` | not included | — |
 | Record row HS | `hs_analysis.json` | not included | — |
 | Record row HX | `hx_analysis.json` | not included | — |
@@ -83,7 +84,7 @@
 | Section 2.3, detector settings (`r4d_detector.json`); record row R4-D | `r4d_detector.json`, `r4d_tail.json` | not included | — |
 | Record row R4-E(i) | `r4e1_analysis.json` | not included | — |
 | Record row R4-E(ii) | `r4e2_analysis.json` | not included | — |
-| Record row R4-E(iii) | `r4e3_analysis.json` | not included | — |
+| Section 7, runs continued to 65,536 tokens: 0.8B and 2B OlympiadBench (record row R4-E(iii)) | `r4e3_analysis.json` | not included | — |
 | Record row R4-F | `r4f_analysis.json` | not included | — |
 | Record row S36 | `s36_analysis.json` | not included | — |
 | Record row S36C | `s36c_minerva.json`, `s36c_olympiad_s1.json`, `s36cx_analysis.json`, `s36c_uuflip_olympiad_s1.json`, `s36c_uuflip_minerva.json` | not included | — |
@@ -101,7 +102,7 @@
 | Record row R6-A, R6-B, R6-C | `r6_analysis.json` | not included | — |
 | Record row R7-A | `r7round_A.json`, `r7a_caps.json` | not included | — |
 | Record row R7-B | `r7round_B.json` | not included | — |
-| Record row R7-E | `r7round_E.json` | not included | — |
+| Section 7, greedy runs with a 65,536-token limit at 4B and 9B (record row R7-E) | `r7round_E.json` | not included | — |
 | Record row R7-C | `r7round_C.json` | not included | — |
 | Record row R8-A | `r8a_approx.json` | not included | — |
 | Record row R8-B | `r8_B.json` | not included | — |
@@ -117,10 +118,12 @@
 | Section 6.4, Copy-head attention under truncation (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |
 | Section 4.2, rank of n11 among MLP neurons (record row G2) | `g2_analysis.json` | not included | — |
 | Section 4.7, headroom by model size (record row S1, S1x) | `s1x_analysis.json` | not included | — |
-| Section 4.7, the 2B homolog dose series (record row S3c) | `s3bc_analysis.json` | not included | — |
+| Section 4.7, the 2B homolog dose series (record row S3c); Section 5.2, Horizon-2B against its matched control (record row S3b) | `s3bc_analysis.json` | not included | — |
 | Table 8, matched limits (record row S3f) | `s3f_caps.json` | `s3f_caps.py` | — |
 | Section 5.4, head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
-| Sections 4.4 and 4.7 and Fig. 3, the 2B homolog write (record rows S2, S3) | `s_analysis.json` | not included | — |
+| Sections 4.4 and 4.7 and Fig. 3, the 2B homolog write; Section 5.2, same-index match of the GDN heads and the likelihood cost of Horizon-2B (record rows S2, S3) | `s_analysis.json` | not included | — |
+| Sections 5.2 and 5.4, A_log correlations between sizes (record row S4a) | `s4a_analysis.json` | not included | — |
+| Section 4.7, loop selectivity of the 2B homolog against n11 (0.41 is the ratio of the two values of S; record row T88) | `t88_analysis.json` | not included | — |
 | Section 4.4, detector AUCs | `t66_posthoc_roc.json` | not included | — |
 | Section 4.7, n867-random by base loop state (record row T92, T92-S) | `t92s_analysis.json` | not included | — |
 | Section 7, n867-random on OlympiadBench (record row T97) | `t97_analysis.json` | not included | — |
@@ -137,12 +140,12 @@
 | Record row CX (second stage) | `cx_analysis_stage2.json` | not included | — |
 | Record row R10 | `r10_analysis.json` | not included | — |
 | Record row R4-D (tables) | `r4d_tables/` | not included | — |
-| Record row cells-rule4 | `cells_rule4.json` | not included | — |
+| Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes (record row cells-rule4) | `cells_rule4.json` | not included | — |
 | Record row FS3b | `fs1_cells.json` | not included | — |
 | Record row FS1m | `fs1_match.json` | not included | — |
 | Record row FS1u | `fs1u_clean.json` | not included | — |
 | Section 4.1, the finish-share term on OlympiadBench (record row FS3b) | `fs3b_analysis.json` | not included | — |
-| Record row FS4c | `fs4c_cells.json` | not included | — |
+| Section 5.1, the same share for Horizon and the accuracies in those runs (record row FS4c) | `fs4c_cells.json` | not included | — |
 | Record row FS5 | `fs5_analysis.json` | not included | — |
 | Record row FS6 | `fs6_analysis.json` | not included | — |
 | Record row FS6b | `fs6b_analysis.json` | not included | — |
