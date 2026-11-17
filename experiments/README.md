@@ -7,6 +7,7 @@ record, not a library: use `loopedits/` and `tools/` for new runs.
 - Arm names are run names: `rule4` is BaseRule, `rulectl4` its matched control, `sp4` is Horizon-2B, `ctl4` its
   matched control, `sp_p50` is Horizon, `sp_p25` is n11-scale, `R3` is n867-random, `cb` is forced termination.
 - Identifiers such as T67, S3f or H1 in the docstrings are internal labels of single tests.
+- Where a docstring quotes the paper, it quotes the draft that was current when the script was run: "the abstract's 'at most half'" in `e3_analyze.py` is not in the submitted abstract, which says that the rule gains more than matched or random heads, and "the paper's test (i)" in `hcb_analyze.py` is the comparison with forced termination, the first check of Section 9.
 - Several scripts check that they are started through a GPU launcher of the cluster they ran on; that launcher, the
   script that selects the development set, the greedy generation script used at 4B and 9B, and one GPU model loader are not included. `loopedits/rule.py` contains an
   equivalent loader.

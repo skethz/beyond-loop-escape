@@ -72,11 +72,11 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | FP7 | attention copy heads | P3, P4 | P1, P2 | §6.4, App. B |
 | FP8 | copy-head attention under sp4 | P2, P3 | P1 | §6.4 |
 | H1 | held-out OlympiadBench | P2–P4 | P1 (its accuracy part held; its loop part failed) | §7, App. B |
-| HCB | held-out arms vs forced termination | P1–P3 | first analyst (expectation, not a test): 2B sp4 within forcing (read "beyond forcing") | §5.2, §7, App. B |
+| HCB | held-out arms vs forced termination; registered question without a forecast: sp4 and rule4 read 'beyond forcing' at 2B, rule4 'within forcing' at 4B and 9B (controls 'within'), and rule4 against its control at 4B and 9B 'not specific under forcing'; results/hcb_analysis.json | P1–P3 | first analyst (expectation, not a test): 2B sp4 within forcing (read "beyond forcing") | §5.2, §7, App. B |
 | E3 | rule vs 19 random same-layer head sets; registered question without a forecast: truncating the four longest-horizon heads (long4) on MATH-500 reads 'harmful' at 2B (−10.7 pp) and 'beneficial' at 4B and 9B (+8.2, +9.4; greedy); results/e3_analysis.json | P1, P2 | — | §5.4, App. B |
 | E2b | 2B BaseRule and Horizon-2B under forced termination on MATH-500 (forced arm - forced base: BaseRule +1.4 [0.0, 2.7], Horizon-2B +1.4 [-0.15, 2.9], control -1.3 [-2.6, 0.2]; all three read "within forcing"; e3_analysis.json) | first analyst (expectation, not a test): BaseRule "within forcing" | — | §5.2, §5.4, App. B |
 | R1 | rule heads period-selective at 2B, 4B, 9B | P1 | — | §6.1 |
-| E4a | copy tax of the rule at 2B, 4B, 9B | P1, P2 | — | §4.4 |
+| E4a | copy tax of the rule at 2B, 4B, 9B (controls, descriptive: exact copying 100% and 'no tax' at each size; results/e4a_analysis.json) | P1, P2 | — | §4.4 |
 | R2 | R3 removes repeats, not only loops | P1, P2 | — | — |
 | R7 | OlympiadBench overlap with development data | P1 | — | §7 |
 | R4 | 2B rule without the problems it saw | P1 | — | App. B |
@@ -89,7 +89,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | E8 | horizons on real text | P2, P3 | P1 | §5.1, App. A |
 | E9 | which of BaseRule's heads carry its effect at 4B (single heads and pairs; the four single-head shares sum to 0.25 [-0.52, 0.84]; L2H23 alone -0.71 [-1.10, -0.44]; the late pair 0.78 [0.61, 0.97]; e91011_analysis.json) | — (labels: L17H6, L21H7, L4H9 "part"; L2H23 and the early pair "reverse"; the late pair "part") | — | §5.4 |
 | E10 | the two longest-horizon heads of BaseRule at 0.8B and 2B (shares of the loop reduction 1.04 [0.95, 1.12] and 1.00 [0.88, 1.15]; the two short-horizon heads 0.22 [0.15, 0.28] and 0.00 [−0.15, 0.14]; the pair shares sum to 1.25 [1.14, 1.37] at 0.8B) | long pair "full" at both sizes | composite reading | §5.4 |
-| E11 | BaseRule on held-out OlympiadBench at 0.8B with its control, plain and forced (+11.8 [9.9, 13.6], control nothing; forced +5.0 [3.6, 6.6]) | E11-P1, P2, P3 | — | §7, App. B |
+| E11 | BaseRule on held-out OlympiadBench at 0.8B with its control, plain and forced (+11.8 [9.9, 13.6], control nothing; forced +5.0 [3.6, 6.6]); descriptive: Horizon (sp_p50) plain +20.0, forced +8.2 [6.5, 9.9] 'beyond forcing'; control forced −4.5 [−5.8, −3.2] 'below forcing' | E11-P1, P2, P3 | — | §4.5, §7, App. B |
 | HY | recurrence controls (A2 two-sided: removal suffices) | A1 | B1, C1 untestable (label "no headroom": the base loop share is below the registered gate of 0.10) | §6.6 |
 | S4g | 4B, 9B MATH-500 under forcing ("below", "within"; not specific) | — (no forecast was registered; readings as in the question) | — | §5.4, App. B |
 | S2w | memory size vs content ("size"; half a period suffices) | readings only (no prediction): R_mc "size", R_span "0.5 period", V "differs" | — | — |
