@@ -35,7 +35,7 @@
 | Fig. 12 (directions written into n11); Section 4.3 | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
 | Section 4.2, match length against layout (record row T57) | `t57_analysis.json` | not included | — |
 | Section 4.2 and Fig. 1 panel 5, activation by repeat | values typed into the script; their result file is not included | not included | `make_teaser.py` |
-| Sections 4.2 and 4.3: AUC of earlier occurrences, the rank and cosine in the pre-trained checkpoint (record row B1), loop selectivities of layer-19 neurons, and the dead zone of the column scale (record row T5; `t68_analysis.json` repeats its values 0.012 and 0.657 as `escape_T5`) | result files not included | not included | — |
+| Sections 4.2, 4.3 and 5.2: AUC of earlier occurrences, the rank and cosine in the pre-trained checkpoint and the A_log and decay bias that later training left unchanged (record row B1), loop selectivities of layer-19 neurons, and the dead zone of the column scale (record row T5; `t68_analysis.json` repeats its values 0.012 and 0.657 as `escape_T5`) | result files not included | not included | — |
 | Section 5.4, Result and Specificity (the rule selected on 9B against its matched control; comparison with the longest-horizon heads); Table 5, row for the rule selected on 9B; Section 7, the heads selected on 9B itself on OlympiadBench | `n9_analysis.json` | not included | — |
 | Table 7 (decoding and selection data); Section 5.4 | `np_analysis.json`, `ds_analysis.json` | not included | — |
 | Section 6.6, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
@@ -135,7 +135,7 @@
 | Section 6.5, the heads' output scale on one MATH-500 problem (the check behind "lie near that scale") | `diag_s2w_eps.json` | not included | — |
 | Record row R3 | `r3_detector.json` | not included | — |
 | Section 3, the grader fallback (record row R6) | `r6_grader.json` | not included | — |
-| Section 4.2, upstream heads of n11 (record rows T56, R5-F) | `t56_analysis.json` (single-head effects), `r5f_analysis.json` (pair removals and the gate-times-value reproduction) | not included | — |
+| Section 4.2, upstream heads of n11 (record rows T56, R5-F) | `t56_analysis.json` (the registered test of the three heads; its single-head effects are shares of the activation, 0.55 to 0.61), `r5f_analysis.json` (the single and pair removals that the paper prints, as shares of the response, and the gate-times-value reproduction) | not included | — |
 | Section 5.1, dose and single heads at 0.8B; Sections 5.1 and 6.6, removal of all four heads against truncation (record row T67) | `t67_analysis.json` | not included | — |
 | Sections 5.1 and 6.6, removal of L12H12 against truncating it at 0.8B (record row T67b) | `t67b_analysis.json` | not included | — |
 | Section 4.7, writes to a 9B neuron: copy calibration (record row HJ stage 1) | `copy_choice.json` | not included | — |
