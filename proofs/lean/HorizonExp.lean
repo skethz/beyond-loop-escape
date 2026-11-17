@@ -10,7 +10,7 @@ Per-token log-decay g = -exp(A_log) s, horizon tau = 1 / (exp(A_log) s), s > 0.
   edit_divides_tau   tau(A_log + ln c, s) = tau(A_log, s) / c
   tau_efold          exp(tau g) = exp(-1)
   retention_le_inv_e tau <= 1 -> exp g <= exp(-1)
-  edited_tau_lt_one  tau <= 2550, 4096 <= c -> tau(A_log + ln c, s) < 1
+  edited_tau_lt_one  tau <= 2554, 4096 <= c -> tau(A_log + ln c, s) < 1
 Mechanism study, 2026-11-10 (paper appendix A). Exact mathematics, not evidence.
 -/
 
@@ -75,7 +75,7 @@ theorem retention_le_inv_e (exp : R → R) (exp_pos : ∀ a, 0 < exp a) (exp_mon
 
 theorem edited_tau_lt_one (exp ln : R → R) (exp_add : ∀ a b, exp (a + b) = exp a * exp b)
     (exp_ln : ∀ c, 0 < c → exp (ln c) = c) (exp_pos : ∀ a, 0 < exp a) (alog s c : R) (hs : 0 < s)
-    (ht : tau exp alog s ≤ 2550) (hc : 4096 ≤ c) : tau exp (alog + ln c) s < 1 := by
+    (ht : tau exp alog s ≤ 2554) (hc : 4096 ≤ c) : tau exp (alog + ln c) s < 1 := by
   have hc0 : 0 < c := by grind
   rw [edit_divides_tau exp ln exp_add exp_ln exp_pos alog s c hs hc0]
   have hT : tau exp alog s < c := by grind

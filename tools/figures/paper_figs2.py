@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""The remaining visuals of Sections 3-7 for main.tex. All are one column wide, use the print sizes of paper_figs.py (7.6 to 8.6 pt, larger
+"""The remaining visuals of Sections 3-7 for main.tex; six of them, marked below, are not in the paper. All are one column wide, use the print sizes of paper_figs.py (7.6 to 8.6 pt, larger
 than Fig. 1) and are cropped tight.
 
   fig_measure   Sec. 3    schematic; 0.8B MATH-500 8.6 / 34.3 / 55.4% (check R8)
-  fig_writes    Sec. 4    schematic
-  fig_detector  Sec. 4.2  paper text (a); t57_analysis.json (b)
+  fig_writes    Sec. 4    schematic (not in the paper)
+  fig_detector  Sec. 4.2  paper text (a); t57_analysis.json (b) (not in the paper)
   fig_generic   Sec. 4.3  t52_analysis.json
   fig_tax       Sec. 4.4  values typed into the script (Fig. 3)
   fig_transfer  Sec. 4.7  paper text
-  fig_dose08    Sec. 5.1  paper text
-  fig_heads     Sec. 5.4  e91011_analysis.json
+  fig_dose08    Sec. 5.1  paper text (not in the paper)
+  fig_heads     Sec. 5.4  e91011_analysis.json (not in the paper)
   fig_probes    Sec. 6.2  schematic
   fig_period    Sec. 6.1  fp_analysis.json, r1_period.json
   fig_local     Sec. 6.2-6.4  fp2, fp3, fp4, fp7 analysis files
-  fig_forcing   Sec. 7    e3 (E2b), e467 (E7), hcb, e91011 (E11); 4B and 9B greedy from Sec. 5.4
-  fig_capped    Sec. 7    h1x_crosstab.json
+  fig_forcing   Sec. 7    e3 (E2b), e467 (E7), hcb, e91011 (E11); 4B and 9B greedy from Sec. 5.4 (not in the paper)
+  fig_capped    Sec. 7    h1x_crosstab.json (not in the paper)
 """
 import numpy as np
 

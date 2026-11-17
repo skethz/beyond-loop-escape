@@ -3,8 +3,8 @@
    Same setting as HorizonEdit.v: per-token log-decay g = -exp(A_log) s, horizon tau = 1 / (exp(A_log) s), s > 0.
      tau_efold          0 < s -> exp(tau * g) = exp(-1)            (after tau tokens at constant s, a write keeps 1/e)
      retention_le_inv_e 0 < s, tau <= 1 -> exp g <= exp(-1)        (a horizon of at most one token keeps <= 1/e per token)
-     edited_tau_lt_one  0 < s, tau <= 2550, 4096 <= c -> tau(A_log + ln c, s) < 1
-   The constants 2550 and 4096 are the largest measured zero-input sp-head horizon (0.8B) and the edit's factor.
+     edited_tau_lt_one  0 < s, tau <= 2554, 4096 <= c -> tau(A_log + ln c, s) < 1
+   The constant 2554 bounds the largest measured zero-input horizon of the four edited heads (0.8B: 2553.6 tokens); 4096 is the edit's factor.
    Cross-check: ../lean/HorizonExp.lean. *)
 
 From Stdlib Require Import Reals Lra Psatz.
@@ -43,7 +43,7 @@ Proof.
   lra.
 Qed.
 
-Theorem edited_tau_lt_one : forall alog s c, 0 < s -> tau alog s <= 2550 -> 4096 <= c ->
+Theorem edited_tau_lt_one : forall alog s c, 0 < s -> tau alog s <= 2554 -> 4096 <= c ->
   tau (alog + ln c) s < 1.
 Proof.
   intros alog s c Hs Ht Hc. pose proof (Es_pos alog s Hs) as H.

@@ -23,10 +23,10 @@
 | Table 1 (names; runs that loop and loops that end) | `posthoc_ci_panel.json` (`classes`) | not included | — |
 | Fig. 3 (copy tax) | values entered in the script, from `t66_analysis.json`, `s6_analysis.json`, `g3_analysis.json`, `e4a_analysis.json` and `s_analysis.json` | not included | `paper_figs2.py` (`fig_tax`) |
 | Fig. 4 (parts of Pub-50) | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
-| Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `hb_analysis.json`, `h1_analysis.json`, `r3a_ledger.json`, `fs_analysis.json`, `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | not included | `paper_figs2.py` (`fig_transfer`) |
+| Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `hb_analysis.json`, `h1_analysis.json`, `r3a_ledger.json`, `fs_analysis.json`, `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | `h1_analyze.py`, `x_analyze.py` (the others not included) | `paper_figs2.py` (`fig_transfer`) |
 | Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences) | `fp_analyze.py` (first file) | — |
-| Fig. 6 (BaseRule) | schematic | `f3_rule.py` | `paper_figs.py` (`fig_method_rule_col`) |
-| Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json` | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` | `paper_figs.py` (`fig_rule_null`) |
+| Fig. 6 (BaseRule) | schematic | — (the selection it depicts is computed by `f3_rule.py`) | `paper_figs.py` (`fig_method_rule_col`) |
+| Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json`, `s4g_analysis.json` (forced values at 4B and 9B; record row S4g) | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` (`s4g_analysis.json`: not included) | `paper_figs.py` (`fig_rule_null`) |
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
 | Fig. 9, Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_probes`, `fig_local`) |
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
@@ -48,7 +48,7 @@
 | Record row P2c | `p2c_analysis.json` | not included | — |
 | Section 6.5, loop share against measured output size; output size of the control heads | `se_analysis.json` | not included | — |
 | Section 6.6, mean ablation at 0.8B and 4B | `ma_analysis.json` | not included | — |
-| Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_caps.py`, `s3f_cb.py`, `s3f_analyze.py` | — |
+| Table 8 (equal token cost) | `s3f_analysis.json` | `s3f_analyze.py` (from the limits of `s3f_caps.py` and the forced runs of `s3f_cb.py`) | — |
 | Table 3 (claims and proofs) | `proofs/` | — | — |
 | Record row R4 | `r4_excl.json` | not included | — |
 | Record row S6 | `s6_analysis.json` | not included | — |
@@ -78,7 +78,7 @@
 | Record row R4-B | `r4b_battery.json`, `r4b_loops.json`, `r4b_readings.json` | not included | — |
 | Record row R4-C 4B | `r4c_4b_analysis.json` | not included | — |
 | Record row R4-C 9B | `r4c_9b_analysis.json` | not included | — |
-| Record row R4-D | `r4d_detector.json`, `r4d_tail.json` | not included | — |
+| Section 2.3, detector settings (`r4d_detector.json`); record row R4-D | `r4d_detector.json`, `r4d_tail.json` | not included | — |
 | Record row R4-E(i) | `r4e1_analysis.json` | not included | — |
 | Record row R4-E(ii) | `r4e2_analysis.json` | not included | — |
 | Record row R4-E(iii) | `r4e3_analysis.json` | not included | — |
@@ -124,7 +124,7 @@
 | Section 7, n867-random on OlympiadBench (record row T97) | `t97_analysis.json` | not included | — |
 | Section 4.7, a more loop-selective 2B neuron (record row T98) | `t98_analysis.json` | `t98_analyze.py` | — |
 | Section 6.5, normalised output size of the heads | `diag_s2w_eps.json` | not included | — |
-| Section 2.3, detector settings (record row R3) | `r3_detector.json` | not included | — |
+| Record row R3 | `r3_detector.json` | not included | — |
 | Section 3, the grader fallback (record row R6) | `r6_grader.json` | not included | — |
 | Section 4.2, upstream heads of n11 (record rows T56, R5-F) | `t56_analysis.json` (single-head effects), `r5f_analysis.json` (pair removals and the gate-times-value reproduction) | not included | — |
 | Section 5.1, dose and single heads at 0.8B (record row T67) | `t67_analysis.json` | not included | — |
@@ -177,7 +177,7 @@
 | Record row X3 | `x3_analysis.json` | not included | — |
 | Record row X4 | `x4_audit.json` | not included | — |
 | Record row X6 | `x6_onset_exit.json` | not included | — |
-| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `x_analysis.json` | not included | — |
+| Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `x_analysis.json` | `x_analyze.py` | — |
 | Intervals added after the first analysis for statements of Sections 4 to 7 | `posthoc_ci_equiv.json`, `posthoc_ci_heldout.json`, `posthoc_ci_mech.json`, `posthoc_ci_panel.json` | not included | — |
 
 Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its matched control, `sp4` Horizon-2B,
