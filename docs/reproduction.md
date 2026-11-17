@@ -18,13 +18,13 @@
 
 | Paper item | Result files | Script that wrote them | Figure script |
 |---|---|---|---|
-| Fig. 1 (overview) | values of the items below | — | `tools/figures/make_teaser.py` |
+| Fig. 1 (overview) | values of the items below; panel 1: 7.9 and 48.1 are author-reported, 97.9 is from a summary file that is not included (Section 4) | — | `tools/figures/make_teaser.py` |
 | Fig. 2 (detector, forced termination) | schematic; three accuracies from `r8_forcing.json` (0.8B MATH-500) | — | `paper_figs2.py` (`fig_measure`) |
 | Table 1 (names; runs that loop and loops that end); Section 4.1, accuracy where the edit finishes and the forced base answers (`classes/*/both_fin`) | `posthoc_ci_panel.json` (`classes`) | not included | — |
 | Fig. 3 (copy tax) | values entered in the script, from `t66_analysis.json`, `s6_analysis.json`, `g3_analysis.json`, `e4a_analysis.json` and `s_analysis.json` | not included | `paper_figs2.py` (`fig_tax`) |
 | Fig. 4 (parts of Pub-50) | `e12_analysis.json`, `e13_analysis.json`, `e14_analysis.json` | not included | `paper_figs.py` (`fig_published`) |
 | Fig. 5, Table 4 (transfer of escape) | values entered in the script, from `hb_analysis.json`, `h1_analysis.json`, `r3a_ledger.json`, `fs_analysis.json`, `t83_analysis.json`, `g3_analysis.json`, `x_analysis.json` and `r8_B.json` | `h1_analyze.py`, `x_analyze.py` (the others not included) | `paper_figs2.py` (`fig_transfer`) |
-| Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences; also Section 5.3, late loss on long texts, record row F2) | `fp_analyze.py` (first file) | — |
+| Table 2 (horizon divisors at 2B) | `fp_analysis.json` (loop shares and periods), `f_analysis.json` (paired intervals of the loop-share and accuracy differences; also Section 5.3, late loss on long texts, record row F2; and Section 5.4, the four heads BaseRule selects at 0.8B and 2B, key `F3`, record row F3) | `fp_analyze.py` (first file) | — |
 | Fig. 6 (BaseRule) | schematic | — (the selection it depicts is computed by `f3_rule.py`) | `paper_figs.py` (`fig_method_rule_col`) |
 | Section 5.2, the forced result of Horizon-2B on MATH-500 (`e3_analysis.json`; record row E2b); Fig. 7, Table 5 (BaseRule on MATH-500) and Section 5.4, Result; Section 5.4, which heads carry the effect (`e91011_analysis.json`; record rows E9, E10) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json`, `s4g_analysis.json` (forced values at 4B and 9B; record row S4g) | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` (`s4g_analysis.json`: not included) | `paper_figs.py` (`fig_rule_null`) |
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
@@ -58,7 +58,7 @@
 | Appendix B, the gain without the problems that supplied the loops (record row R4) | `r4_excl.json` | not included | — |
 | Section 4.4, copy cost of every edit (record row S6) | `s6_analysis.json` | not included | — |
 | Section 4.4, copying and likelihood cost of BaseRule at 2B, 4B and 9B (record row E4a) | `e4a_analysis.json` | not included | — |
-| Section 5.1 and Appendix A.1, zero-input horizons (record row E8) | `e8_analysis.json` | not included | — |
+| Section 5.1 and Appendix A.1, zero-input horizons; Section 5.3, the 2B Horizon heads' horizons on real text against the median loop period (record row E8) | `e8_analysis.json` | not included | — |
 | Record row R2 | `r2_subthreshold.json` | not included | — |
 | Section 7, the problem OlympiadBench shares with MATH-train (record row R7) | `r7_overlap.json` | not included | — |
 | Sections 1, 3, 4.5 and 5.1 and Fig. 2, plain and forced accuracies at temperatures 0.6 and 0.9 and the shares of forced runs closed and cued (record rows R8, T60, T65) | `r8_forcing.json` | not included | — |
@@ -220,10 +220,12 @@ states the question, the samples and the outcome. Paths inside the result files 
 
 ## 4. Not included
 
-- Model weights, edited checkpoints and the tensors written by an editor (n11-rewrite, n998-rewrite, GLM). The edits
-  of the original release (Pub-10, Pub-25, Pub-50) are part of that release.
+- Model weights, edited checkpoints and the tensors written by an editor (n11-rewrite, n998-rewrite, GLM, and the
+  editor's own tensor of n11-scale, for which `edits/manifest.json` builds the scaling by -12). The edits of the
+  original release (Pub-10, Pub-25, Pub-50) are part of that release; the files of the public edits by other editors
+  (record row XA) are not redistributed.
 - Raw generations (token ids and text) of the runs; they are several gigabytes per model.
-- The benchmark data (MATH-500, OlympiadBench, the practice problems) and the grader `mathqa.py` of the original
+- The benchmark data (MATH-500, OlympiadBench, Minerva, the practice problems) and the grader `mathqa.py` of the original
   release. `tools/generate.py` and `tools/force.py` take their paths.
 - The script that selected the development set (pseudo-randomly, by a hash of the problem). The selected ids are in
   `data/development_set.json`, in the order of the runs, with the md5 of the two practice files they index.
@@ -231,6 +233,8 @@ states the question, the samples and the outcome. Paths inside the result files 
 - Hub revisions and file hashes of the checkpoints, and pinned package versions.
 - The cluster's GPU launcher that several scripts in `experiments/` require at start.
 - The registrations and run logs of the tests, from which the record takes the set-up counts and settings it quotes.
-- The greedy generation script used at 4B and 9B and one GPU model loader (`experiments/README.md`); the result files
-  of the rows of Section 2 whose second cell says so; the proof files of the finish-share identity (record row FS3b);
-  and the summary file of the editor model's own MATH-500 accuracy in Fig. 1 (`tools/figures/make_teaser.py`).
+- The greedy generation script used at 4B and 9B and one GPU model loader (`experiments/README.md`); the scripts and
+  the result files of the rows of Section 2 whose third or second cell says so (among the scripts, those of the later
+  tests listed in the README); the proof files of the four-cell split of FS1 (record row FS3b; the finish-share
+  identity itself is proved in `proofs/`, file LoopMediation); and the summary file of the editor model's own MATH-500
+  accuracy in Fig. 1 (`tools/figures/make_teaser.py`).

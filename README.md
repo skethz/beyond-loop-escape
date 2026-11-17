@@ -288,7 +288,7 @@ are not evidence about the models' behaviour.
 
 | Path | Contents |
 |---|---|
-| `loopedits/` | loop detector, edit operations, BaseRule, decoding and forced termination, statistics |
+| `loopedits/` | loop detector, edit operations, BaseRule, decoding and forced termination, loader of the original release's grader, statistics |
 | `tools/` | command-line tools: apply an edit, select heads, generate, force, analyse; figure scripts |
 | `configs/` | decoding protocols, forced termination, detector settings, list of the Qwen3.5 and Gemma models (the models of the limit tests of Section 4.7 are named in record rows S27, S36, S38, M2, OH) |
 | `edits/` | the manifest of edits |

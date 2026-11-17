@@ -60,7 +60,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | S3b | sp4 on 2B MATH-500 | P1–P3 | — | §5.2 |
 | S4a | 0.8B to 9B: parameter lineages | P1, P2 | — | §5.2, §5.4 |
 | F1 | dose and lengthening | P2 | P1, P3, P4 | §5.3 |
-| F2 | 0.8B and 2B: long-range loss cost | — | P1–P4 | §5.3 |
+| F2 | 0.8B and 2B: long-range loss cost | — | P1–P4 ("no tax") | §5.3 |
 | F3 | 0.8B and 2B: base-only rule recovers sp heads | — | P1–P3 ("partial") | §5.4 |
 | X | rule across 2B, 4B, 9B, and the 4B homolog write (L30 n47 × −12; X-P4); results/x_analysis.json c9901831 | P0–P4, P2b | — | §4.7, §5.4, App. B |
 | FP | loop period vs dose | P2, P4 | P1 (reversed), P3 | §6.1 |
@@ -78,7 +78,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | R1 | rule heads period-selective at 2B, 4B, 9B | P1 | — | §6.1 |
 | E4a | copy tax of the rule at 2B, 4B, 9B (controls, descriptive: exact copying 100% and 'no tax' at each size; results/e4a_analysis.json) | P1, P2 | — | §4.4 |
 | R2 | R3 removes repeats, not only loops | P1, P2 | — | — |
-| R7 | OlympiadBench overlap with development data | P1 | — | §7 |
+| R7 | OlympiadBench overlap with development data (MATH-500 and the editors' practice data): 1 of 674 problems is flagged, against a MATH-train problem (registered bound: at most 6); without it the plain and forced accuracy changes of the seven registered held-out arms at 2B, 4B and 9B (14 estimates) move by at most 0.055 pp; results/r7_overlap.json | P1 | — | §7 |
 | R4 | 2B rule without the problems it saw | P1 | — | App. B |
 | R6 | 0.8B to 9B: gains under strict grading | P1 | — | §3 |
 | R3 | 2B, 4B and 9B: detector sensitivity (six settings) | P1 | P2 | — |
@@ -86,7 +86,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | E4c | rule cost at 4B, 9B (frozen protocol) | P1 | — | §5.4 |
 | E6 | 2B held-out control arms | P1–P3 | — | §7, App. B |
 | E7 | rule in the original 0.8B | P1, P2 | — | §5.4, App. B |
-| E8 | 0.8B to 9B: horizons on real text | P2, P3 | P1 | §5.1, App. A |
+| E8 | 0.8B to 9B: horizons on real text | P2, P3 | P1 | §5.1, §5.3, App. A |
 | E9 | which of BaseRule's heads carry its effect at 4B (single heads and pairs; the four single-head shares sum to 0.25 [-0.52, 0.84]; L2H23 alone -0.71 [-1.10, -0.44]; the late pair 0.78 [0.61, 0.97]; e91011_analysis.json) | — (labels: L17H6, L21H7, L4H9 "part"; L2H23 and the early pair "reverse"; the late pair "part") | — | §5.4 |
 | E10 | the two longest-horizon heads of BaseRule at 0.8B and 2B (shares of the loop reduction 1.04 [0.95, 1.12] and 1.00 [0.88, 1.15]; the two short-horizon heads 0.22 [0.15, 0.28] and 0.00 [−0.15, 0.14]; the pair shares sum to 1.25 [1.14, 1.37] at 0.8B) | long pair "full" at both sizes | composite reading | §5.4 |
 | E11 | BaseRule on held-out OlympiadBench at 0.8B with its control, plain and forced (+11.8 [9.9, 13.6], control nothing; forced +5.0 [3.6, 6.6]); descriptive: Horizon (sp_p50) plain +20.0, forced +8.2 [6.5, 9.9] 'beyond forcing'; control forced −4.5 [−5.8, −3.2] 'below forcing' | E11-P1, P2, P3 | — | §4.5, §7, App. B |
