@@ -16,7 +16,7 @@ Every number is printed in the paper (2026-11-11 13:59 UTC build):
      cap-and-box forcing 55.4% (Sec. 3).
   4  development panel, 0.8B (Sec. 4.1, Table 1): runs that form a loop: base 90.6%, sp_p25 87.7%, sp_p50 38.1%;
      looped runs that finish: 1.3%, 46.8%, 28%. The forced row is the base with every capped run made to answer.
-  5  n11 activation on a repeated random 32-token block (Sec. 4.2): +0.07 (0.04 to 0.09), -0.74, -1.72, -2.04,
+  5  n11 activation on a repeated random 32-token block (Sec. 4.2): +0.08, -0.74, -1.72, -2.04,
      -2.18; exact copying 95.1% -> 50.7% (n11-scale) and 95.1% -> 79.9% (Horizon; Sec. 4.4). Loop share against the
      horizon dose (Sec. 5.1): 90.6% minus 5.5, 16.6, 35.2, 52.5 points.
      Loops per 2,000 2B MATH-500 runs, base against sp4 (Sec. 6.1): period < 256: 338 -> 38; >= 1,024: 141 -> 164.
@@ -403,7 +403,7 @@ px = 0
 title(px, PY, "Escape: ", "a repetition detector neuron")
 text(px + 5.5, PY + 13.5, "its activation at each occurrence of a passage", TINY)
 ea = inset(px + 20, PY + 17, 97, 20)
-act = [0.07, -0.74, -1.72, -2.04, -2.18]
+act = [0.08, -0.74, -1.72, -2.04, -2.18]
 ea.axhline(0, color=GRAY, lw=0.5, zorder=1)
 ea.plot(range(1, 6), act, color=INK, lw=1.1, marker="o", ms=3.0, mec=G08, mew=0.6, zorder=3, clip_on=False)
 ea.text(5.15, -0.22, "copying 95% → 51%", fontsize=TINY, va="top", ha="right", color=INK)

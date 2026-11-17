@@ -123,7 +123,7 @@
 | Section 4.7, headroom by model size (record row S1, S1x) | `s1x_analysis.json` | not included | — |
 | Section 4.7, the 2B homolog column-scale series (record row S3c); Section 5.2, Horizon-2B against its matched control (record row S3b) | `s3bc_analysis.json` | not included | — |
 | Table 8, matched limits (record row S3f) | `s3f_caps.json` | `s3f_caps.py` | — |
-| Section 5.4, head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
+| Sections 4.7 and 5.4 and Table 4: the 4B homolog of neuron 11 (r = 0.87) and head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
 | Sections 4.4 and 4.7 and Fig. 3, the 2B homolog write; Section 5.2, same-index match of the GDN heads and the likelihood cost of Horizon-2B (record rows S2, S3) | `s_analysis.json` | not included | — |
 | Sections 5.2 and 5.4, A_log correlations between sizes (record row S4a) | `s4a_analysis.json` | not included | — |
 | Section 4.7, loop selectivity of the 2B homolog against n11 (0.41 is the ratio of the two values of S; record row T88) | `t88_analysis.json` | not included | — |
@@ -140,7 +140,7 @@
 | Section 4.7, writes to a 9B neuron: copy calibration (record row HJ stage 1) | `copy_choice.json` | not included | — |
 | Record row M2d (i) | `m2d_ratio.json` | not included | — |
 | Section 4.7, Qwen3.6-27B: registered predictions (record row S36) | `s36_pred.json` | not included | — |
-| Section 7, runs continued to 65,536 tokens: second stage (record row CX) | `cx_analysis_stage2.json` | not included | — |
+| Record row CX, second stage: Qwen3.5-27B on OlympiadBench continued to 65,536 tokens (not printed in the paper) | `cx_analysis_stage2.json` | not included | — |
 | Record row R10 (restoration at BaseRule's heads at 4B and 9B; its restored runs are the divisor-4096 arms of R11) | `r10_analysis.json` | not included | — |
 | Section 6.5, horizon dose at a fixed output size at BaseRule's heads at 2B, 4B and 9B on OlympiadBench (record row R11) | `r11_analysis.json` | not included | — |
 | Section 6.5, the same on MATH-500 (record row R12) | `r12_analysis.json` | not included | — |
@@ -173,11 +173,11 @@
 | Record row M2b | `m2b_analysis.json` | not included | — |
 | Record row M2c (stage 1) | `m2c_stage1.json` | not included | — |
 | Record row M2d (ii) | `m2d_analysis.json` | not included | — |
-| Sections 4.7 and 7, the same screen: post hoc check of one model (record row M5) | `m5_nemotron_close_posthoc.json` | not included | — |
+| Record row M5: post hoc check of the thinking-close sequence of Nemotron-Nano-9B-v2 in the same screen (not printed in the paper) | `m5_nemotron_close_posthoc.json` | not included | — |
 | Record row NSb | `ns_fs6b.json` | not included | — |
 | Section 4.7, Olmo-Hybrid-Think-SFT-7B base runs (record row OH) | `oh0_descriptive.json` | not included | — |
 | Record row R3-B (0.8B); Section 5.4 | `r3b_08b_analysis.json` | not included | — |
-| Section 7, matched token cost under greedy decoding on OlympiadBench (record row R6-C) | `r6c_caps.json` | not included | — |
+| Section 7, matched limits for greedy OlympiadBench at 4B and 9B (record row R6-C; the comparison is in `r6_analysis.json`) | `r6c_caps.json` | not included | — |
 | Section 4.7, Qwen3.5-27B (record row S27) | `s27_analysis.json` | not included | — |
 | Section 4.7, Qwen3.8-27B base runs (record row S38) | `s38_desc.json` | not included | — |
 | Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t66_analysis.json` | not included | — |

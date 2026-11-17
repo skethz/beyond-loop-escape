@@ -10,6 +10,12 @@ record, not a library: use `loopedits/` and `tools/` for new runs.
 - Several scripts check that they are started through a GPU launcher of the cluster they ran on; that launcher, the
   script that selects the development set, the greedy generation script used at 4B and 9B, and one GPU model loader are not included. `loopedits/rule.py` contains an
   equivalent loader.
+- The label "untestable (no headroom)" in `hy_analyze.py` and `x_analyze.py` is the registered gate of those tests, a base loop share below 0.10. It is not the
+  headroom of the paper's bound, which is the share of runs that reach the token limit. The gate closed for Qwen3-4B and Nemotron-3-Nano-4B on greedy MATH-500 (loop shares 8.6% and 1.8%);
+  both also reach the limit in 2.2% of runs.
+- The label "untestable (no headroom)" in `hy_analyze.py` and `x_analyze.py` is the registered gate of those tests, a base loop share below 0.10. It is not the
+  headroom of the paper's bound, which is the share of runs that reach the token limit. The gate closed for Qwen3-4B and Nemotron-3-Nano-4B on greedy MATH-500 (loop shares 8.6% and 1.8%);
+  both also reach the limit in 2.2% of runs.
 
 | Script | Role |
 |---|---|

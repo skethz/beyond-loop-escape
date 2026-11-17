@@ -45,7 +45,8 @@ def headroom_bound(loop_share, rescued_accuracy, eps_normal=0.0, eps_loop=0.0):
     """Upper bound on the gain of an edit that acts only on loops (Headroom theorem of the paper).
 
     loop_share is D_B of the theorem: the share of samples that reach the token limit, with or without a
-    detected loop, not the detected loop share alone."""
+    detected loop, not the detected loop share; eps_loop is epsilon_L, the accuracy of samples that reach the limit under
+    the edit."""
     return eps_normal + eps_loop + loop_share * rescued_accuracy
 
 
