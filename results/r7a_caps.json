@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "olyg_2b": {
+      "close_id": 248069,
+      "n_force": 3,
+      "a_bar": 3019.6755070202807,
+      "n_rows": 674,
+      "n_base_capped": 641,
+      "base_cb_tokens": 34357.109792284864,
+      "fixed_cap_expected_tokens": {
+        "4096": 7048.447865214258,
+        "8192": 10986.383388807304,
+        "16384": 18775.29376854593
+      },
+      "arms": {
+        "rule4": {
+          "arm_cb_tokens": 28944.50296735905,
+          "matched_cap": 27077,
+          "note": "matched",
+          "expected_base_tokens": 28944.749258160173
+        }
+      }
+    }
+  },
+  "fixed_caps": [
+    4096,
+    8192,
+    16384
+  ],
+  "src_cap": 32768
+}

@@ -94,6 +94,19 @@
 | Record row R5-E | `r5e_tokens.json` | not included | — |
 | Record row R5-F | `r5f_analysis.json` | not included | — |
 | Record row R5-G | `r5g_analysis.json` | not included | — |
+| Record row R6-A, R6-B, R6-C | `r6_analysis.json` | not included | — |
+| Record row R7-A | `r7round_A.json`, `r7a_caps.json` | not included | — |
+| Record row R7-B | `r7round_B.json` | not included | — |
+| Record row R7-E | `r7round_E.json` | not included | — |
+| Record row R7-C | `r7round_C.json` | not included | — |
+| Record row R8-A | `r8a_approx.json` | not included | — |
+| Record row R8-B | `r8_B.json` | not included | — |
+| Record row R8-C | `r8_C.json` | not included | — |
+| Record row R8-D | `r8_D.json` | not included | — |
+| Record row R9-A | `r9_A.json` | not included | — |
+| Record row R9-C | `r9_C.json` | not included | — |
+| Record row R9-D | `r9_D.json` | not included | — |
+| Record row R10-H | `r3e_edits.csv` (the per-edit table of record row R3-E) | not included | — |
 | Intervals added after the first analysis for statements of Sections 4 to 7 | `posthoc_ci_equiv.json`, `posthoc_ci_heldout.json`, `posthoc_ci_mech.json`, `posthoc_ci_panel.json` | not included | — |
 
 Arm names inside the JSON files are run names: `rule4` BaseRule, `rulectl4` its matched control, `sp4` Horizon-2B,

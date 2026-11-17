@@ -1,0 +1,29 @@
+{
+  "item": "A",
+  "seed": 477,
+  "selftest": false,
+  "not_run": [],
+  "result": {
+    "cap": 27077,
+    "cap_note": "matched",
+    "arm_cb_tokens": 28944.50296735905,
+    "base_cstar_tokens": 28948.375370919883,
+    "token_ratio": 1.0001337871845717,
+    "arm_forced_acc": 0.5281899109792285,
+    "base_cstar_acc": 0.4836795252225519,
+    "n_cut": 641,
+    "M": [
+      0.04451038575667656,
+      0.01483679525222552,
+      0.07422106824925795
+    ],
+    "label": "beyond decoding at matched cost"
+  },
+  "readings": {
+    "A1": "holds",
+    "label": "beyond decoding at matched cost",
+    "second_analyst": {
+      "F-J1": "holds"
+    }
+  }
+}

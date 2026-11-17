@@ -241,7 +241,12 @@ BaseRule over batches of loops at 2B, 4B and 9B, the integrity battery and milde
 OlympiadBench, the two audit checks on labelled, public and audit-tuned edits, the 27B models, and runs continued to a
 limit of 65,536 tokens; then the restoration control on matched heads, the escape measure of the other-neuron writes,
 the token cost of loop-triggered forcing, the gate and value inputs of neuron 11 under head ablation, and BaseRule on
-OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G). [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
+OlympiadBench under greedy decoding at 4B and 9B (record rows R5-A to R5-G); then, on held-out OlympiadBench, BaseRule
+under greedy decoding at 2B and with the heads selected on 9B, matched token cost, a limit of 65,536 tokens and the two
+intermediate decodings (R6-A to R7-C); the capped runs without a detected loop, escape writes at 4B and 9B, truncation
+against output scaling and the mild dose at 4B (R8-A to R8-D); the 0.8B editor-made edits, random same-layer head sets
+and the stages of forced termination (R9-A, R9-C, R9-D); and the two audit checks taken apart (R10-H). The scripts of
+these later tests are not in `experiments/`. [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
 [`record/experiments_record.md`](record/experiments_record.md).
 
 ## <a name="figures"></a> Figures
