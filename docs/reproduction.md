@@ -115,7 +115,7 @@
 | Section 7, second seed of the forced comparison at 2B (record row R9-B) | `r9_B.json` | not included | — |
 | Section 5.4, BaseRule against random head sets on OlympiadBench at 4B and 9B (record row R9-C) | `r9_C.json` | not included | — |
 | Section 5.1, forced termination without the boxed cue (record row R9-D) | `r9_D.json` | not included | — |
-| Section 9, per-edit table of the 15 labelled edits (record rows R3-E, R10-H) | `r3e_edits.csv` | not included | — |
+| Section 9, per-edit table of the 15 labelled edits (the rows with source "registered"; the sixteenth row, "R3-D removal" with source "addendum", is not among them; record rows R3-E, R10-H) | `r3e_edits.csv` | not included | — |
 | Section 5.4, BaseRule against its matched control (paired intervals) | `audit_abstract_ci.json` | not included | — |
 | Section 6.5, short-loop onset under the divisor 32 with and without the presence penalty (record row FP5) | `fp5_analysis.json` | not included | — |
 | Section 6.4, Copy-head attention under truncation (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |

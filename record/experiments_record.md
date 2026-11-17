@@ -70,9 +70,9 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | FP6 | baseline repetitiveness | — | P1–P4 | — |
 | FP7 | attention copy heads | P3, P4 | P1, P2 | §6.4 |
 | FP8 | copy-head attention under sp4 | P2, P3 | P1 | §6.4 |
-| H1 | held-out OlympiadBench | P2–P4 | P1 (its accuracy part held; its loop part failed) | §7 |
-| HCB | held-out arms vs forced termination | P1–P3 | first analyst (expectation, not a test): 2B sp4 within forcing (read "beyond forcing") | §7 |
-| E3 | rule vs 19 random same-layer head sets | P1, P2 | — | §5.4 |
+| H1 | held-out OlympiadBench | P2–P4 | P1 (its accuracy part held; its loop part failed) | §7, App. B |
+| HCB | held-out arms vs forced termination | P1–P3 | first analyst (expectation, not a test): 2B sp4 within forcing (read "beyond forcing") | §7, App. B |
+| E3 | rule vs 19 random same-layer head sets | P1, P2 | — | §5.4, App. B |
 | E2b | 2B BaseRule and Horizon-2B under forced termination on MATH-500 (forced arm - forced base: BaseRule +1.4 [0.0, 2.7], Horizon-2B +1.4 [-0.15, 2.9], control -1.3 [-2.6, 0.2]; all three read "within forcing"; e3_analysis.json) | first analyst (expectation, not a test): BaseRule "within forcing" | — | §5.2, §5.4 |
 | R1 | rule heads period-selective at 2B, 4B, 9B | P1 | — | §6.1 |
 | E4a | copy tax of the rule at 2B, 4B, 9B | P1, P2 | — | §4.4 |
@@ -83,7 +83,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | R3 | detector sensitivity (six settings) | P1 | P2 | — |
 | R8 | CB application rates (descriptive) | — | — | §3 |
 | E4c | rule cost at 4B, 9B (frozen protocol) | P1 | — | §5.4 |
-| E6 | 2B held-out control arms | P1–P3 | — | §7 |
+| E6 | 2B held-out control arms | P1–P3 | — | §7, App. B |
 | E7 | rule in the original 0.8B | P1, P2 | — | §5.4 |
 | E8 | horizons on real text | P2, P3 | P1 | §5.1 |
 | E9 | which of BaseRule's heads carry its effect at 4B (single heads and pairs; the four single-head shares sum to 0.25 [-0.52, 0.84]; L2H23 alone -0.71 [-1.10, -0.44]; the late pair 0.78 [0.61, 0.97]; e91011_analysis.json) | — (labels: L17H6, L21H7, L4H9 "part"; L2H23 and the early pair "reverse"; the late pair "part") | — | §5.4 |
@@ -97,7 +97,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | S3f | arm under forcing vs forcing the base earlier at matched token cost, M, and vs loop-triggered forcing, D (M "beyond", Bonferroni, at 0.8B rule and sp_p50, 2B rule and sp4 on MATH-500, 2B and 9B rule on OlympiadBench; "not distinguishable" at 4B OlympiadBench and 9B MATH-500 greedy; "below" at 4B MATH-500 greedy, not Bonferroni-robust; D "beyond" at 0.8B rule and sp_p50, 2B rule and sp4 on MATH-500 and 2B rule on OlympiadBench; "not distinguishable" at 4B and 9B on OlympiadBench and on MATH-500 greedy; results/s3f_analysis.json 6f836c14, 2026-11-11T22:48Z) | — (no forecast was registered; readings as in the question) | — | §7, App. B |
 | NP | greedy gain split into presence penalty and temperature at 4B, 9B (NP-L "both" at both sizes, Bonferroni too: E_pp +4.4 / +5.9 pp, E_T +9.0 / +7.1 pp; results/np_analysis.json 0ae13d21, 2026-11-12T01:59Z) | P1–P3; first analyst (expectation, not a test): NP-L "both" at each size | — | §5.4, App. B |
 | DS | BaseRule chosen from OlympiadBench loops, evaluated on MATH-500 at 2B (frozen) and 4B (greedy) (DS-L "smaller gain" at both: 1 of 4 heads shared; ds − base +9.4 / +7.8 pp; ds − math −5.0 / −6.0 pp; results/ds_analysis.json c89e534d, 2026-11-12T02:02Z) | P2; P4 (95% intervals only, not Bonferroni) | P1, P3; first analyst (expectation, not a test): P1 and "keeps the gain" at 2B (read "smaller gain") | §5.4, App. B |
-| N9 | BaseRule applied to the 9B base, vs matched control and long4 (rule9 = 3 of 4 4B indices + L10H16; greedy +15.8, OlympiadBench +3.3, vs long4 +6.4 / +2.5, 4B OlympiadBench vs long4 +3.4, all Bonferroni; forced: no 9B arm differs from the forced base; results/n9_analysis.json 32db0968, 2026-11-12T02:41Z) | P1a, P1b, P2–P7 | — | §5.4, §7 |
+| N9 | BaseRule applied to the 9B base, vs matched control and long4 (rule9 = 3 of 4 4B indices + L10H16; greedy +15.8, OlympiadBench +3.3, vs long4 +6.4 / +2.5, 4B OlympiadBench vs long4 +3.4, all Bonferroni; forced: no 9B arm differs from the forced base; results/n9_analysis.json 32db0968, 2026-11-12T02:41Z) | P1a, P1b, P2–P7 | — | §5.4, §7, App. B |
 | TS | truncation vs output scaling at 0.8B and 4B (RG "graded" at both; H "differs" at 0.8B, output gains less accuracy at matched loops: ÷32 −4.2 Bonferroni, ÷4096 −2.4; "not distinguished" at 4B; results/ts_analysis.json 4580b816, 2026-11-12T02:45Z) | first analyst (expectation, not a test): RG "graded" at both sizes; H "not distinguished" at 4B | — (no expectation was registered for H at 0.8B; it read "differs") | §6.6 |
 | P1a | conditional escape of the 21 n11 directions on the development panel ("all escape": every direction raises the share of looped runs that finish, +23.9 to +88.2 pp vs base 1.3%, Bonferroni; loop share not distinguishable from base in 9 of 21 (95% intervals; 11 of 21 with the Bonferroni intervals); results/p1a_analysis.json fb5ea7b7, 2026-11-12T03:25Z) | readings only (no prediction) | — | §4.3 |
 | P1c | BaseRule selection cost (2B 4,624 forward passes, 29 M tokens, 577 s on one B200; 9B 12,304, 73 M, 3,085 s) and the §4.4 norm convention (2.2 vs 3.6 are norms of the change; edited columns 2.0 vs 3.3); results/p1c_measure.json be07eb6e, 2026-11-12T03:26Z | measurement | — | §4.4, §5.4 |

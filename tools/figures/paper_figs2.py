@@ -120,7 +120,7 @@ def fig_writes():
 # ---------------------------------------------------------------------------------------------------------------------
 def fig_detector():
     fig, (a, b) = sub((1, 2), h=112)
-    act = [0.07, -0.74, -1.72, -2.04, -2.18]
+    act = [0.08, -0.74, -1.72, -2.04, -2.18]
     a.axhline(0, color=GRAY, lw=0.6)
     a.plot(range(1, 6), act, color=INK, lw=1.2, marker="o", ms=4, mec="white", mew=0.6, clip_on=False, zorder=3)
     a.plot([2, 5], [0.2, 0.2], color=GRAY, lw=0.8, ls=(0, (2, 1.4)))
