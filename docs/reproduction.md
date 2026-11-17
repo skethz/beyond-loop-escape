@@ -28,12 +28,14 @@
 | Fig. 6 (BaseRule) | schematic | — (the selection it depicts is computed by `f3_rule.py`) | `paper_figs.py` (`fig_method_rule_col`) |
 | Fig. 7, Table 5 (BaseRule on MATH-500) | `e3_analysis.json`, `x_analysis.json`, `e467_analysis.json`, `e91011_analysis.json`, `s4g_analysis.json` (forced values at 4B and 9B; record row S4g) | `e3_analyze.py`, `e467_analyze.py`, `e91011_analyze.py`, `x_analyze.py` (`s4g_analysis.json`: not included) | `paper_figs.py` (`fig_rule_null`) |
 | Fig. 8 (loop period) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
-| Fig. 9, Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_probes`, `fig_local`) |
+| Fig. 9 (probe design) | schematic | — | `paper_figs2.py` (`fig_probes`) |
+| Fig. 13 (local probes) | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_local`) |
 | Fig. 10 (recurrent against attention heads) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
-| Fig. 11, Table 6 (held-out OlympiadBench); Section 7, capped runs without a detected loop (`h1x_crosstab.json`) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (they import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
+| Fig. 11, Table 6 (held-out OlympiadBench); Section 7, capped runs without a detected loop (`h1x_crosstab.json`) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (all but `hcb_analyze.py` import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
 | Fig. 12 (directions written into n11) | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
 | Section 4.2, match length against layout (record row T57) | `t57_analysis.json` | not included | — |
 | Section 4.2 and Fig. 1 panel 5, activation by repeat | values typed into the script; their result file is not included | not included | `make_teaser.py` |
+| Sections 4.2 and 4.3: AUC of earlier occurrences, the rank and cosine in the pre-trained checkpoint, loop selectivities of layer-19 neurons | result files not included | not included | — |
 | Table 5, row for the rule selected on 9B; comparison with the longest-horizon heads | `n9_analysis.json` | not included | — |
 | Table 7 (decoding and selection data) | `np_analysis.json`, `ds_analysis.json` | not included | — |
 | Section 6.6, truncation against output scaling at 0.8B and 4B | `ts_analysis.json` | not included | — |
@@ -88,11 +90,11 @@
 | Record row X1 | `x1_analysis.json` | not included | — |
 | Record row X2b | `x2b_analysis.json` | not included | — |
 | Record row XA | `xa_analysis.json` | not included | — |
-| Record row R3-A | `r3a_ledger.json` | not included | — |
+| Section 6.6, capped runs without a detected loop after attention-head removal; record row R3-A | `r3a_ledger.json` | not included | — |
 | Record row XT | `xt_analysis.json` | not included | — |
 | Record row AG3 (editor trials) | `ag3_analysis.json` | not included | — |
 | Record row R5-A | `r5a_analysis.json` | not included | — |
-| Record row R5-D | `r5d_analysis.json` | not included | — |
+| Section 4.3, the same write through three other layer-19 neurons (record row R5-D) | `r5d_analysis.json` | not included | — |
 | Record row R5-E | `r5e_tokens.json` | not included | — |
 | Record row R5-F | `r5f_analysis.json` | not included | — |
 | Record row R5-G | `r5g_analysis.json` | not included | — |
@@ -139,7 +141,7 @@
 | Record row FS3b | `fs1_cells.json` | not included | — |
 | Record row FS1m | `fs1_match.json` | not included | — |
 | Record row FS1u | `fs1u_clean.json` | not included | — |
-| Record row FS3b | `fs3b_analysis.json` | not included | — |
+| Section 4.1, the finish-share term on OlympiadBench (record row FS3b) | `fs3b_analysis.json` | not included | — |
 | Record row FS4c | `fs4c_cells.json` | not included | — |
 | Record row FS5 | `fs5_analysis.json` | not included | — |
 | Record row FS6 | `fs6_analysis.json` | not included | — |
@@ -174,7 +176,7 @@
 | Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t72_analysis.json` | not included | — |
 | Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `t83_analysis.json` | not included | — |
 | Record row X2-lite | `x2_stability.json` | not included | — |
-| Record row X3 | `x3_analysis.json` | not included | — |
+| Section 6.5, mean subtraction (record row X3) | `x3_analysis.json` | not included | — |
 | Record row X4 | `x4_audit.json` | not included | — |
 | Record row X6 | `x6_onset_exit.json` | not included | — |
 | Outputs behind Sections 4.3, 4.4 and 4.7 and Table 4 | `x_analysis.json` | `x_analyze.py` | — |
