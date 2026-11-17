@@ -5,7 +5,7 @@
     "2B": "Qwen3.5-2B",
     "4B": "Qwen3.5-4B",
     "9B": "Qwen3.5-9B",
-    "gemma": "Gemma 3 270M (escape analysis only)"
+    "gemma": "Gemma 3 270M (escape analysis only; run with its authors' sampling, temperature 1.0, top-k 64, top-p 0.95, and a limit of 8,192 tokens)"
   },
   "gdn_heads": {
     "0.8B": {

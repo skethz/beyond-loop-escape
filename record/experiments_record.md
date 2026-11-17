@@ -28,7 +28,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | T66 | copy tax | P66a–f | — | §4.4 |
 | T68 | tax threshold law | P68b, c | P68a | §4.4 |
 | T72 | is the n11 write inside loops gated? (median absolute activation 2.30 in loops against 0.163 before; t72_analysis.json) | P1, P2, P3 | — | §4.3 |
-| S2, S3 | 2B homolog and transfer | all | — | §4.7 |
+| S2, S3 | 2B homolog and transfer | all | — | §4.4, §4.7, §5.2 |
 | S3c | 2B homolog dose series | P1; reading S3c-L "no escape" (no forecast) | — | §4.7 |
 | T83 | 2B homolog, MATH-500 (new runs) | P2, P3 | P1 | §4.7 |
 | T88 | relative loop-excess write | P1, P3 | P2 | §4.7 |
@@ -61,7 +61,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | F1 | dose and lengthening | P2 | P1, P3, P4 | §5.3 |
 | F2 | long-range loss cost | — | P1–P4 | §5.3 |
 | F3 | base-only rule recovers sp heads | — | P1–P3 ("partial") | §5.4 |
-| X | rule across 2B, 4B, 9B | P0–P4, P2b | — | §4.7, §5.4, App. B |
+| X | rule across 2B, 4B, 9B, and the 4B homolog write (L30 n47 × −12; X-P4); results/x_analysis.json c9901831 | P0–P4, P2b | — | §4.7, §5.4, App. B |
 | FP | loop period vs dose | P2, P4 | P1 (reversed), P3 | §6.1 |
 | FP2 | entry and maintenance | P1–P3; first analyst (expectation, not a test): P1 holds | — | §6.2 |
 | FP3 | self-reinforcement | P1, P3, P4 | P2 | §6.3 |
