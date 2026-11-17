@@ -9,8 +9,8 @@ record, not a library: use `loopedits/` and `tools/` for new runs.
 - Identifiers such as T67, S3f or H1 in the docstrings are internal labels of single tests.
 - Where a docstring quotes the paper, it quotes the draft that was current when the script was run: "the abstract's 'at most half'" in `e3_analyze.py` is not in the submitted abstract, which says that the rule gains more than matched or random heads, and "the paper's test (i)" in `hcb_analyze.py` is the comparison with forced termination, the first check of Section 9.
 - Several scripts check that they are started through a GPU launcher of the cluster they ran on; that launcher, the
-  script that selects the development set, the greedy generation script used at 4B and 9B, and one GPU model loader are not included. `loopedits/rule.py` contains an
-  equivalent loader.
+  script that selects the development set, the greedy generation script used at 4B and 9B, one GPU model loader and the module `qwen_math_evaluate.py` that `math500.py`, `mathset.py` and `common.py` import are not included. That module is ours: it holds the frozen protocol's sampling settings (`configs/frozen.json`) and loads the grader `mathqa.py` of the original release, which is what the comments "frozen evaluator" and "the released evaluator's loader" refer to. `loopedits/rule.py` contains a
+  loader equivalent to the GPU model loader.
 - The label "untestable (no headroom)" in `hy_analyze.py` and `x_analyze.py` is the registered gate of those tests, a base loop share below 0.10. It is not the
   headroom of the paper's bound, which is the share of runs that reach the token limit. The gate closed for Qwen3-4B and Nemotron-3-Nano-4B on greedy MATH-500 (loop shares 8.6% and 1.8%);
   both also reach the limit in 2.2% of runs.

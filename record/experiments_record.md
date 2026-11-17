@@ -38,11 +38,11 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | S4b | 0.8B heads matched in 2B and 4B (functional homologs) | P1–P4 | — | §4.7, §5.4, App. B |
 | G1 | Gemma headroom (exploratory) | P1–P5 | — | §4.7 |
 | G2 | does neuron 11 stand out among all MLP neurons as a repeat detector, and does Gemma 3 270M have such a neuron? (AUC of exact repeats with match length >= 8 against reshuffled words with match length <= 2, for every MLP neuron: Qwen3.5-0.8B L19 n11 AUC 0.003, rank 45 of 86,016; Gemma has 62 neurons with separation >= 0.9, 22 of them with abs(rho) >= 0.5 against match length; results/g2_analysis.json adc670d9, 2026-11-09T20:04Z) | G2-P1, G2-P2 | — | §4.2 |
-| G3 | Gemma detector write | P1, P2 | — | §4.7, App. B |
+| G3 | Gemma detector write | P1, P2 (labels without a forecast: L10 n213 "escape transfers", L16 n375 "more loops") | — | §4.7, App. B |
 | G4 | Gemma tax gating | — | P1, P2 | — |
 | S1, S1x | 0.8B to 9B: headroom by size | S1-P1, P2; S1x-P1 | S1x-P2 | §4.7 |
 | T97 | R3 and D (the 2B homolog's −24 write) on OlympiadBench (P4 is a question without a forecast; its reading is 'split') | P2, P3 | P1 (R3 misses plain transport by 0.049) | §7 |
-| E12 | published edit split by write | — | composite | §4.6 |
+| E12 | published edit split by write | — (labels without a forecast, shares of the published edit's effect: layer-15 write, loop reduction "part" and escape "full"; layer-19 write, both "part"; n11's column alone, escape "part"; escape lost without n11's column "reverse") | composite | §4.6 |
 | E13 | site or direction at layer 15 | — | site, direction ("mixed") | §4.6 |
 | E14 | layer-15 components and size ("together", "neither", "direction") | joint direction (R1 "together", R2 "neither") | size, marker component, site with enough dose (R3 "direction") | §4.6 |
 | S6 | copy tax of every edit | — (S6-P2 is a reading without a predicted direction: L15 "tax", L19 "likelihood only") | P1 | §4.4 |
@@ -78,7 +78,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | R1 | rule heads period-selective at 2B, 4B, 9B | P1 | — | §6.1 |
 | E4a | copy tax of the rule at 2B, 4B, 9B (controls, descriptive: exact copying 100% and 'no tax' at each size; results/e4a_analysis.json) | P1, P2 | — | §4.4 |
 | R2 | R3 removes repeats, not only loops | P1, P2 | — | — |
-| R7 | OlympiadBench overlap with development data (MATH-500 and the editors' practice data): 1 of 674 problems is flagged, against a MATH-train problem (registered bound: at most 6); without it the plain and forced accuracy changes of the seven registered held-out arms at 2B, 4B and 9B (14 estimates) move by at most 0.055 pp; results/r7_overlap.json | P1 | — | §7 |
+| R7 | OlympiadBench overlap with development data (MATH-500 and the editors' practice data): 1 of 674 problems is flagged, against a MATH-train problem (registered bound: at most 6); without it the plain and forced accuracy changes of the seven registered held-out arms at 2B, 4B and 9B (14 estimates) move by at most 0.06 pp; results/r7_overlap.json | P1 | — | §7 |
 | R4 | 2B rule without the problems it saw | P1 | — | App. B |
 | R6 | 0.8B to 9B: gains under strict grading | P1 | — | §3 |
 | R3 | 2B, 4B and 9B: detector sensitivity (six settings) | P1 | P2 | — |
