@@ -105,6 +105,7 @@
 | Record row R8-C | `r8_C.json` | not included | — |
 | Record row R8-D | `r8_D.json` | not included | — |
 | Record row R9-A | `r9_A.json` | not included | — |
+| Record row R9-B | `r9_B.json` | not included | — |
 | Record row R9-C | `r9_C.json` | not included | — |
 | Record row R9-D | `r9_D.json` | not included | — |
 | Record row R10-H | `r3e_edits.csv` (the per-edit table of record row R3-E) | not included | — |
