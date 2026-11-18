@@ -99,8 +99,8 @@ python tools/select_heads.py --model /path/Qwen3.5-2B --generations runs/base_2b
 
 The rule truncates one head at a time and scores it by the change in the log-probability of the actual next token in
 the first 64 tokens after loop onset, minus the change in a control window before the loop, on the first 16 base
-generations that loop with onset between 2,048 and 8,192 tokens (in the paper, the 4B and 9B selections read the bases' greedy runs, and the 27B selections use the window from 1,024 to 16,384 tokens). The four most negative heads are selected. It uses no
-edit, no editor output and no correctness label.
+generations that loop with onset between 2,048 and 8,192 tokens (in the paper, the 4B and 9B selections read the bases' greedy runs, and the 27B selections use the window from 1,024 to 16,384 tokens). The four most negative heads are selected. It needs no
+edit, no editor output and no correctness label, only the base model and its loop samples.
 
 <p align="center">
   <img src="figures/method_rule_col.png" width="520" alt="The head-selection rule">
