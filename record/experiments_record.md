@@ -42,7 +42,7 @@ their paths were made relative, analyst labels and device identifiers were neutr
 | G2 | does neuron 11 stand out among all MLP neurons as a repeat detector, and does Gemma 3 270M have such a neuron? (AUC of exact repeats with match length >= 8 against reshuffled words with match length <= 2, for every MLP neuron: Qwen3.5-0.8B L19 n11 AUC 0.003, rank 45 of 86,016; Gemma has 62 neurons with separation >= 0.9, 22 of them with abs(rho) >= 0.5 against match length; results/g2_analysis.json adc670d9, 2026-11-09T20:04Z) | G2-P1, G2-P2 | — | §4.2 |
 | G3 | Gemma detector write | P1, P2 (labels without a forecast: L10 n213 "escape transfers", L16 n375 "more loops") | — | §4.4, §4.7, App. B |
 | G4 | Gemma tax gating | — | P1, P2 | — |
-| S1, S1x | 0.8B to 9B: headroom by size on MATH-500 (frozen protocol) | S1-P1, P2; S1x-P1 | S1x-P2 | §4.7 |
+| S1, S1x | 0.8B to 9B: headroom by size on MATH-500 (frozen protocol) | S1-P1, P2; S1x-P1 | S1x-P2 | §3, §4.7, §5.4 |
 | T97 | R3 and D (the 2B homolog's −24 write) on OlympiadBench (P4 is a question without a forecast; its reading is 'split') | P2, P3 | P1 (R3 misses plain transport by 0.049) | §7 |
 | E12 | published edit split by write | — (labels without a forecast, shares of the published edit's effect: layer-15 write, loop reduction "part" and escape "full"; layer-19 write, both "part"; n11's column alone, escape "part"; escape lost without n11's column "reverse") | composite | §4.6 |
 | E13 | site or direction at layer 15 | — | site, direction ("mixed") | §4.6 |
