@@ -121,7 +121,7 @@
 | Section 6.5, short-loop onset under the divisor 32 with and without the presence penalty (record row FP5) | `fp5_analysis.json` | not included | — |
 | Sections 6.4 and 6.5, Copy-head attention under truncation and under the mild dose (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |
 | Section 4.2, rank of n11 among MLP neurons (record row G2) | `g2_analysis.json` | not included | — |
-| Section 4.7, headroom by model size (record row S1, S1x) | `s1x_analysis.json` | not included | — |
+| Sections 3, 4.7 and 5.4: headroom by model size, and the 4B and 9B shares of MATH-500 samples that reach the limit (record row S1, S1x) | `s1x_analysis.json` | not included | — |
 | Section 4.7, the 2B homolog column-scale series (record row S3c); Section 5.2, Horizon-2B against its matched control (record row S3b) | `s3bc_analysis.json` | not included | — |
 | Table 8, matched limits (record row S3f) | `s3f_caps.json` | `s3f_caps.py` | — |
 | Sections 4.7 and 5.4 and Table 4: the 4B homolog of neuron 11 (r = 0.87) and head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
@@ -185,7 +185,7 @@
 | Section 7, matched limits for greedy OlympiadBench at 4B and 9B (record row R6-C; the comparison is in `r6_analysis.json`) | `r6c_caps.json` | not included | — |
 | Section 4.7, Qwen3.5-27B (record row S27) | `s27_analysis.json` | not included | — |
 | Section 4.7, Qwen3.8-27B base runs (record row S38) | `s38_desc.json` | not included | — |
-| Section 4.4, the copying probe (record row T66) | `t66_analysis.json` | not included | — |
+| Section 4.4, the copying probe; Table 4, the 0.8B tax (record row T66) | `t66_analysis.json` | not included | — |
 | Section 4.4, the copying tax against the scale of the write (record row T68) | `t68_analysis.json` | not included | — |
 | Section 4.3, neuron 11's write inside loops (record row T72) | `t72_analysis.json` | not included | — |
 | Section 4.7 and Table 4, the 2B homolog on MATH-500 (record row T83) | `t83_analysis.json` | not included | — |
