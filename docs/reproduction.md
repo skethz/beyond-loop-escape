@@ -129,7 +129,7 @@
 | Sections 5.2 and 5.4, A_log correlations between sizes (record row S4a) | `s4a_analysis.json` | not included | — |
 | Section 4.7, loop selectivity of the 2B homolog against n11 (0.41 is the ratio of the two values of S; record row T88) | `t88_analysis.json` | not included | — |
 | Section 4.4, detector AUCs | `t66_posthoc_roc.json` | not included | — |
-| Section 4.7, n867-random by base loop state (record row T92, T92-S) | `t92s_analysis.json` | not included | — |
+| Section 4.7, n867-random in new MATH-500 generations (loop share, accuracy change) and by base loop state (record row T92, T92-S) | `t92_analysis.json` (the runs and their differences; its arm R3 is n867-random), `t92s_analysis.json` (by base loop state) | not included | — |
 | Section 7, n867-random on OlympiadBench (record row T97) | `t97_analysis.json` | not included | — |
 | Section 4.7, a more loop-selective 2B neuron (record row T98) | `t98_analysis.json` | `t98_analyze.py` | — |
 | Section 6.5, the heads' output scale on one MATH-500 problem (the check behind "lie near that scale") | `diag_s2w_eps.json` | not included | — |
