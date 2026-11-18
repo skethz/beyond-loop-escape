@@ -127,7 +127,7 @@
 | Sections 4.7 and 5.4 and Table 4: the 4B homolog of neuron 11 (r = 0.87) and head matches between sizes (record row S4b) | `s4b_analysis.json` | not included | — |
 | Sections 4.4 and 4.7, Fig. 3 and Table 4 (r = 0.93), the 2B homolog and its write; Section 5.2, same-index match of the GDN heads within their layer and the likelihood cost of Horizon-2B (record rows S2, S3) | `s_analysis.json` | not included | — |
 | Sections 5.2 and 5.4, A_log correlations between sizes (record row S4a) | `s4a_analysis.json` | not included | — |
-| Section 4.7, loop selectivity of the 2B homolog against n11 (0.41 is the ratio of the two values of S; record row T88) | `t88_analysis.json` | not included | — |
+| Section 4.7, the 2B homolog's write inside loops in excess of other text, against n11's (0.41 is the ratio of the two values of S; record row T88) | `t88_analysis.json` | not included | — |
 | Section 4.4, detector AUCs | `t66_posthoc_roc.json` | not included | — |
 | Section 4.7, n867-random in new MATH-500 generations (loop share, accuracy change) and by base loop state (record row T92, T92-S) | `t92_analysis.json` (the runs and their differences; its arm R3 is n867-random), `t92s_analysis.json` (by base loop state) | not included | — |
 | Section 7, n867-random on OlympiadBench (record row T97) | `t97_analysis.json` | not included | — |
