@@ -116,7 +116,7 @@
 | Section 7, second seed of the forced comparison at 2B (record row R9-B) | `r9_B.json` | not included | — |
 | Section 5.4, BaseRule against random head sets on OlympiadBench at 4B and 9B (record row R9-C) | `r9_C.json` | not included | — |
 | Section 5.1, forced termination without the boxed cue (record row R9-D) | `r9_D.json` | not included | — |
-| Section 9, per-edit table of the 16 edits labelled before R16, all of which enter its pooled table of 41 edits (15 rows with source "registered", the edits of record rows R3-E and R10-H, and "R3-D removal" with source "addendum") | `r3e_edits.csv` | not included | — |
+| Section 9, per-edit table of the 16 edits of R3-E and its addendum, all of which enter R16's pooled table of 41 edits (15 rows with source "registered", the edits of record rows R3-E and R10-H, and "R3-D removal" with source "addendum"; R4-F's four, also labelled before R16, are in `r4f_analysis.json`) | `r3e_edits.csv` | not included | — |
 | Section 5.4, BaseRule against its matched control (paired intervals) | `audit_abstract_ci.json` | not included | — |
 | Section 6.5, short-loop onset under the divisor 32 with and without the presence penalty (record row FP5) | `fp5_analysis.json` | not included | — |
 | Sections 6.4 and 6.5, Copy-head attention under truncation and under the mild dose (record row FP8) | `fp8_analysis.json` | `fp8_analyze.py` | — |
@@ -148,7 +148,7 @@
 | Record row R13: the readout of BaseRule's heads split into its constant offset and its varying content at a fixed output size (not printed in the paper) | `r13_analysis.json` | not included | — |
 | Record row R15: second sampling seed of the 0.8B comparison under forced termination (not printed in the paper) | `r15_analysis.json` | not included | — |
 | Section 9, the ten edits dosed by an editor who knows the checks (six of them here) and the two checks against the labels of 41 edits (record row R16) | `r16_analysis.json` | not included | — |
-| Section 6.5, the integrity battery on the fixed-size arms at 4B and 9B (record row R17) | `r17_analysis.json` | not included | — |
+| Section 6.5, the integrity battery on the fixed-size arms at 4B (record row R17; the file also holds the 9B readings, which the paper does not print) | `r17_analysis.json` | not included | — |
 | Sections 2.3, 4.1 and 5.4, tables computed on existing runs (record row R4-D) | `r4d_tables/` | not included | — |
 | Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes, and BaseRule's accuracies in those runs (`eLN`, `cb_LN`, `pLN`; record row cells-rule4) | `cells_rule4.json` | not included | — |
 | Section 5.1, the same accuracies for the edit of Hu et al. | result file not included | not included | — |
