@@ -30,7 +30,7 @@
 | Fig. 8 (loop period); Section 6.1 (its printed intervals are in `posthoc_ci_mech.json`, keys `A_fp_2b_m500` and `B_r1`) | `fp_analysis.json`, `r1_period.json` | `fp_analyze.py`, `r1_period.py` | `paper_figs2.py` (`fig_period`) |
 | Fig. 9 (probe design) | schematic | — | `paper_figs2.py` (`fig_probes`) |
 | Fig. 13 (local probes); Sections 6.2 to 6.5 | `fp2_analysis.json`, `fp3_analysis.json`, `fp4_analysis.json`, `fp7_analysis.json` | `fp2_analyze.py`, `fp3_analyze.py`, `fp4_analyze.py`, `fp7_analyze.py` | `paper_figs2.py` (`fig_local`) |
-| Fig. 10 (recurrent against attention heads); Section 6.6 (the paired differences between the attention-head arm and BaseRule are in `posthoc_ci_equiv.json`, key `A_m500_2b`) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
+| Fig. 10 (recurrent against attention heads); Section 6.6 (the paired differences of the attention-head arm and of GDN-head removal against BaseRule are in `posthoc_ci_equiv.json`, key `A_m500_2b`) | `hy_analysis.json` | `hy_analyze.py` | `paper_figs.py` (`fig_specific`) |
 | Fig. 11, Table 6 (held-out OlympiadBench); Section 4.5, Horizon under forced termination on OlympiadBench (`e91011_analysis.json`; record row E11); Sections 4.7 and 5.2, n867-random and Horizon-2B under forced termination on OlympiadBench (`hcb_analysis.json`; record row HCB); Section 7, capped runs without a detected loop (`h1x_crosstab.json`); Section 7, BaseRule against its control at 4B and 9B (intervals in `posthoc_ci_heldout.json`, `families/*/contrasts`) | `h1_analysis.json`, `hcb_analysis.json`, `h1x_crosstab.json`, `e467_analysis.json`, `e91011_analysis.json` | `h1_analyze.py`, `hcb_analyze.py`, `h1x_crosstab.py`, `e467_analyze.py`, `e91011_analyze.py` (all but `hcb_analyze.py` import `t98_analyze.py`) | `paper_figs.py` (`fig_heldout`) |
 | Fig. 12 (directions written into n11); Section 4.3 | `t52_analysis.json` | not included | `paper_figs2.py` (`fig_generic`) |
 | Section 4.2, match length against layout (record row T57) | `t57_analysis.json` | not included | — |
@@ -43,7 +43,7 @@
 | Section 4.4, write norms; Section 5.4, cost of one selection | `p1c_measure.json` | not included | — |
 | Section 4.4 and 5.1, copying at 0.8B and the forced result of n998-rewrite | `p1b_analysis.json` | not included | — |
 | Section 4.7, search for an escape site at 2B | `es_analysis.json` | not included | — |
-| Section 6.5, truncation with the output size restored; normalised output size of the truncated heads (0.14, 0.13: `norm_ratio_trunc_over_base`) | `p2b_analysis.json` | not included | — |
+| Section 6.5, truncation with the output size restored; normalised output size of the truncated heads (0.14, 0.13: `norm_ratio_trunc_over_base`); output scaling by 1/8 against truncation (arm iv, `diff/iv-ii`) | `p2b_analysis.json` | not included | — |
 | Record row P2b-f (the same hook on the base model) | `p2bf_analysis.json` | not included | — |
 | Appendix B, Minerva (record row P2a) | `p2a_analysis.json` | not included | — |
 | Section 6.6, loop shares of Nemotron-3-Nano-4B and Qwen3-4B | `hy_analysis.json` | `hy_analyze.py` | — |
@@ -131,7 +131,7 @@
 | Section 4.4, detector AUCs | `t66_posthoc_roc.json` | not included | — |
 | Section 4.7, n867-random in new MATH-500 generations (loop share, accuracy change) and by base loop state (record row T92, T92-S) | `t92_analysis.json` (the runs and their differences; its arm R3 is n867-random), `t92s_analysis.json` (by base loop state) | not included | — |
 | Section 7, n867-random on OlympiadBench (record row T97) | `t97_analysis.json` | not included | — |
-| Section 4.7, a more loop-selective 2B neuron (record row T98) | `t98_analysis.json` | `t98_analyze.py` | — |
+| Section 4.7, a more loop-selective layer-12 neuron at 2B (record row T98) | `t98_analysis.json` | `t98_analyze.py` | — |
 | Section 6.5, the heads' output scale on one MATH-500 problem (the check behind "lie near that scale") | `diag_s2w_eps.json` | not included | — |
 | Record row R3 | `r3_detector.json` | not included | — |
 | Section 3, the grader fallback (record row R6) | `r6_grader.json` | not included | — |
