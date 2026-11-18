@@ -88,7 +88,7 @@
 | Section 4.4, copy cost of the random directions written to neuron 11 (record row R4-E(i)) | `r4e1_analysis.json` | not included | — |
 | Section 5.4, heads selected by zeroing the output instead of erasing the memory (record row R4-E(ii)) | `r4e2_analysis.json` | not included | — |
 | Section 7, runs continued to 65,536 tokens: 0.8B and 2B OlympiadBench (record row R4-E(iii)) | `r4e3_analysis.json` | not included | — |
-| Section 9, four of the ten edits dosed by an editor who knows the checks (record row R4-F) | `r4f_analysis.json` | not included | — |
+| Section 9, four of the ten edits dosed on both checks' data (record row R4-F) | `r4f_analysis.json` | not included | — |
 | Section 4.7, Qwen3.6-27B (record row S36) | `s36_analysis.json` | not included | — |
 | Section 4.7, further Qwen3.6-27B runs (record row S36C) | `s36c_minerva.json`, `s36c_olympiad_s1.json`, `s36cx_analysis.json`, `s36c_uuflip_olympiad_s1.json`, `s36c_uuflip_minerva.json` | not included | — |
 | Section 5.4, generation cost: a repetition penalty and no-repeat 32-grams on the base (record row X1) | `x1_analysis.json` | not included | — |
@@ -147,7 +147,7 @@
 | Section 6.5, the same on MATH-500 (record row R12) | `r12_analysis.json` | not included | — |
 | Record row R13: the readout of BaseRule's heads split into its constant offset and its varying content at a fixed output size (not printed in the paper) | `r13_analysis.json` | not included | — |
 | Record row R15: second sampling seed of the 0.8B comparison under forced termination (not printed in the paper) | `r15_analysis.json` | not included | — |
-| Section 9, the ten edits dosed by an editor who knows the checks (six of them here) and the two checks against the labels of 41 edits (record row R16) | `r16_analysis.json` | not included | — |
+| Section 9, the ten edits dosed on both checks' data (six of them here) and the two checks against the labels of 41 edits (record row R16) | `r16_analysis.json` | not included | — |
 | Section 6.5, the integrity battery on the fixed-size arms at 4B (record row R17; the file also holds the 9B readings, which the paper does not print) | `r17_analysis.json` | not included | — |
 | Sections 2.3, 4.1 and 5.4, tables computed on existing runs (record row R4-D) | `r4d_tables/` | not included | — |
 | Section 5.1, share of BaseRule's forced advantage in runs that the base loops through and the edit finishes, and BaseRule's accuracies in those runs (`eLN`, `cb_LN`, `pLN`; record row cells-rule4) | `cells_rule4.json` | not included | — |
