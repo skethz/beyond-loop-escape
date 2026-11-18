@@ -275,8 +275,9 @@ python paper_figs.py && python paper_figs2.py && python make_teaser.py     # wri
 
 ## <a name="proofs"></a> Proofs
 
-[`proofs/`](proofs/) holds the statements of the paper's appendix, each as a Lean 4 file and a Rocq file with the same
-base name: HorizonEdit, HorizonExp, RhoTrunc, PeriodStep, DeltaFamiliarity, DeltaHorizon, Headroom, Ledger, SplitBias,
+[`proofs/`](proofs/) holds the Rocq proofs of the statements of the paper's appendix and, for each, an independent Lean 4
+cross-check with the same base name (over the rationals or, for HorizonExp and RhoTrunc, an abstract linearly ordered
+field; Appendix A): HorizonEdit, HorizonExp, RhoTrunc, PeriodStep, DeltaFamiliarity, DeltaHorizon, Headroom, Ledger, SplitBias,
 LoopMediation and EpsNorm.
 
 ```bash
