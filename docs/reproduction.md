@@ -72,7 +72,7 @@
 | Section 4.7, writes to a 9B neuron (record row HJ stage 2) | `hj_analysis.json` | not included | — |
 | Section 4.7, four edits on bases with less headroom (record row HS) | `hs_analysis.json` | not included | — |
 | Section 4.7 (record row HX) | `hx_analysis.json` | not included | — |
-| Sections 4.7 and 7, base screen of five more models on OlympiadBench (record row M5) | `m5_screen.json` | not included | — |
+| Section 4.7, base screen of five more models on OlympiadBench (record row M5) | `m5_screen.json` | not included | — |
 | Record row M5-NP | `m5np_screen.json` | not included | — |
 | Section 4.7, a head rule on Olmo-Hybrid-Think-SFT-7B (record row OH-L) | `ohl_analysis.json` | not included | — |
 | Section 5.4, specificity of the head choice: batches at 2B (record row R3-B) | `r3b_2b_analysis.json` | not included | — |
