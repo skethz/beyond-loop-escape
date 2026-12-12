@@ -7,11 +7,11 @@ and without forced termination, and recompute the reported comparisons.
 By **Seungki Hong** and **Taekwang Jang**<br>
 ETH AI Center, ETH Zurich
 
-![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-B31B1B?logo=arxiv)
-[![Code](https://img.shields.io/badge/Code-GitHub-8C1515?logo=github)](https://github.com/skethz/beyond-loop-escape)
-[![Figures](https://img.shields.io/badge/Figures-13-8C1515)](figures/)
-[![Results](https://img.shields.io/badge/Results-Tables-8C1515)](#results)
-[![Proofs](https://img.shields.io/badge/Proofs-Lean%204%20%7C%20Rocq-8C1515)](proofs/)
+![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-D97757?logo=arxiv)
+[![Code](https://img.shields.io/badge/Code-GitHub-D97757?logo=github)](https://github.com/skethz/beyond-loop-escape)
+[![Figures](https://img.shields.io/badge/Figures-13-D97757)](figures/)
+[![Results](https://img.shields.io/badge/Results-Tables-D97757)](#results)
+[![Proofs](https://img.shields.io/badge/Proofs-Lean%204%20%7C%20Rocq-D97757)](proofs/)
 
 > **Abstract:** Language-model agents can now edit the weights of another network directly, without an optimizer. On a small reasoning model, such edits end or prevent many of the repetition loops that run its thinking to the token limit, and they raise its benchmark accuracy. A benchmark gain, however, does not show what an edit changed: forcing runs that reach the token limit to answer raises accuracy by itself, so an edit that merely ends loops can score well. We therefore ask what each edit changes, and whether its gain survives forced termination and transfers to other models. To answer, we run tests whose predictions we registered in advance: random and matched control edits, a verbatim-copying probe, forced termination of each edit and its base, and evaluation on held-out problems and other models. The edits fall into two classes. Escape edits hijack a late MLP neuron that detects repetition, and random writes to it also end loops. Because the neuron cannot tell a loop from legitimate copying, an escape edit halves verbatim copying; its benefit also did not transfer to the other models we tested. A prevention edit instead changes four scalars: it truncates the decay horizon of four recurrent Gated DeltaNet heads. A rule that selects such heads from the base model alone raises MATH-500 accuracy by about 14 points in 2B-, 4B- and 9B-parameter models of the same family, more than matched or random heads, and also gains on held-out OlympiadBench, without reducing copying. Under forced termination, however, this gain stays detectable in only one of the four settings we tested. A theoretical account bounds what any edit that acts only on loops can gain. Edits that fix the same symptom can thus differ in mechanism, cost and transfer; telling them apart requires interventions, not scores.
 
