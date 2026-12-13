@@ -23,7 +23,7 @@ ETH AI Center, ETH Zurich
 edit did. Escape edits end loops through a repetition-detector neuron; the prevention edit Horizon changes the decay parameter
 of four recurrent heads.*
 
-## Contents
+## 📑 Contents
 
 1. [Environment](#environment)
 2. [Installation](#installation)
@@ -39,14 +39,14 @@ of four recurrent heads.*
 12. [Reproducibility](#reproducibility)
 13. [Citation](#citation)
 
-## <a name="environment"></a> Environment
+## <a name="environment"></a> 📢 Environment
 
 - Python 3 with PyTorch, safetensors and transformers for the edits, the head selection and the tests.
 - vLLM and math-verify on a CUDA GPU for generation and grading. Generation serves the model in bfloat16.
 - Lean 4 (toolchain in `proofs/lean/lean-toolchain`) and the Rocq Prover 9.3.0 for the proofs.
 - Package versions are not pinned in this repository.
 
-## <a name="installation"></a> Installation
+## <a name="installation"></a> ⚙️ Installation
 
 ```bash
 pip install -r requirements.txt          # edits, analysis, figures, tests
@@ -59,7 +59,7 @@ The checkpoints are the public Qwen3.5 models (0.8B, 2B, 4B, 9B). A checkpoint d
 Grading uses `mathqa.py` and the data files of the evaluator released with the original edits; pass their paths to the
 tools. They are not redistributed here.
 
-## <a name="edits"></a> Edits
+## <a name="edits"></a> 🧬 Edits
 
 [`edits/manifest.json`](edits/manifest.json) lists the named edits: six as an exact change to the base checkpoint (the five
 marked "yes" below and Horizon at other divisors, `horizon-dose`), which `tools/apply_edit.py --name` builds (`baserule`
@@ -80,7 +80,7 @@ distributed.
 BaseRule's heads: 0.8B L12H12, L4H11, L13H13, L14H6; 2B L14H9, L17H13, L17H8, L12H12; 4B L17H6, L21H7, L4H9, L2H23;
 9B uses the 4B indices; run on the 9B base itself the rule selects L4H9, L21H7, L17H6, L10H16.
 
-## <a name="applying-an-edit"></a> Applying an edit
+## <a name="applying-an-edit"></a> 🔧 Applying an edit
 
 ```bash
 # Horizon on the 0.8B base
@@ -99,7 +99,7 @@ python tools/apply_edit.py --model /path/Qwen3.5-2B --out ckpt/removed --edit ze
 
 Each output directory is a complete checkpoint with an `edit.json` that lists the changed tensors and entry counts.
 
-## <a name="baserule"></a> Selecting heads with BaseRule
+## <a name="baserule"></a> 📐 Selecting heads with BaseRule
 
 ```bash
 python tools/generate.py --model /path/Qwen3.5-2B --data math500.jsonl --grader mathqa.py --out runs/base_2b
@@ -115,7 +115,7 @@ edit, no editor output and no correctness label, only the base model and its loo
   <img src="figures/method_rule_col.png" width="520" alt="The head-selection rule">
 </p>
 
-## <a name="generation"></a> Generation and forced termination
+## <a name="generation"></a> 🚀 Generation and forced termination
 
 ```bash
 # frozen protocol: temperature 0.6, top-p 0.95, top-k 20, presence penalty 1.5, 32,768 tokens, four samples
@@ -137,7 +137,7 @@ The settings are in [`configs/`](configs/).
   <img src="figures/measure.png" width="520" alt="Loop detector and forced termination">
 </p>
 
-## <a name="evaluation"></a> Evaluation and analysis
+## <a name="evaluation"></a> 🧩 Evaluation and analysis
 
 ```bash
 python tools/analyze.py --base runs/base_2b --arm runs/rule_2b_plain \
@@ -148,7 +148,7 @@ The tool reports the loop share (64-token window seen a third time, checked ever
 paired differences with 95% problem-bootstrap intervals. Many intervals of the paper were computed by the scripts in
 [`experiments/`](experiments/); their outputs are in [`results/`](results/).
 
-## <a name="results"></a> Results
+## <a name="results"></a> 📈 Results
 
 All numbers are those of the paper or of its result files. Changes are in percentage points from the base of the same model; brackets are
 95% problem-bootstrap intervals.
@@ -265,7 +265,7 @@ a second sampling seed and the stages of forced termination (R9-A to R9-D); the 
 these later tests are not in `experiments/`. [`docs/reproduction.md`](docs/reproduction.md) maps each file to its row in
 [`record/experiments_record.md`](record/experiments_record.md).
 
-## <a name="figures"></a> Figures
+## <a name="figures"></a> 🖼️ Figures
 
 | Escape taxes copying | Specificity of BaseRule's head choice |
 |---|---|
@@ -282,7 +282,7 @@ cd tools/figures
 python paper_figs.py && python paper_figs2.py && python make_teaser.py     # writes to tools/figures/out/
 ```
 
-## <a name="proofs"></a> Proofs
+## <a name="proofs"></a> 🧮 Proofs
 
 [`proofs/`](proofs/) holds the Rocq proofs of the statements of the paper's appendix and, for each, an independent Lean 4
 cross-check with the same base name (over the rationals or, for HorizonExp and RhoTrunc, an abstract linearly ordered
@@ -297,7 +297,7 @@ cd ../rocq && for f in *.v; do rocq compile "$f"; done
 The theorems are exact statements about a parameterisation, an idealised recurrence or an accounting identity. They
 are not evidence about the models' behaviour.
 
-## <a name="layout"></a> Repository layout
+## <a name="layout"></a> 🗂️ Repository layout
 
 | Path | Contents |
 |---|---|
@@ -314,14 +314,14 @@ are not evidence about the models' behaviour.
 | `tests/` | CPU tests of the detector, the edit algebra, the statistics and the forcing rules |
 | `docs/` | reproduction notes |
 
-## <a name="reproducibility"></a> Reproducibility
+## <a name="reproducibility"></a> ✅ Reproducibility
 
 [`docs/reproduction.md`](docs/reproduction.md) maps every table and figure of the paper to its result file and script,
 lists the steps from a base checkpoint to a table row, and states what this repository does not contain (its
 Section 4): among others, model weights, edited tensors written by an editor, raw generations, the benchmark data and
 grader of the original release, and the registrations and run logs of the tests.
 
-## <a name="citation"></a> Citation
+## <a name="citation"></a> 📚 Citation
 
 ```bibtex
 @misc{hong2026beyondloopescape,
