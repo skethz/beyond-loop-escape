@@ -7,7 +7,7 @@ and without forced termination, and recompute the reported comparisons.
 By **Seungki Hong** and **Taekwang Jang**<br>
 ETH AI Center, ETH Zurich
 
-![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-D97757?logo=arxiv)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.19633-D97757?logo=arxiv)](https://arxiv.org/abs/2612.19633)
 [![Code](https://img.shields.io/badge/Code-GitHub-D97757?logo=github)](https://github.com/skethz/beyond-loop-escape)
 [![Figures](https://img.shields.io/badge/Figures-13-D97757)](figures/)
 [![Results](https://img.shields.io/badge/Results-Tables-D97757)](#results)
@@ -325,9 +325,12 @@ grader of the original release, and the registrations and run logs of the tests.
 
 ```bibtex
 @misc{hong2026beyondloopescape,
-  title  = {Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in {LLM} Weight-Space Editing},
-  author = {Seungki Hong and Taekwang Jang},
-  year   = {2026},
-  url    = {https://github.com/skethz/beyond-loop-escape}
+  title         = {Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in {LLM} Weight-Space Editing},
+  author        = {Seungki Hong and Taekwang Jang},
+  year          = {2026},
+  eprint        = {2612.19633},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.19633}
 }
 ```
